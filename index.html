@@ -62,6 +62,9 @@
         box-shadow: var(--shadow-sm);
         z-index: 1000;
       }
+      header.topbar { flex-wrap: wrap; gap: 12px; }
+      header.topbar > div:first-child { flex: 1 1 320px; min-width: 0; }
+      header.topbar > div:last-child { flex: 0 1 auto; max-width: 100%; }
       header.topbar h1 {
         margin: 0;
         font-size: 17px;
