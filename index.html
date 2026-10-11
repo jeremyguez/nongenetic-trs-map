@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>World Map of Intergenerational Fertility Correlations</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f5f7fa;
+        --panel-bg: #ffffff;
+        --panel-border: #e4e8ee;
+        --text: #1f2933;
+        --text-muted: #6b7785;
+        --text-soft: #9aa5b1;
+        --accent: #2563eb;
+        --accent-soft: #eff4ff;
+        --high: #e63946;
+        --moderate: #f4a261;
+        --low: #4a90e2;
+        --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+        --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.08);
+        --radius: 10px;
+      }
+
+      * { box-sizing: border-box; }
+
+      html, body {
+        height: 100%;
+        margin: 0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        color: var(--text);
+        background: var(--bg);
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .app {
+        display: grid;
+        grid-template-columns: 1fr 380px;
+        grid-template-rows: auto 1fr;
+        grid-template-areas:
+          "header header"
+          "map    info";
+        height: 100vh;
+      }
+
+      header.topbar {
+        grid-area: header;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 22px;
+        background: var(--panel-bg);
+        border-bottom: 1px solid var(--panel-border);
+        box-shadow: var(--shadow-sm);
+        z-index: 1000;
+      }
+      header.topbar h1 {
+        margin: 0;
+        font-size: 17px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+      header.topbar .subtitle {
+        margin: 2px 0 0;
+        font-size: 12px;
+        color: var(--text-muted);
+        font-weight: 400;
+      }
+      header.topbar .count {
+        font-size: 12px;
+        color: var(--text-muted);
+        background: var(--accent-soft);
+        color: var(--accent);
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-weight: 500;
+      }
+
+      #map {
+        grid-area: map;
+        height: 100%;
+        background: #eaeef3;
+      }
+
+      #info {
+        grid-area: info;
+        background: var(--panel-bg);
+        border-left: 1px solid var(--panel-border);
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .panel-section {
+        padding: 18px 20px;
+        border-bottom: 1px solid var(--panel-border);
+      }
+      .panel-section:last-child { border-bottom: none; }
+
+      .section-title {
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--text-soft);
+        margin: 0 0 10px;
+      }
+
+      /* Search */
+      .search-wrap { position: relative; }
+      .search-wrap input {
+        width: 100%;
+        padding: 10px 12px 10px 34px;
+        border: 1px solid var(--panel-border);
+        border-radius: var(--radius);
+        font-size: 13px;
+        font-family: inherit;
+        color: var(--text);
+        background: #fafbfc;
+        transition: border-color .15s, background .15s, box-shadow .15s;
+      }
+      .search-wrap input:focus {
+        outline: none;
+        border-color: var(--accent);
+        background: #fff;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+      }
+      .search-wrap svg {
+        position: absolute;
+        left: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--text-soft);
+      }
+
+      /* Legend / filters */
+      .legend { display: flex; flex-direction: column; gap: 6px; }
+      .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 13px;
+        user-select: none;
+        transition: background .15s;
+      }
+      .legend-item:hover { background: #f3f5f8; }
+      .legend-item.disabled { opacity: 0.4; }
+      .legend-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        flex-shrink: 0;
+        border: 2px solid #fff;
+        box-shadow: 0 0 0 1px rgba(0,0,0,0.08);
+      }
+      .legend-dot.high { background: var(--high); }
+      .legend-dot.moderate { background: var(--moderate); }
+      .legend-dot.low { background: var(--low); }
+      .legend-label { flex: 1; }
+      .legend-count {
+        font-size: 11px;
+        color: var(--text-muted);
+        background: #f1f3f6;
+        padding: 2px 8px;
+        border-radius: 999px;
+        font-weight: 500;
+      }
+
+      /* Detail card */
+      .detail-empty {
+        padding: 40px 20px;
+        text-align: center;
+        color: var(--text-muted);
+        font-size: 13px;
+      }
+      .detail-empty svg {
+        margin-bottom: 12px;
+        color: var(--text-soft);
+      }
+
+      .detail h2 {
+        margin: 0 0 6px;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 1.35;
+      }
+      .detail .meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 8px 0 14px;
+      }
+      .badge {
+        font-size: 11px;
+        padding: 3px 8px;
+        border-radius: 999px;
+        font-weight: 500;
+        background: #f1f3f6;
+        color: var(--text-muted);
+      }
+      .badge.high { background: rgba(230, 57, 70, 0.12); color: #c1121f; }
+      .badge.moderate { background: rgba(244, 162, 97, 0.18); color: #b45309; }
+      .badge.low { background: rgba(74, 144, 226, 0.15); color: #1d4ed8; }
+
+      .detail dl {
+        margin: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .detail dt {
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--text-soft);
+        margin-bottom: 2px;
+      }
+      .detail dd {
+        margin: 0;
+        font-size: 13px;
+        color: var(--text);
+        line-height: 1.5;
+      }
+      .detail dd.notes {
+        font-style: italic;
+        color: var(--text-muted);
+      }
+      .corr-list { margin: 0; padding-left: 0; list-style: none; }
+      .corr-list li {
+        padding: 6px 10px;
+        background: #f7f9fc;
+        border-radius: 6px;
+        margin-bottom: 4px;
+        font-size: 12.5px;
+      }
+      .corr-list li:last-child { margin-bottom: 0; }
+      .corr-list .period {
+        font-weight: 600;
+        color: var(--text);
+      }
+      .corr-list .pair {
+        color: var(--text-muted);
+        font-size: 11.5px;
+      }
+      .corr-list .value {
+        display: block;
+        margin-top: 2px;
+        font-family: 'SF Mono', Menlo, Consolas, monospace;
+        font-size: 12px;
+        color: var(--accent);
+      }
+
+      /* Custom Leaflet marker hover effect via class */
+      .marker-circle {
+        transition: transform .15s ease, filter .15s ease;
+      }
+      .marker-circle:hover {
+        filter: brightness(1.1) drop-shadow(0 2px 6px rgba(0,0,0,0.3));
+      }
+
+      /* Scrollbar */
+      #info::-webkit-scrollbar { width: 8px; }
+      #info::-webkit-scrollbar-track { background: transparent; }
+      #info::-webkit-scrollbar-thumb {
+        background: #d4dae2;
+        border-radius: 4px;
+      }
+      #info::-webkit-scrollbar-thumb:hover { background: #b8c0cc; }
+
+      /* Responsive */
+      @media (max-width: 900px) {
+        .app {
+          grid-template-columns: 1fr;
+          grid-template-rows: auto 60vh 1fr;
+          grid-template-areas:
+            "header"
+            "map"
+            "info";
+        }
+        #info { border-left: none; border-top: 1px solid var(--panel-border); }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div>
+          <h1>World Map of Intergenerational Fertility Correlations</h1>
+          <p class="subtitle">Hover a marker to inspect the underlying study</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a href="data.csv" download>Download data</a><a href="https://github.com/jeremyguez/nongenetic-trs-map" target="_blank" rel="noopener">Source code</a><div class="count" id="study-count">0 studies</div></div>
+      </header>
+
+      <div id="map"></div>
+      <noscript>This interactive map needs JavaScript. You can download the study data from data.csv.</noscript>
+
+      <aside id="info">
+        <div class="panel-section">
+          <p class="section-title">Search</p>
+          <div class="search-wrap">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input id="search" type="text" placeholder="Filter by author, region, period…" autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="panel-section">
+          <p class="section-title">Correlation strength</p>
+          <div class="legend" id="legend">
+            <div class="legend-item" data-strength="high">
+              <span class="legend-dot high"></span>
+              <span class="legend-label">High</span>
+              <span class="legend-count" id="count-high">0</span>
+            </div>
+            <div class="legend-item" data-strength="moderate">
+              <span class="legend-dot moderate"></span>
+              <span class="legend-label">Moderate</span>
+              <span class="legend-count" id="count-moderate">0</span>
+            </div>
+            <div class="legend-item" data-strength="low">
+              <span class="legend-dot low"></span>
+              <span class="legend-label">Low</span>
+              <span class="legend-count" id="count-low">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-section" id="detail-panel">
+          <div class="detail-empty" id="detail-empty">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <div>Hover a marker on the map to see study details.</div>
+          </div>
+          <div class="detail" id="detail" style="display:none"></div>
+        </div>
+      </aside>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+      var rawData = [
+        {
+          ID: 1,
+          period: "19th Century",
+          region: "UK",
+          sampleSize: "4,418 mother-daughter pairs; 1,000 mother-daughter pairs; 6,070 cases; 1,000 father-son pairs",
+          pair: "Mother-Daughter; Father-Son",
+          type_of_measure: "Correlation",
+          corr: "0.0418; 0.2096 (Peerage), 0.1045 (Landed Gentry), 0.213 (Peerage and Baronetage); 0.0656; 0.1161 (Landed Gentry)",
+          Notes: "Based on peerage and baronetage records, accounting for daughters' marriages lasting at least 15 years. Sampling only 1,000 pairs from each dataset to prevent over-weighting large families. Also based on records for sons' marriages.",
+          paper: "Pearson et al. (1899)",
+          lat: 52.0, lon: -2.03, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 2, period: "Early 20th Century", region: "USA (Oregon)",
+          sampleSize: "638 families: 118 rural, 520 urban",
+          pair: "Mother-Daughter", type_of_measure: "Correlation",
+          corr: "Overall: 0.124, Urban: 0.111, Rural: 0.104",
+          Notes: "Average progeny size is higher in rural vs urban families. Environment has a stronger influence than hereditary factors.",
+          paper: "Huestis & Maxwell (1932)",
+          lat: 44.0, lon: -120.0, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 3, period: "1948", region: "France", sampleSize: "3,076 men",
+          pair: "Father-Son", type_of_measure: "Correlation",
+          corr: "0.265 (paternal) 0.237 (maternal)",
+          Notes: "Correlations computed by \\citet{murphy_is_1999}. Surveyed across France (22,460 family members recorded).",
+          paper: "Bresard (1950)",
+          lat: 46.0, lon: 2.0, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 4, period: "1900--1940", region: "UK", sampleSize: "1,482 families",
+          pair: "Parent-Child", type_of_measure: "Correlation", corr: "0.187",
+          Notes: "Slightly stronger for birth-controllers; stronger maternal effect.",
+          paper: "Berent (1953)",
+          lat: 53.0, lon: -2.1, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 5, period: "1927--1941", region: "USA (Indianapolis)",
+          sampleSize: "1,444 couples", pair: "Parent-Child", type_of_measure: "Correlation",
+          corr: "0.09 (women, not significant), -0.05 (men, not significant), 0.29 (partners with same sibship size, significant)",
+          Notes: "Interaction with socio-economic status. Correlation between sibship of wife and husband: 0.11.",
+          paper: "Kantner (1954)",
+          lat: 39.77, lon: -86.16, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 6, period: "1927--1941", region: "USA (Indianapolis)",
+          sampleSize: "1,444 couples", pair: "Not parent-child (siblings and friends)",
+          type_of_measure: "Correlation", corr: "0.15 (siblings) 0.40 (friends)",
+          Notes: "Found stronger association with fertility of friends and siblings than with parents.",
+          paper: "Potter (1955)",
+          lat: 39.77, lon: -86.16, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 7, period: "1955--1962", region: "USA",
+          sampleSize: "2,713 (1955), 8,300 (1962), 4,000 (1962 older group)",
+          pair: "Parent-Child", type_of_measure: "Regression",
+          corr: "0.066 (1955) 0.061 (1962) 0.111 (1962 older cohort)",
+          Notes: "Used regression; found a moderate relationship.",
+          paper: "Duncan Marital (1965)",
+          lat: 39.5, lon: -98.35, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 8, period: "1825--1925", region: "USA (Mormon)",
+          sampleSize: "1,070 families (4 generations)",
+          pair: "Parent-Child", type_of_measure: "Correlation",
+          corr: "0.21 (1st to 2nd gen, fathers) 0.23 (1st to 2nd gen, mothers) 0.17 (2nd to 3rd gen, fathers) 0.24 (2nd to 3rd gen, mothers) -0.03 (3rd to 4th gen, fathers) -0.15 (3rd to 4th gen, mothers)",
+          Notes: "Decline over generations; women slightly more predictive.",
+          paper: "Wise and Condie (1975)",
+          lat: 40.76, lon: -111.89, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 9, period: "1968--1970", region: "USA", sampleSize: "973",
+          pair: "Father-Son", type_of_measure: "Correlation",
+          corr: "-0.507 (income effect), 0.177 (siblings effect)",
+          Notes: "Found a negative effect of first-generation income on fertility and a positive effect of family size.",
+          paper: "Ben Porath (1975)",
+          lat: 39.5, lon: -98.35, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 10, period: "1977", region: "Israel", sampleSize: "713 Jewish families",
+          pair: "Parent-Child", type_of_measure: "Regression",
+          corr: "0.09 (mother's siblings), NS (father's siblings)",
+          Notes: "Mother's wage has a positive effect of fertility, while father's has a negative effect.",
+          paper: "Danziger & Neuman (1989)",
+          lat: 31.05, lon: 34.85, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 11, period: "1947--1971", region: "USA (Pennsylvania)",
+          sampleSize: "1,095 women", pair: "Parent-Child", type_of_measure: "Correlation",
+          corr: "0.140 (overall) 0.256 (first-borns) 0.132 (later-borns) 0.218 (same lifestyle) 0.118 (changed lifestyle) 0.175 (satisfied) 0.022 (not satisfied) 0.419 (first-borns, same lifestyle)",
+          Notes: "Stronger transmission to first-borns and to those with same lifestyles as parents.",
+          paper: "Johnson & Stokes (1976)",
+          lat: 41.20, lon: -77.19, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 12, period: "16th--19th Century", region: "UK",
+          sampleSize: "10,931 pairs", pair: "Mother-Daughter",
+          type_of_measure: "Correlation", corr: "0.0206 (P = 0.031)",
+          Notes: "Very low correlation.",
+          paper: "Langford and Wilson (1985)",
+          lat: 51.0, lon: -2.5, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 13, period: "1976 (Family Formation Survey)", region: "UK",
+          sampleSize: "1,816 women (30–39), 1,692 women (40–49)",
+          pair: "Total number of sibs of the couple",
+          type_of_measure: "Explained variance in fertility differentials (R²)",
+          corr: "≈2% of variance explained by total number of sibs",
+          Notes: "Socioeconomic and housing factors are explaining more of the variance.",
+          paper: "Murphy (1987)",
+          lat: 51.0, lon: -1, cohort: "", dataset: "Great Britain", strength: "low"
+        },
+        {
+          ID: 14, period: "1976", region: "UK",
+          sampleSize: "868--906 women (35--49 years old)",
+          pair: "Parents-Children", type_of_measure: "Correlation",
+          corr: "0.119--0.274 (depends on age group and sibling similarity)",
+          Notes: "Correlation increases if partners have similar numbers of siblings.",
+          paper: "Murphy et al. (1999)",
+          lat: 51.0, lon: 0, cohort: "", dataset: "British Family Formation Survey", strength: "high"
+        },
+        {
+          ID: 15, period: "1987--1988", region: "USA",
+          sampleSize: "2,731 respondents (aged 45--74)",
+          pair: "Parents-Children", type_of_measure: "Correlation",
+          corr: "0.104--0.229 (depends on age group)",
+          Notes: "Younger cohorts show higher correlations.",
+          paper: "Murphy et al. (1999)",
+          lat: 39.5, lon: -98.35, cohort: "", dataset: "NSFH Survey", strength: "high"
+        },
+        {
+          ID: 16, period: "1927", region: "UK", sampleSize: "",
+          pair: "Parent-Child", type_of_measure: "Correlation", corr: "0.027",
+          Notes: "", paper: "Murphy and Wilson (2001)",
+          lat: 52.0, lon: 1.0, cohort: "", dataset: "ISSP 1986", strength: "low"
+        },
+        {
+          ID: 17, period: "1927", region: "Germany", sampleSize: "",
+          pair: "Parent-Child", type_of_measure: "Correlation", corr: "0.058",
+          Notes: "", paper: "Murphy and Wilson (2001)",
+          lat: 52.52, lon: 13.41, cohort: "", dataset: "ISSP 1986", strength: "low"
+        },
+        {
+          ID: 18, period: "1927", region: "USA", sampleSize: "",
+          pair: "Parent-Child", type_of_measure: "Correlation", corr: "0.165",
+          Notes: "", paper: "Murphy and Wilson (2001)",
+          lat: 39.5, lon: -98.35, cohort: "", dataset: "ISSP 1986", strength: "moderate"
+        },
+        {
+          ID: 19, period: "1927", region: "Austria", sampleSize: "",
+          pair: "Parent-Child", type_of_measure: "Correlation", corr: "0.221",
+          Notes: "", paper: "Murphy and Wilson (2001)",
+          lat: 48.21, lon: 16.37, cohort: "", dataset: "ISSP 1986", strength: "high"
+        },
+        {
+          ID: 20, period: "1927", region: "Hungary", sampleSize: "",
+          pair: "Parent-Child", type_of_measure: "Correlation", corr: "0.189",
+          Notes: "", paper: "Murphy and Wilson (2001)",
+          lat: 47.50, lon: 19.04, cohort: "", dataset: "ISSP 1986", strength: "moderate"
+        },
+        {
+          ID: 21, period: "1935, 1945, 1955, 1965", region: "USA", sampleSize: "",
+          pair: "Parent-Child", type_of_measure: "Correlation",
+          corr: "0.104 (75+); 0.143 (65–74); 0.154 (55–64); 0.177 (45–54)",
+          Notes: "", paper: "Murphy and Wilson (2001)",
+          lat: 39.5, lon: -98.35, cohort: "", dataset: "NSFH", strength: "moderate"
+        },
+        {
+          ID: 22, period: "1860--1980", region: "USA (Hutterites)",
+          sampleSize: "161 three-generation pedigrees",
+          pair: "Parent-Child", type_of_measure: "Correlation",
+          corr: "0.31 (father-son), 0.23 (mother-daughter)",
+          Notes: "Indicates a significant genetic component to reproductive fitness in a socio-culturally homogeneous population.",
+          paper: "Pluzhnikov (2007)",
+          lat: 44.0, lon: -100.0, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 23, period: "1871--1970", region: "Spain (Aranjuez)",
+          sampleSize: "2,166 reproductive histories",
+          pair: "Mother-Daughter", type_of_measure: "Correlation",
+          corr: "0.151 (1891--1910), 0.190 (1911--1922), 0.142 (1923--1945)",
+          Notes: "No correlation for age at first birth, but positive correlation for age at last birth and duration of reproductive period. Higher correlation for first born.",
+          paper: "Reher et al. (2008)",
+          lat: 40.03, lon: -3.62, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 24, period: "1840--1899 birth cohorts", region: "USA (Utah)",
+          sampleSize: "19,938 mother-daughter pairs",
+          pair: "Mother-Daughter", type_of_measure: "Correlation",
+          corr: "0.085 (overall), 0.115 (first-born), 0.080 (later-born)",
+          Notes: "Correlation increases over the fertility transition period; stronger for first-born daughters.",
+          paper: "Jennings et al. (2012)",
+          lat: 40.76, lon: -111.89, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 25, period: "1876--2004", region: "Saba, Dutch Caribbean",
+          sampleSize: "2,728 mother-child pairs",
+          pair: "Parent-Child", type_of_measure: "Correlation",
+          corr: "0.064 (women) 0.061 (men)",
+          Notes: "Found stronger associations for black women and white men, and intergenerational effects on first-birth timing.",
+          paper: "Jennings and Leslie (2013)",
+          lat: 17.63, lon: -63.23, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 26, period: "1970--1982 birth cohorts", region: "Sweden",
+          sampleSize: "Women: 466,045 Men: 493,745",
+          pair: "Parent-Child, Grandparent-Child, Aunt/Uncle-Child",
+          type_of_measure: "Correlation",
+          corr: "Parent-Child: 0.12 (women), 0.05 (men); Grandparent-Child: 0.04--0.05; Aunt/Uncle-Child: 0.02--0.05",
+          Notes: "Transmission remains even when controlling for educational attainment, suggesting effects of cultural or familial factors.",
+          paper: "Kolk (2014)",
+          lat: 59.33, lon: 18.07, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 27, period: "1850--1889 birth cohorts", region: "Sweden",
+          sampleSize: "Women: 8,172", pair: "Mother-Child", type_of_measure: "Correlation",
+          corr: "0.0884 (mother) 0.0456 (mother-in-law)",
+          Notes: "Transmission of fertility decreased over time for family size; effects remained significant after controlling for birth cohort, region, and socioeconomic status.",
+          paper: "Rotering (2017)",
+          lat: 59.33, lon: 17.07, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 28, period: "Birth cohorts: 1922--1966 (women), 1932--1966 (men)",
+          region: "France", sampleSize: "Women: 136,735 Men: 62,176",
+          pair: "Parent-Child", type_of_measure: "Correlation",
+          corr: "Women: 0.17, Men: 0.13",
+          Notes: "Transmission decreased over time, particularly after the mid-1950s cohorts; effect persists after controlling for socioeconomic factors.",
+          paper: "Beaujouan & Solaz (2019)",
+          lat: 46.0, lon: 3.0, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 29, period: "1744--1974", region: "Béarn, France",
+          sampleSize: "1,548 unions", pair: "Parent-Child",
+          type_of_measure: "Correlation (Spearman's ρ)",
+          corr: "General correlation: 0.015 (previous analysis); Highest correlation: 0.359 (father-child in \"agricultural, heir, consanguine\" unions)",
+          Notes: "Fertility transmission is stronger when agricultural status, inheritance, and consanguinity overlap; no significant transmission observed outside these conditions; inheritance and social norms play a key role.",
+          paper: "Darlu (2019)",
+          lat: 43.3, lon: -0.70, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 30, period: "2011", region: "Spain", sampleSize: "6,282 individuals",
+          pair: "Parent-Child", type_of_measure: "Regression", corr: "0.04--0.09",
+          Notes: "Effect stronger among low-educated individuals.",
+          paper: "Morales (2021)",
+          lat: 41.03, lon: -4.62, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 31, period: "1962--1972", region: "Romania",
+          sampleSize: "Various censuses, about 140,000 individuals",
+          pair: "Mother-Daughter", type_of_measure: "Partial regression coefficient",
+          corr: "0.04--0.07 (OLS), 0.02--0.04 (RDD)",
+          Notes: "Inherited socio-economic status accounts for approximately one-third of the observed decline.",
+          paper: "Gutierrez (2002)",
+          lat: 44.43, lon: 26.10, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 32, period: "1901--1946 birth cohorts", region: "Spain",
+          sampleSize: "74,592 individuals", pair: "Parent-Child",
+          type_of_measure: "Correlation", corr: "0.05--0.15",
+          Notes: "Correlation increased over time; stronger transmission of fertility during the demographic transition.",
+          paper: "Requena & Reher (2023)",
+          lat: 40.03, lon: -3.62, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 33, period: "1840--1899 birth cohorts", region: "USA (Utah)",
+          sampleSize: "19,938 mother-daughter pairs",
+          pair: "Mother-Daughter", type_of_measure: "Correlation",
+          corr: "0.085 (overall), 0.115 (first-born), 0.080 (later-born)",
+          Notes: "Correlation increases over the fertility transition period; stronger for first-born daughters.",
+          paper: "Jennings et al. (2012)",
+          lat: 40.76, lon: -111.89, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 34, period: "1608–1800", region: "Québec",
+          sampleSize: "PRDH database", pair: "Parent-Child (Effective Family Size)",
+          type_of_measure: "Correlation", corr: "0.01-0.05",
+          Notes: "When measuring the correlations in number of effective family size (EFS): 0.1-0.3. EFS = number of children that settle in the parents' region.",
+          paper: "Gagnon and Heyer (2001)",
+          lat: 46.81, lon: -71.21, cohort: "", dataset: "PRDH database", strength: "low"
+        },
+        {
+          ID: 35, period: "Early 19th Century", region: "France",
+          sampleSize: "", pair: "Parent-Child", type_of_measure: "Correlation",
+          corr: "0.015",
+          Notes: "No significant parent-child correlation. Sibling correlation suggests shared environmental influences have more impact on fertility than parental fertility.",
+          paper: "Bocquet-Appel and Jakobi (1993)",
+          lat: 44, lon: -0.76, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 36, period: "1930s--1980s", region: "Canada",
+          sampleSize: "Various surveys", pair: "Parent-Child Sibling-Child",
+          type_of_measure: "Correlation", corr: "0.32",
+          Notes: "Strongest for first-borns and for those from large families.",
+          paper: "Pullum and Wolf (1991)",
+          lat: 46.81, lon: -80.21, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 37, period: "1930s--1980s", region: "USA",
+          sampleSize: "Various surveys", pair: "Parent-Child Sibling-Child",
+          type_of_measure: "Correlation", corr: "0.091",
+          Notes: "Strongest for first-borns and for those from large families.",
+          paper: "Pullum and Wolf (1991)",
+          lat: 30.09, lon: -95.71, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 38, period: "1930s--1980s", region: "Germany",
+          sampleSize: "Various surveys", pair: "Parent-Child Sibling-Child",
+          type_of_measure: "Correlation", corr: "0.15",
+          Notes: "Strongest for first-borns and for those from large families.",
+          paper: "Pullum and Wolf (1991)",
+          lat: 51.17, lon: 10.45, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 39, period: "1930s--1980s", region: "Israel",
+          sampleSize: "Various surveys", pair: "Parent-Child Sibling-Child",
+          type_of_measure: "Correlation", corr: "0.286",
+          Notes: "Strongest for first-borns and for those from large families.",
+          paper: "Pullum and Wolf (1991)",
+          lat: 32.05, lon: 35.00, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 40, period: "2006", region: "Indonesia (Lamalera)",
+          sampleSize: "121", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "0.161 (SE 0.174)",
+          Notes: "Sedentary fishers, trade, and some farming.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: -2.0, lon: 120.0, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 41, period: "1998", region: "Australia (Meriam)",
+          sampleSize: "91", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "0.088 (SE 0.247)",
+          Notes: "Sedentary fishers, some farming.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: -25.0, lon: 133.0, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 42, period: "1950--1980", region: "Gambia",
+          sampleSize: "967", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "0.088 (SE 0.086)",
+          Notes: "Subsistence rice and cash farmers.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: 13.47, lon: -16.57, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 43, period: "1995--2006", region: "Tanzania (Pimbwe)",
+          sampleSize: "599", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "–0.057 (SE 0.107)",
+          Notes: "Subsistence farming, some cash farming, some foraging.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: -6.37, lon: 34.89, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 44, period: "2002--2008", region: "Bolivia (Tsimane)",
+          sampleSize: "849", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "0.128 (SE 0.073)",
+          Notes: "Subsistence farming, some foraging.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: -16.29, lon: -63.59, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 45, period: "1987--1989", region: "Tanzania (Datoga)",
+          sampleSize: "133", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "0.066 (SE 0.060)",
+          Notes: "Transhumant pastoralism, some farming.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: -6.37, lon: 34.89, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 46, period: "2000--2001", region: "India (Bengali)",
+          sampleSize: "382", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "–0.074 (SE 0.057)",
+          Notes: "Farmers with wage labor.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: 22.57, lon: 88.36, cohort: "", dataset: "", strength: "low"
+        },
+        {
+          ID: 47, period: "1540--1845", region: "England (East Anglians)",
+          sampleSize: "200", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "0.171 (SE 0.150)",
+          Notes: "Farmers, wage labor, merchants; rural and urban.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: 52.36, lon: -1.17, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 48, period: "2000--2001", region: "India (Khasi)",
+          sampleSize: "650", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "0.165 (SE 0.045)",
+          Notes: "Farmers with wage labor.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: 25.57, lon: 91.88, cohort: "", dataset: "", strength: "moderate"
+        },
+        {
+          ID: 49, period: "1981--1990", region: "Kenya (Kipsigis)",
+          sampleSize: "270", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "0.213 (SE 0.106)",
+          Notes: "Farmers with livestock.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: -0.02, lon: 37.91, cohort: "", dataset: "", strength: "high"
+        },
+        {
+          ID: 50, period: "1800--1888", region: "Sweden (Skellefteå)",
+          sampleSize: "2,515", pair: "Parent–Child",
+          type_of_measure: "Regression coefficient", corr: "0.010 (SE 0.028)",
+          Notes: "Farmers with diverse off‐farm occupations.",
+          paper: "Borgerhoff Mulder et al. (2009)",
+          lat: 60.13, lon: 18.64, cohort: "", dataset: "", strength: "low"
+        }
+      ];
+
+      var STRENGTH_COLORS = {
+        high: '#e63946',
+        moderate: '#f4a261',
+        low: '#4a90e2'
+      };
+
+      var map = L.map('map', {
+        center: [25, 10],
+        zoom: 2,
+        worldCopyJump: true,
+        zoomControl: true
+      });
+
+      L.tileLayer(
+        'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+        {
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+          subdomains: 'abcd',
+          maxZoom: 19
+        }
+      ).addTo(map);
+
+      var groupedData = {};
+      rawData.forEach(function(d) {
+        var key = d.paper + "_" + d.lat + "_" + d.lon;
+        if (!groupedData[key]) groupedData[key] = [];
+        groupedData[key].push(d);
+      });
+
+      var groups = Object.values(groupedData);
+
+      var activeStrengths = { high: true, moderate: true, low: true };
+      var searchQuery = "";
+      var allMarkers = [];
+
+      function buildDetailHTML(group) {
+        var first = group[0];
+        var strength = first.strength || 'low';
+        var html = '<div class="detail">';
+        html += '<h2>' + escapeHTML(first.paper) + '</h2>';
+        html += '<div class="meta-row">';
+        html += '<span class="badge ' + strength + '">' + capitalize(strength) + ' correlation</span>';
+        html += '<span class="badge">' + escapeHTML(first.region) + '</span>';
+        html += '</div>';
+        html += '<dl>';
+
+        html += '<div><dt>' + escapeHTML(first.type_of_measure) + '</dt><dd>';
+        html += '<ul class="corr-list">';
+        group.forEach(function(item) {
+          html += '<li>';
+          html += '<span class="period">' + escapeHTML(item.period) + '</span>';
+          if (item.pair) html += ' <span class="pair">· ' + escapeHTML(item.pair) + '</span>';
+          html += '<span class="value">' + escapeHTML(item.corr) + '</span>';
+          html += '</li>';
+        });
+        html += '</ul></dd></div>';
+
+        if (first.sampleSize && first.sampleSize.trim() !== "") {
+          html += '<div><dt>Sample size</dt><dd>' + escapeHTML(first.sampleSize) + '</dd></div>';
+        }
+        if (first.dataset && first.dataset.trim() !== "") {
+          html += '<div><dt>Dataset</dt><dd>' + escapeHTML(first.dataset) + '</dd></div>';
+        }
+        html += '<div><dt>Coordinates</dt><dd>' + first.lat.toFixed(2) + ', ' + first.lon.toFixed(2) + '</dd></div>';
+        if (first.Notes && first.Notes.trim() !== "") {
+          html += '<div><dt>Notes</dt><dd class="notes">' + escapeHTML(first.Notes) + '</dd></div>';
+        }
+        html += '</dl></div>';
+        return html;
+      }
+
+      function showDetail(group) {
+        document.getElementById('detail-empty').style.display = 'none';
+        var detail = document.getElementById('detail');
+        detail.style.display = 'block';
+        detail.innerHTML = buildDetailHTML(group);
+      }
+
+      function clearDetail() {
+        document.getElementById('detail-empty').style.display = 'block';
+        var detail = document.getElementById('detail');
+        detail.style.display = 'none';
+        detail.innerHTML = '';
+      }
+
+      function escapeHTML(s) {
+        if (s === undefined || s === null) return '';
+        return String(s)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function capitalize(s) {
+        return s.charAt(0).toUpperCase() + s.slice(1);
+      }
+
+      function groupMatchesSearch(group) {
+        if (!searchQuery) return true;
+        var q = searchQuery.toLowerCase();
+        return group.some(function(d) {
+          return (d.paper && d.paper.toLowerCase().includes(q)) ||
+                 (d.region && d.region.toLowerCase().includes(q)) ||
+                 (d.period && d.period.toLowerCase().includes(q)) ||
+                 (d.dataset && d.dataset.toLowerCase().includes(q)) ||
+                 (d.pair && d.pair.toLowerCase().includes(q));
+        });
+      }
+
+      function createMarker(group) {
+        var first = group[0];
+        var strength = first.strength || 'low';
+        var color = STRENGTH_COLORS[strength] || STRENGTH_COLORS.low;
+        var size = strength === 'high' ? 10 : strength === 'moderate' ? 8 : 7;
+
+        var marker = L.circleMarker([first.lat, first.lon], {
+          radius: size,
+          fillColor: color,
+          color: '#ffffff',
+          weight: 2,
+          opacity: 1,
+          fillOpacity: 0.85,
+          className: 'marker-circle'
+        });
+
+        marker.on('mouseover', function() {
+          marker.setStyle({ radius: size + 3, weight: 3 });
+          showDetail(group);
+        });
+        marker.on('mouseout', function() {
+          marker.setStyle({ radius: size, weight: 2 });
+        });
+        marker.on('click', function() {
+          showDetail(group);
+        });
+
+        marker.bindTooltip(first.paper, {
+          direction: 'top',
+          offset: [0, -8],
+          opacity: 0.95,
+          className: 'marker-tooltip'
+        });
+
+        return { marker: marker, group: group, strength: strength };
+      }
+
+      function refreshMarkers() {
+        allMarkers.forEach(function(m) {
+          var visible = activeStrengths[m.strength] && groupMatchesSearch(m.group);
+          if (visible) {
+            if (!map.hasLayer(m.marker)) m.marker.addTo(map);
+          } else {
+            if (map.hasLayer(m.marker)) map.removeLayer(m.marker);
+          }
+        });
+        updateCounts();
+      }
+
+      function updateCounts() {
+        var counts = { high: 0, moderate: 0, low: 0 };
+        var visibleTotal = 0;
+        allMarkers.forEach(function(m) {
+          counts[m.strength] = (counts[m.strength] || 0) + 1;
+          if (activeStrengths[m.strength] && groupMatchesSearch(m.group)) {
+            visibleTotal++;
+          }
+        });
+        document.getElementById('count-high').textContent = counts.high;
+        document.getElementById('count-moderate').textContent = counts.moderate;
+        document.getElementById('count-low').textContent = counts.low;
+        document.getElementById('study-count').textContent =
+          visibleTotal + ' / ' + allMarkers.length + ' studies';
+      }
+
+      groups.forEach(function(g) {
+        var entry = createMarker(g);
+        entry.marker.addTo(map);
+        allMarkers.push(entry);
+      });
+      updateCounts();
+
+      document.querySelectorAll('.legend-item').forEach(function(el) {
+        el.addEventListener('click', function() {
+          var s = el.getAttribute('data-strength');
+          activeStrengths[s] = !activeStrengths[s];
+          el.classList.toggle('disabled', !activeStrengths[s]);
+          refreshMarkers();
+        });
+      });
+
+      var searchInput = document.getElementById('search');
+      searchInput.addEventListener('input', function(e) {
+        searchQuery = e.target.value.trim();
+        refreshMarkers();
+      });
+
+      map.on('click', function() {
+        clearDetail();
+      });
+    </script>
+  </body>
+</html>
