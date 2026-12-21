@@ -191,6 +191,10 @@
       .ring { border:1px solid white; border-radius:50%; width:28px; height:28px; padding:4px; box-shadow:0 1px 4px #162d4350; }
       .ring span { background:white; border-radius:50%; color:#213b52; display:grid; place-items:center; font:600 11px/18px Inter,Arial,sans-serif; }
       #results:empty::after { content:"No matching records. Try a different search or reset the map."; display:block; padding:1em; }
+      .record-tip { width:max-content; max-width:min(285px,80vw); padding:9px 12px; color:#183b55; line-height:1.4; }
+      .entry + .entry { border-top:1px solid #dbe3ed; margin-top:7px; padding-top:7px; }
+      .tooltip-values { white-space:pre-line; color:#174f82; font-weight:600; font-variant-numeric:tabular-nums; }
+      #results em { white-space:pre-line; text-align:right; min-width:58px; }
     </style>
   </head>
   <body>
@@ -211,8 +215,9 @@
           <div class="legend" aria-label="Filter by parent–offspring correlation"></div>
           <details class="help"><summary>How to read the map</summary>
             <p>Colors show the highest reported parent–offspring correlation within each record, including subgroup estimates. Negative values are included below 0.10. When total births and survival are both available, the color uses total births. A high subgroup value need not represent the population.</p>
-            <p>Gray marks other measures, including regression slopes, explained variance, tests and relationships between other relatives. These estimates are not directly comparable to correlations. Johnson and Stokes report standardized simple regression slopes equivalent to correlations.</p>
+            <p>Gray marks other measures, including regression slopes, explained variance, tests and relationships between other relatives. Hover over a marker or a list entry to see its estimates. These measures are not directly comparable to parent–offspring correlations. Johnson and Stokes report standardized simple regression slopes equivalent to correlations.</p>
             <p>Numbers count nearby records. Each colored segment shows the share of records in that category. Locations are approximate. Click a marker to compare nearby records or choose an entry below. Records may share participants. Figure numbers refer to the review, and Figure 1 denotes this interactive map.</p>
+            <p>Borgerhoff Mulder et al. (2019) report separate correlations for sons and daughters. Colors use the larger signed estimate. The 2009 regression estimates remain separate.</p>
             <p>Murphy (2012) pooled 83 Demographic and Health Surveys across 46 countries. Each marker uses the national Pearson correlation between women's total births and their number of siblings. SE denotes standard error.</p>
           </details>
         </section>

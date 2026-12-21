@@ -23,3 +23,11 @@ assert sum(int(r["sampleSize"].split()[0].replace(",", "")) for r in dhs) == 928
 assert sum(r["ever_married_only"] == "Yes" for r in dhs) == 5
 assert all(r["display_r"] == r["r_total"] for r in dhs)
 print(len(records), "records from", len({r["paper"] for r in records}), "publications")
+bm09 = [r for r in records if r["paper"] == "Borgerhoff Mulder et al. (2009)"]
+bm19 = [r for r in records if r["paper"] == "Borgerhoff Mulder et al. (2019)"]
+assert len(bm09) == 11 and all(r["display_r"] is None for r in bm09)
+assert len(bm19) == 12 and len({r["region"] for r in bm19}) == 12
+for r in bm19:
+    sons, daughters = r["corr"].replace("−", "-").splitlines()
+    assert sons.startswith("Sons ") and daughters.startswith("Daughters ")
+    assert max(float(line.split()[1]) for line in (sons, daughters)) == r["display_r"]

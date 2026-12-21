@@ -205,3 +205,27 @@ Survival 0.03 (SE 0.03)",Births vs. siblings. Survival compares living children 
 108,"DHS, pooled where available",Zimbabwe,"1,417 women aged 45–49",Mother–daughter,Pearson r,"Total 0.09 (SE 0.03)
 Survival 0.08 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-19,29.8,Demographic and Health Surveys,low,0.09,1,0.09,0.03,0.08,0.03,No
 109,1830–1909,USA (Utah),"5,668 mothers and 8,058 daughters",Mother–daughter,χ² test,p < 0.001,Association between fertility categories. The test does not estimate the magnitude of a correlation.,Anderton et al. (1987),40.76,-111.89,,other,,1,,,,,
+111,2001–2002,India (Bengaluru),291 sons and 355 daughters,Mid-parent and offspring,Correlation (ρ),"Sons 0.21 (SE 0.06)
+Daughters 0.12 (SE 0.06)",Children surviving to at least age ten. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),12.97,77.59,"Table 2, reproductive success",high,0.21,1,,,,,
+112,1997,Malawi (Chewa),35 sons and 132 daughters,Mother and offspring,Correlation (ρ),"Sons −0.41 (SE 0.16)
+Daughters 0.08 (SE 0.09)",Surviving children in two lakeside villages. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),-14.2,35.0,"Table 2, reproductive success",low,0.08,1,,,,,
+113,1987–1989,Tanzania (Datoga),95 sons and 40 daughters,Father and offspring,Correlation (ρ),"Sons 0.18 (SE 0.13)
+Daughters 0.20 (SE 0.17)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-4.4,35.4,"Table 2, reproductive success",moderate,0.2,1,,,,,
+114,1950–1974,Gambia (West Kiang),87 sons and 220 daughters,Mid-parent and offspring,Correlation (ρ),"Sons 0.15 (SE 0.07)
+Daughters −0.03 (SE 0.05)","Survival to age five, adjusted for younger children. Two villages, pre-1975 data only. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),13.33,-16.01,"Table 2, reproductive success",moderate,0.15,1,,,,,
+115,2009–2012,Namibia (Himba),54 sons and 92 daughters,Mother and offspring,Correlation (ρ),"Sons 0.15 (SE 0.13)
+Daughters 0.19 (SE 0.11)",Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),-18.1,13.75,"Table 2, reproductive success",moderate,0.19,1,,,,,
+116,1981–1984 and 1991,Kenya (Kipsigis),160 sons and 108 daughters,Father and offspring,Correlation (ρ),"Sons 0.06 (SE 0.11)
+Daughters 0.03 (SE 0.13)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-0.35,35.2,"Table 2, reproductive success",low,0.06,1,,,,,
+117,1997–2006,Indonesia (Lamalera),64 sons and 55 daughters,Mid-parent and offspring,Correlation (ρ),"Sons −0.14 (SE 0.13)
+Daughters 0.42 (SE 0.11)",Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),-8.57,123.4,"Table 2, reproductive success",high,0.42,1,,,,,
+118,1992–1993,Mexico (Maya),99 sons and 88 daughters,Mid-parent and offspring,Correlation (ρ),"Sons 0.07 (SE 0.12)
+Daughters −0.01 (SE 0.11)",Children surviving to age 15. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),20.0,-89.0,"Table 2, reproductive success",low,0.07,1,,,,,
+119,2008,China (Mosuo),134 sons and 146 daughters,Mid-parent and offspring,Correlation (ρ),"Sons −0.13 (SE 0.11)
+Daughters 0.06 (SE 0.07)",Number of children in matrilineal and patrilineal communities in Yunnan. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),27.7,100.8,"Table 2, reproductive success",low,0.06,1,,,,,
+120,1995–2016,Tanzania (Pimbwe),226 sons and 215 daughters,Mid-parent and offspring,Correlation (ρ),"Sons −0.04 (SE 0.06)
+Daughters 0.04 (SE 0.07)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-7.2,31.2,"Table 2, reproductive success",low,0.04,1,,,,,
+121,2002–2008,Bolivia (Tsimane),435 sons and 406 daughters,Mid-parent and offspring,Correlation (ρ),"Sons 0.05 (SE 0.05)
+Daughters 0.09 (SE 0.05)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-14.9,-66.7,"Table 2, reproductive success",low,0.09,1,,,,,
+122,1994–2007,Russia (Ust’-Avam),77 sons and 54 daughters,Mid-parent and offspring,Correlation (ρ),"Sons −0.15 (SE 0.15)
+Daughters −0.14 (SE 0.12)",Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),71.1,92.8,"Table 2, reproductive success",low,-0.14,1,,,,,

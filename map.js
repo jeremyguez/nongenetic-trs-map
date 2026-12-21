@@ -11,7 +11,39 @@ const node = (tag, text, cls) => {
   return n;
 };
 const coord = d => [d.lat,d.lon];
-const value = d => d.display_r == null ? 'Other' : String(d.display_r);
+function value(d) {
+  if (d.display_r != null) return String(d.display_r);
+  if (d.type_of_measure==='Regression coefficient') return 'β '+d.corr.split(' ')[0];
+  if (d.type_of_measure==='OLS slope') return 'b '+d.corr.split(' ')[0];
+  if (d.type_of_measure==='Regression slope' && d.corr.includes('(')) {
+    return 'b '+d.corr.match(/-?0[.]\d+/g).join(', ');
+  }
+  if (d.type_of_measure==='Regression slope') return d.corr;
+  if (d.type_of_measure==='Regression estimates') return d.corr.replace(', ', '\n');
+  if (d.type_of_measure==='Explained variance (R²)') return 'R² ≈ 2%';
+  if (d.type_of_measure==='χ² test') return d.corr;
+  return d.type_of_measure.includes('correlation')?'Other r':'Slopes';
+}
+function addEstimate(tip,d) {
+  const entry = node('div',null,'entry');
+  entry.append(node('strong',d.region),node('div',d.paper),node('small',d.type_of_measure),
+    node('div',d.corr,'tooltip-values'));
+  tip.append(entry);
+}
+function tooltip(marker,tip) {
+  marker.bindTooltip(tip,{className:'record-tip'});
+  // Keep long estimates readable near the edge of the viewport.
+  marker.on('tooltipopen',e=>{
+    const box=e.tooltip.getElement();
+    box.style.top=box.style.left='0px';
+    const rect=box.getBoundingClientRect();
+    const bounds=el('map').getBoundingClientRect();
+    const top=Math.max(6,Math.min(rect.top-bounds.top,bounds.height-rect.height-6));
+    box.style.top=(top-rect.top+bounds.top)+'px';
+    const left=Math.max(6,Math.min(rect.left-bounds.left,bounds.width-rect.width-6));
+    box.style.left=(left-rect.left+bounds.left)+'px';
+  });
+}
 let map, layer, records, matches, selected, nearby;
 function home() {
   if (!map) return;
@@ -51,6 +83,7 @@ function list() {
     const label = node('span');
     label.append(node('strong',d.region),node('small',d.paper+(d.dataset?' · '+d.dataset:'')));
     b.append(node('span',null,'dot '+d.strength),label,node('em',value(d)));
+    b.title = d.type_of_measure+' · '+d.corr;
     b.onclick = () => display(d,true);
     return b;
   }));
@@ -84,8 +117,8 @@ function draw() {
       const marker = L.circleMarker(coord(d),{
         radius:6,fillColor:colors[d.strength],fillOpacity:.95,color:'#fff',weight:1.4
       }).addTo(layer);
-      tip.append(node('strong',d.region),node('div',d.paper),node('div',d.type_of_measure+(d.display_r==null?'':' · '+value(d))));
-      marker.bindTooltip(tip);
+      addEstimate(tip,d);
+      tooltip(marker,tip);
       marker.on('click',()=>{ nearby=null;display(d); });
     } else {
       let start=0;
@@ -102,9 +135,18 @@ function draw() {
       circle.append(node('span',items.length));
       const pos=map.layerPointToLatLng(center);
       const icon=L.divIcon({className:'group-icon',html:circle,iconSize:[28,28]});
-      const marker=L.marker(pos,{icon,title:'Show '+items.length+' records'}).addTo(layer);
-      tip.append(node('strong',items.length+' records'),node('div',Array.from(new Set(items.map(x=>x.region))).slice(0,4).join(' · ')));
-      marker.bindTooltip(tip);
+      const marker=L.marker(pos,{icon,alt:'Show '+items.length+' records'}).addTo(layer);
+      const compact = items.length>3 || items.reduce((n,x)=>n+x.corr.length,0)>280;
+      if (compact) {
+        tip.append(node('strong',items.length+' records · click to explore'));
+        for (const item of items.slice(0,5)) {
+          tip.append(node('div',item.region+' · '+value(item)));
+        }
+        if(items.length>5) tip.append(node('small','+ '+(items.length-5)+' more'));
+      } else {
+        for(const item of items) addEstimate(tip,item);
+      }
+      tooltip(marker,tip);
       marker.on('click',()=>{
         nearby=items; display(null); list();
         el('heading').scrollIntoView({block:'nearest'});
@@ -117,7 +159,12 @@ function draw() {
 }
 function filter() {
   const terms = normalized(el('search').value.trim()).split(/\s+/);
-  const found=records.filter(d=>terms.every(t=>d.search.includes(t)));
+  const matching=records.filter(d=>terms.every(t=>d.search.includes(t)));
+  // Prefer a publication year for author/year queries, keeping period-only searches available.
+  const years=terms.filter(t=>/^\d{4}$/.test(t));
+  const citations=years.length && terms.length>years.length
+    ? matching.filter(d=>terms.every(t=>normalized(d.paper).includes(t))) : [];
+  const found=citations.length ? citations : matching;
   matches=found.filter(d=>active.has(d.strength));
   for (const b of document.querySelectorAll('.legend button')) {
     b.setAttribute('aria-pressed',active.has(b.dataset.key));
