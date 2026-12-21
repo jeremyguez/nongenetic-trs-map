@@ -1,0 +1,156 @@
+'use strict';
+const el = id => document.getElementById(id);
+const colors = {low:'#4a90e2', moderate:'#f4a261', high:'#e63946', other:'#6b7280'};
+const labels = {low:'r < 0.10', moderate:'0.10 ≤ r ≤ 0.20', high:'r > 0.20', other:'Other measures'};
+const active = new Set(Object.keys(colors));
+const normalized = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const node = (tag, text, cls) => {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+};
+const coord = d => [d.lat,d.lon];
+const value = d => d.display_r == null ? 'Other' : String(d.display_r);
+let map, layer, records, matches, selected, nearby;
+function home() {
+  if (!map) return;
+  const {x:width,y:height}=map.getSize();
+  map.setView([22,12], Math.max(0, Math.floor(4*Math.log2(Math.min((width-40)/191,(height-40)/91)))/4), {animate:false});
+}
+function display(d, fromList=false) {
+  selected = d;
+  const card = el('detail');
+  card.hidden = !d;
+  card.replaceChildren();
+  if (!d) return;
+  card.style.setProperty('--ink', colors[d.strength]);
+  const title = node('div',null,'inline');
+  const close = node('button','Close');
+  close.onclick = clearDetail;
+  title.append(node('h2',d.paper),close);
+  card.append(title,node('strong',d.region),node('div',[d.dataset,d.period].filter(Boolean).join(' · '),'help'),
+    node('p',d.pair+' · '+d.type_of_measure),node('p',d.corr,'estimate'),node('p','Sample: '+d.sampleSize),
+    node('p',d.Notes,'help'),node('p','Used in figure: '+d.figures,'help'));
+  if (fromList && map) map.setView(coord(d),Math.max(5,map.getZoom()),{animate:false});
+  list();
+  el('info').scrollTop = Math.max(0,card.getBoundingClientRect().top-el('info').getBoundingClientRect().top+el('info').scrollTop-4);
+}
+function clearDetail() {
+  nearby = null;
+  display(null);
+  list();
+  el('info').scrollTop = 0;
+}
+function list() {
+  const data = nearby || matches;
+  el('hits').textContent = data.length+' '+(nearby?'nearby ':'')+(data.length===1?'record':'records');
+  el('all').hidden = !nearby;
+  el('results').replaceChildren(...data.map(d => {
+    const b = node('button',null,d===selected?'active':'');
+    const label = node('span');
+    label.append(node('strong',d.region),node('small',d.paper+(d.dataset?' · '+d.dataset:'')));
+    b.append(node('span',null,'dot '+d.strength),label,node('em',value(d)));
+    b.onclick = () => display(d,true);
+    return b;
+  }));
+}
+function draw() {
+  if (!map) return;
+  layer.clearLayers();
+  const point = d => map.latLngToLayerPoint(coord(d));
+  // Collapse only markers whose symbols would overlap at the current zoom.
+  const groups = matches.map(d => ({center:point(d),items:[d]}));
+  let merged;
+  do {
+    merged = false;
+    for (let i=0;i<groups.length;i++) {
+      const g=groups[i];
+      for (let j=groups.length-1;j>i;j--) {
+        const h=groups[j];
+        const radius = q => q.items.length>1 ? 14 : 7;
+        if (g.center.distanceTo(h.center) >= radius(g)+radius(h)+2) continue;
+        g.center=g.center.multiplyBy(g.items.length).add(h.center.multiplyBy(h.items.length))
+          .divideBy(g.items.length+h.items.length);
+        g.items.push(...h.items);
+        groups.splice(j,1);
+        merged = true;
+      }
+    }
+  } while (merged);
+  for (const {center,items} of groups) {
+    const d=items[0],tip=node('div');
+    if (items.length===1) {
+      const marker = L.circleMarker(coord(d),{
+        radius:6,fillColor:colors[d.strength],fillOpacity:.95,color:'#fff',weight:1.4
+      }).addTo(layer);
+      tip.append(node('strong',d.region),node('div',d.paper),node('div',d.type_of_measure+(d.display_r==null?'':' · '+value(d))));
+      marker.bindTooltip(tip);
+      marker.on('click',()=>{ nearby=null;display(d); });
+    } else {
+      let start=0;
+      const segments=[];
+      for(const key of Object.keys(colors)) {
+        const n=items.filter(x=>x.strength===key).length;
+        if(!n) continue;
+        const end=start+360*n/items.length;
+        segments.push(colors[key]+' '+start+'deg '+end+'deg');
+        start=end;
+      }
+      const circle=node('div',null,'ring');
+      circle.style.background='conic-gradient('+segments.join(',')+')';
+      circle.append(node('span',items.length));
+      const pos=map.layerPointToLatLng(center);
+      const icon=L.divIcon({className:'group-icon',html:circle,iconSize:[28,28]});
+      const marker=L.marker(pos,{icon,title:'Show '+items.length+' records'}).addTo(layer);
+      tip.append(node('strong',items.length+' records'),node('div',Array.from(new Set(items.map(x=>x.region))).slice(0,4).join(' · ')));
+      marker.bindTooltip(tip);
+      marker.on('click',()=>{
+        nearby=items; display(null); list();
+        el('heading').scrollIntoView({block:'nearest'});
+        el('info').scrollTop=el('heading').getBoundingClientRect().top-el('info').getBoundingClientRect().top+el('info').scrollTop;
+        const bounds=L.latLngBounds(items.map(coord));
+        map.fitBounds(bounds,{maxZoom:Math.max(6,map.getZoom()),padding:[32,32],animate:false});
+      });
+    }
+  }
+}
+function filter() {
+  const terms = normalized(el('search').value.trim()).split(/\s+/);
+  const found=records.filter(d=>terms.every(t=>d.search.includes(t)));
+  matches=found.filter(d=>active.has(d.strength));
+  for (const b of document.querySelectorAll('.legend button')) {
+    b.setAttribute('aria-pressed',active.has(b.dataset.key));
+    b.querySelector('b').textContent=found.filter(d=>d.strength===b.dataset.key).length;
+  }
+  el('count').textContent=matches.length+' / '+records.length+' records';
+  clearDetail();
+  draw();
+}
+async function init() {
+  const response = await fetch('data.json',{cache:'no-cache'});
+  if (!response.ok) throw Error('Data unavailable');
+  records=await response.json();
+  for (const d of records) d.search=normalized([d.region,d.paper,d.dataset,d.period,d.pair,d.type_of_measure].join(' '));
+  records.sort((a,b)=>a.region.localeCompare(b.region,'en')||a.paper.localeCompare(b.paper,'en'));
+  for (const [key,label] of Object.entries(labels)) {
+    const b=node('button'); b.dataset.key=key;
+    b.append(node('span',null,'dot '+key),node('span',label),node('b'));
+    b.onclick=()=>{ if(active.has(key))active.delete(key);else active.add(key);filter(); };
+    document.querySelector('.legend').append(b);
+  }
+  if (window.L) {
+    map=L.map('map',{zoomSnap:.25,minZoom:0,maxZoom:12,worldCopyJump:false,maxBounds:[[-86,-191],[86,191]]});
+    home();
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+      noWrap:true,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+    }).addTo(map);
+    layer=L.layerGroup().addTo(map);
+    map.on('zoomend',draw);
+  } else el('map').textContent='Map unavailable. Use the searchable records to explore the data.';
+  el('search').oninput=filter;
+  el('all').onclick=clearDetail;
+  el('reset').onclick=()=>{el('search').value='';Object.keys(colors).forEach(k=>active.add(k));home();filter();};
+  filter();
+}
+init().catch(error=>{el('hits').textContent='Unable to load records. Try the CSV download.';console.error(error);});
