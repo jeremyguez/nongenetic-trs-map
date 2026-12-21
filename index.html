@@ -195,6 +195,25 @@
       .entry + .entry { border-top:1px solid #dbe3ed; margin-top:7px; padding-top:7px; }
       .tooltip-values { white-space:pre-line; color:#174f82; font-weight:600; font-variant-numeric:tabular-nums; }
       #results em { white-space:pre-line; text-align:right; min-width:58px; }
+      #detail .source { color:#175889; text-decoration:none; }
+      #detail .source:hover, #detail .source:focus-visible { text-decoration:underline; }
+      #detail .source span { white-space:nowrap; }
+      #detail .source svg { margin-left:.24em; width:.93em; height:.93em; vertical-align:-.05em; }
+      #detail .inline { gap:6px; margin-bottom:5px; }
+      #detail .resize { margin-left:auto; font-weight:600; font-size:14px; border:1px solid #c2d3e3; border-radius:5px; padding:2px 5px; white-space:nowrap; }
+      #detail .inline button:hover { background:#e0eefa; }
+      @media(min-width:901px) {
+        .app.expanded { grid-template-columns:minmax(0,1fr) clamp(408px,40vw,565px); }
+      }
+      .expanded #detail { font-size:18px; }
+      .expanded #detail .help, .expanded #results small, .expanded #results em,
+      .expanded .legend button, .expanded #search { font-size:16px; }
+      .expanded #detail h2 { font-size:20px; }
+      .expanded #results button { font-size:17px; }
+      @media(max-width:1020px) {
+        .expanded .legend button { font-size:14px; padding:5px; gap:5px; }
+      }
+      @media(max-width:420px) { .expanded .legend { grid-template-columns:1fr; } }
     </style>
   </head>
   <body>
@@ -227,6 +246,7 @@
       </aside>
     </div>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="sources.js"></script>
     <script src="map.js"></script>
   </body>
 </html>

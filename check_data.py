@@ -31,3 +31,10 @@ for r in bm19:
     sons, daughters = r["corr"].replace("−", "-").splitlines()
     assert sons.startswith("Sons ") and daughters.startswith("Daughters ")
     assert max(float(line.split()[1]) for line in (sons, daughters)) == r["display_r"]
+
+# Every displayed publication must have a unique external publication link.
+source_text = (root / "sources.js").read_text(encoding="utf-8")
+sources = json.loads(source_text.split("Object.freeze(", 1)[1].split(");", 1)[0])
+assert set(sources) == {r["paper"] for r in records}
+assert len(set(sources.values())) == len(sources)
+assert all(url.startswith("https://doi.org/10.") for url in sources.values())

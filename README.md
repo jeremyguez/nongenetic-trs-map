@@ -17,3 +17,7 @@ The interactive map reads `data.json`. The downloadable `data.csv` contains the 
 * [Borgerhoff Mulder et al. (2019)](https://doi.org/10.1098/rstb.2018.0076), Table 2, contributes 12 records (IDs 111–122). Each provides correlations for sons and daughters, standard errors and paired sample sizes. The map uses the larger signed correlation. Fieldwork periods and definitions follow the [population descriptions](https://doi.org/10.6084/m9.figshare.8223470.v2) where given. For the Kipsigis, paired sample sizes follow the main results table. The eleven 2009 estimates (IDs 40–50) are separate, including for populations represented in both publications.
 
 Code is distributed under the MIT license. Cite the review and the underlying studies when using these literature estimates.
+
+### Reading a record
+
+Click the author and year in the detail panel to open the publication via its DOI in a new tab. The A+ button enlarges the text and widens the panel on desktop. Use A− to return to the standard layout. The DOI lookup in `sources.js` uses the exact citation labels in `data.json`. Run `python check_data.py` after changes to verify coverage.

@@ -60,7 +60,38 @@ function display(d, fromList=false) {
   const title = node('div',null,'inline');
   const close = node('button','Close');
   close.onclick = clearDetail;
-  title.append(node('h2',d.paper),close);
+  const heading = node('h2');
+  const url = typeof sources !== 'undefined' && sources[d.paper];
+  if (url) {
+    const link = node('a',null,'source');
+    link.href=url;
+    link.target='_blank';
+    link.rel='noopener noreferrer';
+    link.title='Open publication in a new tab';
+    link.setAttribute('aria-label',d.paper+' (opens in a new tab)');
+    // Keep the icon with the year when long citations wrap.
+    const cut=d.paper.lastIndexOf(' ');
+    const year=node('span',d.paper.slice(cut+1));
+    year.insertAdjacentHTML('beforeend','<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3 10 14M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></svg>');
+    link.append(d.paper.slice(0,cut)+' ',year);
+    heading.append(link);
+  } else heading.textContent=d.paper;
+  const size = node('button',null,'resize');
+  const app=document.querySelector('.app');
+  function sizeLabel() {
+    const large=app.classList.contains('expanded');
+    size.textContent=large?'A−':'A+';
+    size.title=large?'Restore panel size':'Enlarge panel and text';
+    size.setAttribute('aria-label',size.title);
+  }
+  sizeLabel();
+  size.onclick=()=>{
+    app.classList.toggle('expanded');
+    sizeLabel();
+    if (map) map.invalidateSize({animate:false});
+    card.scrollIntoView({block:'nearest'});
+  };
+  title.append(heading,size,close);
   card.append(title,node('strong',d.region),node('div',[d.dataset,d.period].filter(Boolean).join(' · '),'help'),
     node('p',d.pair+' · '+d.type_of_measure),node('p',d.corr,'estimate'),node('p','Sample: '+d.sampleSize),
     node('p',d.Notes,'help'),node('p','Used in figure: '+d.figures,'help'));
