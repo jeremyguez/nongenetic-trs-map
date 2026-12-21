@@ -21,3 +21,17 @@ Code is distributed under the MIT license. Cite the review and the underlying st
 ### Reading a record
 
 Click the author and year in the detail panel to open the publication via its DOI in a new tab. The A+ button next to Reset map or in the open record enlarges the text and widens the panel on desktop. Use A− to return to the standard layout. The DOI lookup in `sources.js` uses the exact citation labels in `data.json`. Run `python check_data.py` after changes to verify coverage.
+
+## Reproducing Figure 2
+
+The [cohort data](figure2/figure2.csv) and [R script](figure2/figure2.R) reproduce the temporal analysis of 69 estimates from Western populations. Run the command below from the repository root with R and ggplot2 installed. To install ggplot2, run `install.packages("ggplot2")` in R.
+
+```sh
+Rscript --vanilla figure2/figure2.R
+```
+
+The script writes `figure2/figure2.pdf` and `figure2/figure2.png` and prints Spearman’s rank correlation (ρ = 0.56342441) and the coefficients of the descriptive logistic curve. We tested it with R 4.5.2, ggplot2 4.0.2 and Cairo graphics.
+
+Each row represents one plotted estimate. The `id` field identifies a point within Figure 2 and is independent of the map's record IDs. Use `paper`, `pub_year`, `population` and `cohort` to match estimates to Table S1. The `cohort` field documents the basis for the approximate birth year of the offspring generation (`year`). The `corr` field gives the parent–offspring correlation. The `basis` and `symbol` fields distinguish estimates based on total births (41 plus 11 with reconstructed dates) and surviving relatives (17). Several estimates come from the same publication.
+
+Both analyses give each estimate equal weight. The curve is a three-parameter logistic function fitted by nonlinear least squares. The shaded band marks the 1850–1910 birth cohorts as an approximate guide to the fertility decline in Western populations, following Frejka (2017, section 3.1, Figure 1). The band is illustrative and does not affect the estimates.
