@@ -12,7 +12,7 @@ const node = (tag, text, cls) => {
 };
 const coord = d => [d.lat,d.lon];
 function value(d) {
-  if (d.display_r != null) return String(d.display_r);
+  if (d.display_r != null) return d.corr.includes('≈') ? '≈'+d.display_r.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:8}) : String(d.display_r);
   if (d.type_of_measure==='Regression coefficient') return 'β '+d.corr.split(' ')[0];
   if (d.type_of_measure==='OLS slope') return 'b '+d.corr.split(' ')[0];
   if (d.type_of_measure==='Regression slope' && d.corr.includes('(')) {

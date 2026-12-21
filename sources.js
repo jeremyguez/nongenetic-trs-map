@@ -10,6 +10,7 @@ const sources = Object.freeze({
   "Borgerhoff Mulder et al. (2019)": "https://doi.org/10.1098/rstb.2018.0076",
   "Bresard (1950)": "https://doi.org/10.3917/popu.p1950.5n3.0566",
   "Clark et al. (2024)": "https://doi.org/10.1016/j.ehb.2024.101383",
+  "Dahlberg (2013)": "https://doi.org/10.4054/DemRes.2013.29.9",
   "Danziger and Neuman (1989)": "https://doi.org/10.1007/bf00599178",
   "Darlu (2019)": "https://doi.org/10.3917/adh.138.0119",
   "Duncan et al. (1965)": "https://doi.org/10.2307/2060135",

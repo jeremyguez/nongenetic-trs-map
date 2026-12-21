@@ -61,6 +61,8 @@ First-born 0.115, later-born 0.080
 By decade 0.063, 0.051, 0.047, 0.088, 0.106, 0.092",Figure 2 uses the six birth decades from the 1840s through the 1890s.,Jennings et al. (2012),40.76,-111.89,,moderate,0.115,1 and 2,,,,,
 25,1876–2004,"Saba, Dutch Caribbean","1,628 daughters and 1,603 sons",Mother–offspring,Pearson r,"Daughters 0.084
 Sons 0.081","Cohort-relative numbers of children ever born (Table 1). The stratified analysis in Table 2 includes 2,728 pairs.",Jennings and Leslie (2013),17.63,-63.23,,low,0.084,1,,,,,
+123,1940–1958 birth cohorts,Sweden,"1,096,120 men and 1,312,960 women (full study)",Father–son and mother–daughter,Pearson r,"Father–son ≈0.06
+Mother–daughter ≈0.10","Completed fertility at age 50 for men and 45 for women. The map uses the larger of the two approximate levels reported across cohorts (p. 239, dotted lines in Figs. 1 and 2). Neither is a pooled correlation.",Dahlberg (2013),59.33,18.07,Swedish registers,moderate,0.1,1,,,,,
 26,1970 cohort,Sweden,1970 birth cohort observed to age 38,Mother or father and offspring,Correlation,"Mother–daughter 0.12
 Father–daughter 0.10
 Mother–son 0.05

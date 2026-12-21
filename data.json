@@ -682,6 +682,28 @@
     "ever_married_only": null
   },
   {
+    "ID": 123,
+    "period": "1940–1958 birth cohorts",
+    "region": "Sweden",
+    "sampleSize": "1,096,120 men and 1,312,960 women (full study)",
+    "pair": "Father–son and mother–daughter",
+    "type_of_measure": "Pearson r",
+    "corr": "Father–son ≈0.06\nMother–daughter ≈0.10",
+    "Notes": "Completed fertility at age 50 for men and 45 for women. The map uses the larger of the two approximate levels reported across cohorts (p. 239, dotted lines in Figs. 1 and 2). Neither is a pooled correlation.",
+    "paper": "Dahlberg (2013)",
+    "lat": 59.33,
+    "lon": 18.07,
+    "dataset": "Swedish registers",
+    "strength": "moderate",
+    "display_r": 0.1,
+    "figures": "1",
+    "r_total": null,
+    "se_total": null,
+    "r_survival": null,
+    "se_survival": null,
+    "ever_married_only": null
+  },
+  {
     "ID": 26,
     "period": "1970 cohort",
     "region": "Sweden",
