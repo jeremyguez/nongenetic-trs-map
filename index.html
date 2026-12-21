@@ -118,7 +118,7 @@
       }
 
       /* Search */
-      .search-wrap { position: relative; }
+      .search-wrap { position: relative; margin-top:6px; }
       .search-wrap input {
         width: 100%;
         padding: 10px 12px 10px 34px;
@@ -200,8 +200,11 @@
       #detail .source span { white-space:nowrap; }
       #detail .source svg { margin-left:.24em; width:.93em; height:.93em; vertical-align:-.05em; }
       #detail .inline { gap:6px; margin-bottom:5px; }
-      #detail .resize { margin-left:auto; font-weight:600; font-size:14px; border:1px solid #c2d3e3; border-radius:5px; padding:2px 5px; white-space:nowrap; }
-      #detail .inline button:hover { background:#e0eefa; }
+      .inline .panel-size { margin-left:auto; font-weight:600; font-size:14px; border:1px solid #c2d3e3; border-radius:5px; padding:2px 5px; white-space:nowrap; }
+      .inline .panel-size:hover, #detail .inline button:hover { background:#e0eefa; }
+      .inline #panel-size { font-size:16px; padding:4px 9px; color:#154f84; background:#edf5ff; border-color:#a6c2df; }
+      .inline #panel-size:hover { background:#dcecff; }
+      .expanded details.help, .expanded details.help summary { font-size:16px; }
       @media(min-width:901px) {
         .app.expanded { grid-template-columns:minmax(0,1fr) clamp(408px,40vw,565px); }
       }
@@ -229,7 +232,7 @@
       <aside id="info">
         <noscript>Enable JavaScript to explore the map or download the CSV.</noscript>
         <section class="panel-section">
-          <div class="inline"><label for="search" class="section-title" style="margin:0">Find records</label><button id="reset">Reset map</button></div>
+          <div class="inline"><label for="search" class="section-title" style="margin:0">Find records</label><button type="button" class="panel-size" id="panel-size" aria-label="Enlarge panel and text" title="Enlarge panel and text">A+</button><button id="reset">Reset map</button></div>
           <div class="search-wrap"><input id="search" type="search" placeholder="Author, region, survey or year…"></div>
           <div class="legend" aria-label="Filter by parent–offspring correlation"></div>
           <details class="help"><summary>How to read the map</summary>
@@ -247,6 +250,6 @@
     </div>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="sources.js"></script>
-    <script src="map.js"></script>
+    <script src="map.js?v=panel2"></script>
   </body>
 </html>

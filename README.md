@@ -20,4 +20,4 @@ Code is distributed under the MIT license. Cite the review and the underlying st
 
 ### Reading a record
 
-Click the author and year in the detail panel to open the publication via its DOI in a new tab. The A+ button enlarges the text and widens the panel on desktop. Use A− to return to the standard layout. The DOI lookup in `sources.js` uses the exact citation labels in `data.json`. Run `python check_data.py` after changes to verify coverage.
+Click the author and year in the detail panel to open the publication via its DOI in a new tab. The A+ button next to Reset map or in the open record enlarges the text and widens the panel on desktop. Use A− to return to the standard layout. The DOI lookup in `sources.js` uses the exact citation labels in `data.json`. Run `python check_data.py` after changes to verify coverage.

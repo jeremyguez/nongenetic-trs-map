@@ -50,6 +50,19 @@ function home() {
   const {x:width,y:height}=map.getSize();
   map.setView([22,12], Math.max(0, Math.floor(4*Math.log2(Math.min((width-40)/191,(height-40)/91)))/4), {animate:false});
 }
+function togglePanelSize(event) {
+  const large=document.querySelector('.app').classList.toggle('expanded');
+  for (const button of document.querySelectorAll('.panel-size')) {
+    button.textContent=large?'A−':'A+';
+    button.title=large?'Restore panel size':'Enlarge panel and text';
+    button.setAttribute('aria-label',button.title);
+  }
+  if (map) map.invalidateSize({animate:false});
+  if (event.currentTarget.closest('#detail')) {
+    el('info').scrollTop+=el('detail').getBoundingClientRect().top-el('info').getBoundingClientRect().top-4;
+  }
+}
+el('panel-size').onclick=togglePanelSize;
 function display(d, fromList=false) {
   selected = d;
   const card = el('detail');
@@ -76,21 +89,10 @@ function display(d, fromList=false) {
     link.append(d.paper.slice(0,cut)+' ',year);
     heading.append(link);
   } else heading.textContent=d.paper;
-  const size = node('button',null,'resize');
-  const app=document.querySelector('.app');
-  function sizeLabel() {
-    const large=app.classList.contains('expanded');
-    size.textContent=large?'A−':'A+';
-    size.title=large?'Restore panel size':'Enlarge panel and text';
-    size.setAttribute('aria-label',size.title);
-  }
-  sizeLabel();
-  size.onclick=()=>{
-    app.classList.toggle('expanded');
-    sizeLabel();
-    if (map) map.invalidateSize({animate:false});
-    card.scrollIntoView({block:'nearest'});
-  };
+  const size = el('panel-size').cloneNode(true);
+  size.removeAttribute('id');
+  size.classList.add('resize');
+  size.onclick=togglePanelSize;
   title.append(heading,size,close);
   card.append(title,node('strong',d.region),node('div',[d.dataset,d.period].filter(Boolean).join(' · '),'help'),
     node('p',d.pair+' · '+d.type_of_measure),node('p',d.corr,'estimate'),node('p','Sample: '+d.sampleSize),
