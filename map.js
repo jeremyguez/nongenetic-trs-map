@@ -12,6 +12,7 @@ const node = (tag, text, cls) => {
 };
 const coord = d => [d.lat,d.lon];
 function value(d) {
+  if (d.ID===29) return 'ρ '+d.display_r+' (subgroup)';
   if (d.display_r != null) return d.corr.includes('≈') ? '≈'+d.display_r.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:8}) : String(d.display_r);
   if (d.type_of_measure==='Regression coefficient') return 'β '+d.corr.split(' ')[0];
   if (d.type_of_measure==='OLS slope') return 'b '+d.corr.split(' ')[0];
@@ -21,7 +22,7 @@ function value(d) {
   if (d.type_of_measure==='Regression slope') return d.corr;
   if (d.type_of_measure==='Regression estimates') return d.corr.replace(', ', '\n');
   if (d.type_of_measure==='Explained variance (R²)') return 'R² ≈ 2%';
-  if (d.type_of_measure==='χ² test') return d.corr;
+  if (d.type_of_measure==='Cross-tabulation') return 'Cross-tab';
   return d.type_of_measure.includes('correlation')?'Other r':'Slopes';
 }
 function addEstimate(tip,d) {
