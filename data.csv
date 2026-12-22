@@ -30,23 +30,23 @@ Range by age and spousal sibship similarity 0.119–0.274",Figure 2 uses the two
 55–64  0.154
 65–74  0.143
 75+  0.104",Same NSFH series as Murphy and Wang (2001). Counted once in Figure 2 under the latter study.,Murphy (1999),39.5,-98.35,NSFH,high,0.229,1,,,,,
-16,1986,Great Britain,218 aged 55–64,Siblings and adult children,Correlation,0.027,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),53,-2,ISSP,low,0.027,1 and 2,,,,,
-17,1986,West Germany,396 aged 55–64,Siblings and adult children,Correlation,0.058,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),51,9,ISSP,low,0.058,1 and 2,,,,,
-18,1986,USA,178 aged 55–64,Siblings and adult children,Correlation,0.165,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),39.5,-98.35,ISSP,moderate,0.165,1 and 2,,,,,
-19,1986,Austria,195 aged 55–64,Siblings and adult children,Correlation,0.221,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),48.21,16.37,ISSP,high,0.221,1 and 2,,,,,
-20,1986,Hungary,130 aged 55–64,Siblings and adult children,Correlation,0.189,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),47.5,19.04,ISSP,moderate,0.189,1 and 2,,,,,
-51,1986,Australia,158 aged 55–64,Siblings and adult children,Correlation,0.129,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),-25,133,ISSP,moderate,0.129,1 and 2,,,,,
-52,1986,Italy,159 aged 55–64,Siblings and adult children,Correlation,0.117,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),42.5,12.5,ISSP,moderate,0.117,1 and 2,,,,,
+16,1986,Great Britain,218 aged 55–64,Siblings and adult children,Correlation,0.027,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),53,-2,ISSP,low,0.027,1,,,,,
+17,1986,West Germany,396 aged 55–64,Siblings and adult children,Correlation,0.058,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),51,9,ISSP,low,0.058,1,,,,,
+18,1986,USA,178 aged 55–64,Siblings and adult children,Correlation,0.165,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),39.5,-98.35,ISSP,moderate,0.165,1,,,,,
+19,1986,Austria,195 aged 55–64,Siblings and adult children,Correlation,0.221,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),48.21,16.37,ISSP,high,0.221,1,,,,,
+20,1986,Hungary,130 aged 55–64,Siblings and adult children,Correlation,0.189,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),47.5,19.04,ISSP,moderate,0.189,1,,,,,
+51,1986,Australia,158 aged 55–64,Siblings and adult children,Correlation,0.129,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),-25,133,ISSP,moderate,0.129,1,,,,,
+52,1986,Italy,159 aged 55–64,Siblings and adult children,Correlation,0.117,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),42.5,12.5,ISSP,moderate,0.117,1,,,,,
 21,1987–1988,USA,"Ages 45–54 (1,528), 55–64 (1,356), 65–74 (1,200), 75+ (797)",Parent–offspring,Correlation,0.104 (75+); 0.143 (65–74); 0.154 (55–64); 0.177 (45–54),Table II. Figure 2 uses these four NSFH groups. See also Murphy (1999).,Murphy and Wang (2001),39.5,-98.35,NSFH,moderate,0.177,1 and 2,,,,,
 53,1990s,Italy,"4,811 women",Mother–daughter,Correlation,"<30  0.288
 30–34  0.250
 35–39  0.248
 40–44  0.258
 45–49  0.237",Table IV. Figure 2 uses age groups starting at 40 years.,Murphy and Wang (2001),42.5,12.5,Fertility and Family Surveys,high,0.288,1 and 2,,,,,
-54,1990s,Norway,"4,017 women",Mother–daughter,Correlation,"<30  0.165
+54,1988–1989,Norway,"4,017 women",Mother–daughter,Correlation,"<30  0.165
 30–34  0.125
 35–39  0.162
-40–44  0.091",Table IV. Figure 2 uses age groups starting at 40 years.,Murphy and Wang (2001),61,9,Fertility and Family Surveys,moderate,0.165,1 and 2,,,,,
+40–44  0.091",Table IV. Women aged 40–44 in this survey were born in 1945.,Murphy and Wang (2001),61,9,Fertility and Family Surveys,moderate,0.165,1 and 2,,,,,
 55,1990s,Poland,"4,167 women",Mother–daughter,Correlation,"<30  0.170
 30–34  0.235
 35–39  0.243
@@ -62,11 +62,11 @@ By decade 0.063, 0.051, 0.047, 0.088, 0.106, 0.092",Figure 2 uses the six birth 
 25,1876–2004,"Saba, Dutch Caribbean","1,628 daughters and 1,603 sons",Mother–offspring,Pearson r,"Daughters 0.084
 Sons 0.081","Cohort-relative numbers of children ever born (Table 1). The stratified analysis in Table 2 includes 2,728 pairs.",Jennings and Leslie (2013),17.63,-63.23,,low,0.084,1,,,,,
 123,1940–1958 birth cohorts,Sweden,"1,096,120 men and 1,312,960 women (full study)",Father–son and mother–daughter,Pearson r,"Father–son ≈0.06
-Mother–daughter ≈0.10","Completed fertility at age 50 for men and 45 for women. The map uses the larger of the two approximate levels reported across cohorts (p. 239, dotted lines in Figs. 1 and 2). Neither is a pooled correlation.",Dahlberg (2013),59.33,18.07,Swedish registers,moderate,0.1,1,,,,,
+Mother–daughter ≈0.10","Completed fertility at age 50 for men and 45 for women. The map uses the larger of the two approximate levels reported across cohorts (p. 239, dotted lines in Figs. 1 and 2). Neither is a pooled correlation. Figure 2 uses 19 annual mother–daughter correlations digitized from the dotted line in the original Figure 2.",Dahlberg (2013),59.33,18.07,Swedish registers,moderate,0.1,1 and 2,,,,,
 26,1970 cohort,Sweden,1970 birth cohort observed to age 38,Mother or father and offspring,Correlation,"Mother–daughter 0.12
 Father–daughter 0.10
 Mother–son 0.05
-Father–son 0.03",Figure 2 uses 0.12. The same cohort also shows grandparent (0.03–0.05) and aunt/uncle (0.02–0.05) associations.,Kolk (2014),59.33,18.07,,moderate,0.12,1 and 2,,,,,
+Father–son 0.03","Follow-up ended at age 38, so this cohort is excluded from Figure 2. The same cohort also shows grandparent (0.03–0.05) and aunt/uncle (0.02–0.05) associations.",Kolk (2014),59.33,18.07,,moderate,0.12,1,,,,,
 27,1850–1889 birth cohorts,Sweden,"5,008 mother–daughter and 4,670 mother-in-law pairs",Women and mothers or mothers-in-law,Correlation,"Mother 0.0849
 Mother-in-law 0.0456
 By decade 0.112, 0.108, 0.075, 0.0549",Figure 2 uses the four mother–daughter estimates from the 1850s through the 1880s.,Rotering (2017),59.33,17.07,,moderate,0.112,1 and 2,,,,,
@@ -76,16 +76,16 @@ Men 0.123, 0.136, 0.146, 0.143, 0.131, 0.112, 0.111","Five-year cohorts starting
 29,1744–1974,"Béarn, France","1,548 unions",Parent–Child,Spearman ρ,"0.359 in the subgroup combining farming, inheritance and consanguinity",The earlier estimate of 0.015 is reported under Bocquet-Appel and Jakobi (1993).,Darlu (2019),43.3,-0.7,,high,0.359,1,,,,,
 30,2011,Spain,"6,282 individuals",Parent–Child,Regression slope,0.04–0.09,Estimates vary with education.,Morales (2021),41.03,-4.62,,other,,1,,,,,
 31,1962–1972,Romania,"Various censuses, about 140,000 individuals",Mother–Daughter,Regression estimates,"0.04–0.07 (OLS), 0.02–0.04 (RDD)",Ordinary least squares and regression discontinuity estimates are reported separately.,Gutierrez (2022),44.43,26.1,,other,,1,,,,,
-32,1901–1946 birth cohorts,Spain,"74,592 individuals",Parent–Child,Correlation,"≈0.070, 0.053, 0.072, 0.078, 0.098, 0.080, 0.108, 0.114, 0.155","Figure 2 uses values read from the authors’ Figure 3 for 1901–09, five-year cohorts from 1910–44 and 1945–46.",Requena and Reher (2023),40,-3.7,,moderate,0.155,1 and 2,,,,,
+32,1901–1946 birth cohorts,Spain,"74,592 individuals",Parent–Child,Correlation,"≈0.068, 0.051, 0.072, 0.077, 0.097, 0.080, 0.109, 0.113, 0.155","Figure 2 uses values read from the authors’ Figure 3 for 1901–09, five-year cohorts from 1910–44 and 1945–46.",Requena and Reher (2023),40,-3.7,,moderate,0.155,1 and 2,,,,,
 34,1608–1800,Québec,"3,905 mother–daughter pairs for total births",Parent–offspring,Correlation,"Total births 0.05 (mother–daughter), 0.01 (paternal)
 Established in colony 0.12 and 0.11",Figure 2 uses 0.05. The date 1680 approximates the daughters’ cohort from the maternal marriage cutoff.,Gagnon and Heyer (2001),46.81,-71.21,PRDH database,low,0.05,1 and 2,,,,,
 35,1744–1889,France (Arthez-d’Asson),257 parent–offspring and 200 sibling observations,Parent–offspring and siblings,Correlation,"Parent–offspring 0.015
 Brother–sister 0.185",Parents born before 1789. Figure 2 uses only the intergenerational value.,Bocquet-Appel and Jakobi (1993),43.09,-0.25,,low,0.015,1 and 2,,,,,
-36,1985,Canada,Women aged 55–59 through 85+,Living siblings and children,Correlation,"0.3138, 0.3266, 0.2407, 0.1874, −0.0578, 0.0943, 0.1663","Five-year age groups, then 85+. Figure 2 uses all seven estimates. Working paper, Table 3C.",Pullum and Wolf (1991),55,-106,General Social Survey,high,0.3266,1 and 2,,,,,
+36,1985,Canada,Women aged 55–59 through 85+,Living siblings and children,Correlation,"0.3138, 0.3266, 0.2407, 0.1874, −0.0578, 0.0943, 0.1663",Table 5C. Only siblings and children alive in 1985 were counted.,Pullum and Wolf (1991),55,-106,General Social Survey,high,0.3266,1,,,,,
 37,1984,USA,Women aged 55–59 through 90+,Living sisters and daughters,Correlation,"0.0916, 0.0246, 0.0686, 0.0738, 0.0825, 0.0710, 0.0886, −0.1346","Five-year age groups, then 90+. Working paper, Table 3B.",Pullum and Wolf (1991),39.5,-98.35,Supplement on Aging,low,0.0916,1,,,,,
 38,1981–1982 survey,West Germany,"729, 727 and 709 women",Siblings and children ever born,Correlation,"1949–51  0.1519
 1939–41  0.2127
-1929–31  0.1552","Figure 2 uses the two older birth cohorts. Working paper, Table 3D.",Pullum and Wolf (1991),51,9,German Life History Survey,high,0.2127,1 and 2,,,,,
+1929–31  0.1552","Figure 2 uses the two older cohorts. We follow Table 5D and Murphy (1999, p. 137) despite the ambiguous kinship description on p. 407.",Pullum and Wolf (1991),51,9,German Life History Survey,high,0.2127,1 and 2,,,,,
 39,1974,Israel,708 aged 35+,Siblings and children ever born,Correlation,0.286,"Same survey as Danziger and Neuman (1989). Working paper, Table 3E.",Pullum and Wolf (1991),32.05,35.0,Labour Mobility Survey,high,0.286,1,,,,,
 56,1984,Hungary,Women aged 55–59 through 90+,Children and grandchildren,Kin-count correlation,"0.7431, 0.8070, 0.8255, 0.8337, 0.8349, 0.8039, 0.7859, 0.7043","Five-year age groups, then 90+. Counts of living relatives. Working paper, Table 3A.",Pullum and Wolf (1991),47.5,19.04,Microcensus,other,,1,,,,,
 40,2006,Indonesia (Lamalera),121,Parent–Child,Regression coefficient,0.161 (SE 0.174),"Offspring surviving to age five. Sedentary fishers, trade, and some farming.",Borgerhoff Mulder et al. (2009),-8.57,123.4,,other,,1,,,,,
@@ -100,7 +100,7 @@ Brother–sister 0.185",Parents born before 1789. Figure 2 uses only the interge
 49,1981–1990,Kenya (Kipsigis),270,Parent–Child,Regression coefficient,0.213 (SE 0.106),Offspring surviving to age five. Farmers with livestock.,Borgerhoff Mulder et al. (2009),0.25,35.2,,other,,1,,,,,
 50,1800–1888,Sweden (Skellefteå),"2,515",Parent–Child,Regression coefficient,0.010 (SE 0.028),Offspring surviving to age five. Farmers with diverse off‐farm occupations.,Borgerhoff Mulder et al. (2009),64.75,20.95,,other,,1,,,,,
 57,First generation born 1740–1800,UK,"1,003 observations in the expanded sample",Sibship and own children,Correlation,"Expanded sample 0.059 (SE 0.031)
-Generations I–III 0.168, 0.036, 0.021","British peerage, male lines. Generations overlap with the expanded sample used in Figure 2. Independent replication of Pearson.",Williams and Williams (1974),52,-2.03,,low,0.059,1 and 2,,,,,
+Generations I–III 0.168, 0.036, 0.021","British peerage, male lines. Figure 2 uses the expanded sample once, dated to c. 1800 assuming 30 years per generation.",Williams and Williams (1974),52,-2.03,,low,0.059,1 and 2,,,,,
 58,1870–1930,"Québec, Canada","10,589 individuals in Saguenay–Lac-Saint-Jean",Parent–offspring,Correlation,"Overall 0.161
 Men 0.144
 Women 0.174",Marriage in the population serves as a proxy for local reproduction.,Austerlitz and Heyer (1998),48.45,-71.5,,moderate,0.174,1,,,,,
