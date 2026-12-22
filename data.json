@@ -9,8 +9,8 @@
     "corr": "I  0.0418\nII  0.2096\nIII  0.1045\nIV  0.2130",
     "Notes": "Tables I–IV. I includes multiple daughters per family. II–IV use one daughter, from the peerage, landed gentry and peerage/baronetage, respectively. IV requires 15 years of marriage in both generations.",
     "paper": "Pearson et al. (1899)",
-    "lat": 52.0,
-    "lon": -2.03,
+    "lat": 53.836,
+    "lon": -2.423,
     "dataset": "",
     "strength": "high",
     "display_r": 0.213,
@@ -19,7 +19,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Great Britain · shared national marker"
   },
   {
     "ID": 110,
@@ -31,8 +32,8 @@
     "corr": "V  0.0514\nVI  0.0656\nVII  0.1161",
     "Notes": "V includes multiple sons. VI (peerage) and VII (landed gentry) use one son per family. VII requires 15 years of marriage in both generations.",
     "paper": "Pearson et al. (1899)",
-    "lat": 52,
-    "lon": -2.03,
+    "lat": 53.836,
+    "lon": -2.423,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.1161,
@@ -41,7 +42,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Great Britain · shared national marker"
   },
   {
     "ID": 2,
@@ -53,8 +55,8 @@
     "corr": "Overall: 0.124, Urban: 0.111, Rural: 0.104",
     "Notes": "Oregon students reported family sizes. Figure 2 uses the overall estimate (estimated cohort 1882).",
     "paper": "Huestis and Maxwell (1932)",
-    "lat": 44.0,
-    "lon": -120.0,
+    "lat": 44.045,
+    "lon": -123.073,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.124,
@@ -63,7 +65,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "University of Oregon, Eugene · survey site"
   },
   {
     "ID": 3,
@@ -75,8 +78,8 @@
     "corr": "0.265 (paternal) 0.237 (maternal)",
     "Notes": "Farm operators’ sons. Murphy (1999) reconstructed the correlations from grouped data.",
     "paper": "Bresard (1950)",
-    "lat": 46.0,
-    "lon": 2.0,
+    "lat": 46.574,
+    "lon": 2.459,
     "dataset": "",
     "strength": "high",
     "display_r": 0.265,
@@ -85,7 +88,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 4,
@@ -97,8 +101,8 @@
     "corr": "0.187",
     "Notes": "Birth year estimated at 1900 for Figure 2.",
     "paper": "Berent (1953)",
-    "lat": 53.0,
-    "lon": -2.1,
+    "lat": 53.836,
+    "lon": -2.423,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.187,
@@ -107,7 +111,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Great Britain · shared national marker"
   },
   {
     "ID": 5,
@@ -119,8 +124,8 @@
     "corr": "0.09 (women, not significant), -0.05 (men, not significant), 0.29 (partners with same sibship size, significant)",
     "Notes": "Efficient planners. The 0.29 estimate is restricted to spouses with equal sibship sizes.",
     "paper": "Kantner and Potter (1954)",
-    "lat": 39.77,
-    "lon": -86.16,
+    "lat": 39.768,
+    "lon": -86.158,
     "dataset": "",
     "strength": "high",
     "display_r": 0.29,
@@ -129,7 +134,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Indianapolis · city"
   },
   {
     "ID": 6,
@@ -141,8 +147,8 @@
     "corr": "Wife’s and husband’s siblings, respectively, 0.25 and 0.22 (transformed, 0.25 and 0.15). Friends, 0.40.",
     "Notes": "Horizontal associations. The estimate for friends concerns inefficient planners (N = 268).",
     "paper": "Potter and Kantner (1955)",
-    "lat": 39.77,
-    "lon": -86.16,
+    "lat": 39.768,
+    "lon": -86.158,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -151,7 +157,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Indianapolis · city"
   },
   {
     "ID": 7,
@@ -163,8 +170,8 @@
     "corr": "0.066 (1955) 0.061 (1962) 0.111 (1962 older cohort)",
     "Notes": "Separate estimates by survey and age group.",
     "paper": "Duncan et al. (1965)",
-    "lat": 39.5,
-    "lon": -98.35,
+    "lat": 39.77,
+    "lon": -99.066,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -173,7 +180,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Contiguous United States · shared national marker"
   },
   {
     "ID": 8,
@@ -185,8 +193,8 @@
     "corr": "0.21 (1st to 2nd gen, fathers) 0.23 (1st to 2nd gen, mothers) 0.17 (2nd to 3rd gen, fathers) 0.24 (2nd to 3rd gen, mothers) -0.03 (3rd to 4th gen, fathers) -0.15 (3rd to 4th gen, mothers)",
     "Notes": "Four generations. The direction changes in the final transition.",
     "paper": "Wise and Condie (1975)",
-    "lat": 40.76,
-    "lon": -111.89,
+    "lat": 39.277,
+    "lon": -111.653,
     "dataset": "",
     "strength": "high",
     "display_r": 0.24,
@@ -195,7 +203,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Utah · state centre"
   },
   {
     "ID": 9,
@@ -207,8 +216,8 @@
     "corr": "0.177",
     "Notes": "White non-Catholic women aged 35 or older. Table 5 does not give a separate N for this correlation.",
     "paper": "Ben-Porath (1975)",
-    "lat": 39.5,
-    "lon": -98.35,
+    "lat": 39.77,
+    "lon": -99.066,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.177,
@@ -217,7 +226,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Contiguous United States · shared national marker"
   },
   {
     "ID": 10,
@@ -229,8 +239,8 @@
     "corr": "0.089 (mother’s siblings), nonsignificant (father’s siblings)",
     "Notes": "The association with maternal sibship size persists across specifications. Paternal wages show no clear effect.",
     "paper": "Danziger and Neuman (1989)",
-    "lat": 31.05,
-    "lon": 34.85,
+    "lat": 31.313,
+    "lon": 35.004,
     "dataset": "Labour Mobility Survey",
     "strength": "other",
     "display_r": null,
@@ -239,7 +249,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 11,
@@ -251,8 +262,8 @@
     "corr": "Overall 0.140\nFirst-born 0.256, later-born 0.132\nSame lifestyle 0.218, changed 0.118\nSatisfied 0.175, dissatisfied 0.022\nFirst-born, same lifestyle 0.419",
     "Notes": "Sociological sibship. In these simple regressions the standardized slope equals r. The last subgroup has 62 women. Figure 2 uses 0.140.",
     "paper": "Johnson and Stokes (1976)",
-    "lat": 41.2,
-    "lon": -77.19,
+    "lat": 40.879,
+    "lon": -77.801,
     "dataset": "",
     "strength": "high",
     "display_r": 0.419,
@@ -261,7 +272,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Pennsylvania · state centre"
   },
   {
     "ID": 12,
@@ -273,8 +285,8 @@
     "corr": "0.0206 (P = 0.031)",
     "Notes": "14 parishes. Excluding Earsdon, r = 0.0116 (p = 0.244). Figure 2 uses all parishes.",
     "paper": "Langford and Wilson (1985)",
-    "lat": 51.0,
-    "lon": -2.5,
+    "lat": 52.564,
+    "lon": -1.46,
     "dataset": "",
     "strength": "low",
     "display_r": 0.0206,
@@ -283,7 +295,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "14 English parishes · England centre"
   },
   {
     "ID": 13,
@@ -295,8 +308,8 @@
     "corr": "≈2% of variance explained by total number of sibs",
     "Notes": "Combined sibship sizes of the two spouses.",
     "paper": "Murphy (1987)",
-    "lat": 51.0,
-    "lon": -1.0,
+    "lat": 53.836,
+    "lon": -2.423,
     "dataset": "Family Formation Survey",
     "strength": "other",
     "display_r": null,
@@ -305,7 +318,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Great Britain · shared national marker"
   },
   {
     "ID": 14,
@@ -317,8 +331,8 @@
     "corr": "40–44 years 0.131\n45–49 years 0.143\nRange by age and spousal sibship similarity 0.119–0.274",
     "Notes": "Figure 2 uses the two estimates for all women.",
     "paper": "Murphy (1999)",
-    "lat": 51.0,
-    "lon": 0.0,
+    "lat": 53.836,
+    "lon": -2.423,
     "dataset": "Family Formation Survey",
     "strength": "high",
     "display_r": 0.274,
@@ -327,7 +341,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Great Britain · shared national marker"
   },
   {
     "ID": 15,
@@ -339,8 +354,8 @@
     "corr": "35–44  0.229\n45–54  0.177\n55–64  0.154\n65–74  0.143\n75+  0.104",
     "Notes": "Same NSFH series as Murphy and Wang (2001). Counted once in Figure 2 under the latter study.",
     "paper": "Murphy (1999)",
-    "lat": 39.5,
-    "lon": -98.35,
+    "lat": 39.77,
+    "lon": -99.066,
     "dataset": "NSFH",
     "strength": "high",
     "display_r": 0.229,
@@ -349,7 +364,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Contiguous United States · shared national marker"
   },
   {
     "ID": 16,
@@ -361,8 +377,8 @@
     "corr": "0.027",
     "Notes": "Table I. Living adult siblings and children (18+).",
     "paper": "Murphy and Wang (2001)",
-    "lat": 53,
-    "lon": -2,
+    "lat": 53.836,
+    "lon": -2.423,
     "dataset": "ISSP",
     "strength": "low",
     "display_r": 0.027,
@@ -371,7 +387,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Great Britain · shared national marker"
   },
   {
     "ID": 17,
@@ -383,8 +400,8 @@
     "corr": "0.058",
     "Notes": "Table I. Living adult siblings and children (18+).",
     "paper": "Murphy and Wang (2001)",
-    "lat": 51,
-    "lon": 9,
+    "lat": 50.545,
+    "lon": 9.446,
     "dataset": "ISSP",
     "strength": "low",
     "display_r": 0.058,
@@ -393,7 +410,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "West Germany · regional centre"
   },
   {
     "ID": 18,
@@ -405,8 +423,8 @@
     "corr": "0.165",
     "Notes": "Table I. Living adult siblings and children (18+).",
     "paper": "Murphy and Wang (2001)",
-    "lat": 39.5,
-    "lon": -98.35,
+    "lat": 39.77,
+    "lon": -99.066,
     "dataset": "ISSP",
     "strength": "moderate",
     "display_r": 0.165,
@@ -415,7 +433,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Contiguous United States · shared national marker"
   },
   {
     "ID": 19,
@@ -427,8 +446,8 @@
     "corr": "0.221",
     "Notes": "Table I. Living adult siblings and children (18+).",
     "paper": "Murphy and Wang (2001)",
-    "lat": 48.21,
-    "lon": 16.37,
+    "lat": 47.592,
+    "lon": 14.116,
     "dataset": "ISSP",
     "strength": "high",
     "display_r": 0.221,
@@ -437,7 +456,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 20,
@@ -449,8 +469,8 @@
     "corr": "0.189",
     "Notes": "Table I. Living adult siblings and children (18+).",
     "paper": "Murphy and Wang (2001)",
-    "lat": 47.5,
-    "lon": 19.04,
+    "lat": 47.168,
+    "lon": 19.39,
     "dataset": "ISSP",
     "strength": "moderate",
     "display_r": 0.189,
@@ -459,7 +479,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 51,
@@ -471,8 +492,8 @@
     "corr": "0.129",
     "Notes": "Table I. Living adult siblings and children (18+).",
     "paper": "Murphy and Wang (2001)",
-    "lat": -25,
-    "lon": 133,
+    "lat": -25.63,
+    "lon": 134.218,
     "dataset": "ISSP",
     "strength": "moderate",
     "display_r": 0.129,
@@ -481,7 +502,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 52,
@@ -493,8 +515,8 @@
     "corr": "0.117",
     "Notes": "Table I. Living adult siblings and children (18+).",
     "paper": "Murphy and Wang (2001)",
-    "lat": 42.5,
-    "lon": 12.5,
+    "lat": 42.702,
+    "lon": 12.205,
     "dataset": "ISSP",
     "strength": "moderate",
     "display_r": 0.117,
@@ -503,7 +525,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 21,
@@ -515,8 +538,8 @@
     "corr": "0.104 (75+); 0.143 (65–74); 0.154 (55–64); 0.177 (45–54)",
     "Notes": "Table II. Figure 2 uses these four NSFH groups. See also Murphy (1999).",
     "paper": "Murphy and Wang (2001)",
-    "lat": 39.5,
-    "lon": -98.35,
+    "lat": 39.77,
+    "lon": -99.066,
     "dataset": "NSFH",
     "strength": "moderate",
     "display_r": 0.177,
@@ -525,7 +548,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Contiguous United States · shared national marker"
   },
   {
     "ID": 53,
@@ -537,8 +561,8 @@
     "corr": "<30  0.288\n30–34  0.250\n35–39  0.248\n40–44  0.258\n45–49  0.237",
     "Notes": "Table IV. Figure 2 uses age groups starting at 40 years.",
     "paper": "Murphy and Wang (2001)",
-    "lat": 42.5,
-    "lon": 12.5,
+    "lat": 42.702,
+    "lon": 12.205,
     "dataset": "Fertility and Family Surveys",
     "strength": "high",
     "display_r": 0.288,
@@ -547,7 +571,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 54,
@@ -559,8 +584,8 @@
     "corr": "<30  0.165\n30–34  0.125\n35–39  0.162\n40–44  0.091",
     "Notes": "Table IV. Women aged 40–44 in this survey were born in 1945.",
     "paper": "Murphy and Wang (2001)",
-    "lat": 61,
-    "lon": 9,
+    "lat": 63.791,
+    "lon": 12.258,
     "dataset": "Fertility and Family Surveys",
     "strength": "moderate",
     "display_r": 0.165,
@@ -569,7 +594,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 55,
@@ -581,8 +607,8 @@
     "corr": "<30  0.170\n30–34  0.235\n35–39  0.243\n40–44  0.197\n45–49  0.202",
     "Notes": "Table IV. Figure 2 uses age groups starting at 40 years.",
     "paper": "Murphy and Wang (2001)",
-    "lat": 52,
-    "lon": 19,
+    "lat": 52.105,
+    "lon": 19.422,
     "dataset": "Fertility and Family Surveys",
     "strength": "high",
     "display_r": 0.243,
@@ -591,7 +617,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 22,
@@ -603,8 +630,8 @@
     "corr": "Sons and daughters, respectively\nTotal 0.34, 0.24\nEffective 0.34, 0.19",
     "Notes": "Table 1. Regression estimates in the same order are 0.31 and 0.23 (total), 0.29 and 0.18 (effective).",
     "paper": "Pluzhnikov et al. (2007)",
-    "lat": 44.0,
-    "lon": -100.0,
+    "lat": 39.77,
+    "lon": -99.066,
     "dataset": "",
     "strength": "high",
     "display_r": 0.34,
@@ -613,7 +640,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Contiguous United States · shared national marker"
   },
   {
     "ID": 23,
@@ -625,8 +653,8 @@
     "corr": "0.151 (1891–1910), 0.190 (1911–1922), 0.142 (1923–1945)",
     "Notes": "Table 4. The three first-birth periods include 127, 155 and 127 pairs, respectively. Figure 2 estimates birth years as period midpoints minus 25 years.",
     "paper": "Reher et al. (2008)",
-    "lat": 40.03,
-    "lon": -3.62,
+    "lat": 40.033,
+    "lon": -3.603,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.19,
@@ -635,7 +663,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Aranjuez · town"
   },
   {
     "ID": 24,
@@ -647,8 +676,8 @@
     "corr": "Overall 0.085\nFirst-born 0.115, later-born 0.080\nBy decade 0.063, 0.051, 0.047, 0.088, 0.106, 0.092",
     "Notes": "Figure 2 uses the six birth decades from the 1840s through the 1890s.",
     "paper": "Jennings et al. (2012)",
-    "lat": 40.76,
-    "lon": -111.89,
+    "lat": 39.277,
+    "lon": -111.653,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.115,
@@ -657,7 +686,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Utah · state centre"
   },
   {
     "ID": 25,
@@ -669,8 +699,8 @@
     "corr": "Daughters 0.084\nSons 0.081",
     "Notes": "Cohort-relative numbers of children ever born (Table 1). The stratified analysis in Table 2 includes 2,728 pairs.",
     "paper": "Jennings and Leslie (2013)",
-    "lat": 17.63,
-    "lon": -63.23,
+    "lat": 17.633,
+    "lon": -63.237,
     "dataset": "",
     "strength": "low",
     "display_r": 0.084,
@@ -679,7 +709,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Saba · island"
   },
   {
     "ID": 123,
@@ -691,8 +722,8 @@
     "corr": "Father–son ≈0.06\nMother–daughter ≈0.10",
     "Notes": "Completed fertility at age 50 for men and 45 for women. The map uses the larger of the two approximate levels reported across cohorts (p. 239, dotted lines in Figs. 1 and 2). Neither is a pooled correlation. Figure 2 uses 19 annual mother–daughter correlations digitized from the dotted line in the original Figure 2.",
     "paper": "Dahlberg (2013)",
-    "lat": 59.33,
-    "lon": 18.07,
+    "lat": 62.445,
+    "lon": 16.335,
     "dataset": "Swedish registers",
     "strength": "moderate",
     "display_r": 0.1,
@@ -701,7 +732,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 26,
@@ -713,8 +745,8 @@
     "corr": "Mother–daughter 0.12\nFather–daughter 0.10\nMother–son 0.05\nFather–son 0.03",
     "Notes": "Follow-up ended at age 38, so this cohort is excluded from Figure 2. The same cohort also shows grandparent (0.03–0.05) and aunt/uncle (0.02–0.05) associations.",
     "paper": "Kolk (2014)",
-    "lat": 59.33,
-    "lon": 18.07,
+    "lat": 62.445,
+    "lon": 16.335,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.12,
@@ -723,7 +755,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 27,
@@ -735,8 +768,8 @@
     "corr": "Mother 0.0849\nMother-in-law 0.0456\nBy decade 0.112, 0.108, 0.075, 0.0549",
     "Notes": "Figure 2 uses the four mother–daughter estimates from the 1850s through the 1880s.",
     "paper": "Rotering (2017)",
-    "lat": 59.33,
-    "lon": 17.07,
+    "lat": 63.58,
+    "lon": 18.3,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.112,
@@ -745,7 +778,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Swedish parishes, mainly in the Sundsvall and Skellefteå regions · regional marker"
   },
   {
     "ID": 28,
@@ -757,8 +791,8 @@
     "corr": "1932–1966 overall, women 0.175, men 0.128\nWomen by cohort 0.147, 0.167, 0.176, 0.187, 0.191, 0.186, 0.188, 0.166, 0.153\nMen 0.123, 0.136, 0.146, 0.143, 0.131, 0.112, 0.111",
     "Notes": "Five-year cohorts starting in 1922 for women (136,735 total) and 1932 for men. Figure 2 uses women only.",
     "paper": "Beaujouan and Solaz (2019)",
-    "lat": 46.0,
-    "lon": 3.0,
+    "lat": 46.574,
+    "lon": 2.459,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.191,
@@ -767,7 +801,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 29,
@@ -779,8 +814,8 @@
     "corr": "Full sample 0.145 (husband’s side) and 0.130 (wife’s side). Subgroup 0.359 (n = 76).",
     "Notes": "Only children who became parents were counted (Table 4). The subgroup on the husband’s side combines farming, inheritance and consanguinity (pp. 135–136).",
     "paper": "Darlu (2019)",
-    "lat": 43.3,
-    "lon": -0.7,
+    "lat": 43.089,
+    "lon": -0.254,
     "dataset": "",
     "strength": "high",
     "display_r": 0.359,
@@ -789,7 +824,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Arthez-d’Asson, Béarn · village"
   },
   {
     "ID": 30,
@@ -801,8 +837,8 @@
     "corr": "0.04–0.09",
     "Notes": "Estimates vary with education.",
     "paper": "Morales (2021)",
-    "lat": 41.03,
-    "lon": -4.62,
+    "lat": 40.363,
+    "lon": -3.572,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -811,7 +847,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 31,
@@ -823,8 +860,8 @@
     "corr": "0.04–0.07 (OLS), 0.02–0.04 (RDD)",
     "Notes": "Ordinary least squares and regression discontinuity estimates are reported separately.",
     "paper": "Gutierrez (2022)",
-    "lat": 44.43,
-    "lon": 26.1,
+    "lat": 45.85,
+    "lon": 24.983,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -833,7 +870,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 32,
@@ -845,8 +883,8 @@
     "corr": "≈0.068, 0.051, 0.072, 0.077, 0.097, 0.080, 0.109, 0.113, 0.155",
     "Notes": "Figure 2 uses values read from the authors’ Figure 3 for 1901–09, five-year cohorts from 1910–44 and 1945–46.",
     "paper": "Requena and Reher (2023)",
-    "lat": 40,
-    "lon": -3.7,
+    "lat": 40.363,
+    "lon": -3.572,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.155,
@@ -855,7 +893,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 34,
@@ -867,8 +906,8 @@
     "corr": "Total births 0.05 (mother–daughter), 0.01 (paternal)\nEstablished in colony 0.12 and 0.11",
     "Notes": "Figure 2 uses 0.05. The date 1680 approximates the daughters’ cohort from the maternal marriage cutoff.",
     "paper": "Gagnon and Heyer (2001)",
-    "lat": 46.81,
-    "lon": -71.21,
+    "lat": 46.35,
+    "lon": -72.55,
     "dataset": "PRDH database",
     "strength": "low",
     "display_r": 0.05,
@@ -877,7 +916,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "St. Lawrence Valley, historical Québec · regional marker"
   },
   {
     "ID": 35,
@@ -889,8 +929,8 @@
     "corr": "Parent–offspring 0.015\nBrother–sister 0.185",
     "Notes": "Parents born before 1789. Figure 2 uses only the intergenerational value.",
     "paper": "Bocquet-Appel and Jakobi (1993)",
-    "lat": 43.09,
-    "lon": -0.25,
+    "lat": 43.089,
+    "lon": -0.254,
     "dataset": "",
     "strength": "low",
     "display_r": 0.015,
@@ -899,7 +939,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Arthez-d’Asson, Béarn · village"
   },
   {
     "ID": 36,
@@ -911,8 +952,8 @@
     "corr": "0.3138, 0.3266, 0.2407, 0.1874, −0.0578, 0.0943, 0.1663",
     "Notes": "Table 5C. Only siblings and children alive in 1985 were counted.",
     "paper": "Pullum and Wolf (1991)",
-    "lat": 55,
-    "lon": -106,
+    "lat": 60.624,
+    "lon": -96.691,
     "dataset": "General Social Survey",
     "strength": "high",
     "display_r": 0.3266,
@@ -921,7 +962,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 37,
@@ -933,8 +975,8 @@
     "corr": "0.0916, 0.0246, 0.0686, 0.0738, 0.0825, 0.0710, 0.0886, −0.1346",
     "Notes": "Five-year age groups, then 90+. Table 5B.",
     "paper": "Pullum and Wolf (1991)",
-    "lat": 39.5,
-    "lon": -98.35,
+    "lat": 39.77,
+    "lon": -99.066,
     "dataset": "Supplement on Aging",
     "strength": "low",
     "display_r": 0.0916,
@@ -943,7 +985,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Contiguous United States · shared national marker"
   },
   {
     "ID": 38,
@@ -955,8 +998,8 @@
     "corr": "1949–51  0.1519\n1939–41  0.2127\n1929–31  0.1552",
     "Notes": "Figure 2 uses the two older cohorts. We follow Table 5D and Murphy (1999, p. 137) despite the ambiguous kinship description on p. 407.",
     "paper": "Pullum and Wolf (1991)",
-    "lat": 51,
-    "lon": 9,
+    "lat": 50.545,
+    "lon": 9.446,
     "dataset": "German Life History Survey",
     "strength": "high",
     "display_r": 0.2127,
@@ -965,7 +1008,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "West Germany · regional centre"
   },
   {
     "ID": 39,
@@ -977,8 +1021,8 @@
     "corr": "0.286",
     "Notes": "Same survey as Danziger and Neuman (1989). Table 5E.",
     "paper": "Pullum and Wolf (1991)",
-    "lat": 32.05,
-    "lon": 35.0,
+    "lat": 31.313,
+    "lon": 35.004,
     "dataset": "Labour Mobility Survey",
     "strength": "high",
     "display_r": 0.286,
@@ -987,7 +1031,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 56,
@@ -999,8 +1044,8 @@
     "corr": "0.7431, 0.8070, 0.8255, 0.8337, 0.8349, 0.8039, 0.7859, 0.7043",
     "Notes": "Five-year age groups, then 90+. Counts of living relatives. Table 5A.",
     "paper": "Pullum and Wolf (1991)",
-    "lat": 47.5,
-    "lon": 19.04,
+    "lat": 47.168,
+    "lon": 19.39,
     "dataset": "Microcensus",
     "strength": "other",
     "display_r": null,
@@ -1009,7 +1054,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 40,
@@ -1021,8 +1067,8 @@
     "corr": "0.161 (SE 0.174)",
     "Notes": "Offspring surviving to age five. Sedentary fishers, trade, and some farming.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": -8.57,
-    "lon": 123.4,
+    "lat": -8.576,
+    "lon": 123.417,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1031,7 +1077,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Lamalera, Lembata · village"
   },
   {
     "ID": 41,
@@ -1043,8 +1090,8 @@
     "corr": "0.088 (SE 0.247)",
     "Notes": "Offspring surviving to age five. Sedentary fishers, some farming.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": -9.92,
-    "lon": 144.05,
+    "lat": -9.917,
+    "lon": 144.052,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1053,7 +1100,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Mer (Murray Island), Torres Strait · island"
   },
   {
     "ID": 42,
@@ -1065,8 +1113,8 @@
     "corr": "0.088 (SE 0.086)",
     "Notes": "Offspring surviving to age five. Subsistence rice and cash farmers.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": 13.47,
-    "lon": -16.57,
+    "lat": 13.34,
+    "lon": -16.04,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1075,7 +1123,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "West Kiang · regional marker"
   },
   {
     "ID": 43,
@@ -1087,8 +1136,8 @@
     "corr": "–0.057 (SE 0.107)",
     "Notes": "Offspring surviving to age five. Subsistence farming, some cash farming, some foraging.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": -7.2,
-    "lon": 31.2,
+    "lat": -7.1,
+    "lon": 31.06,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1097,7 +1146,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Mirumba, Mpimbwe · village"
   },
   {
     "ID": 44,
@@ -1109,8 +1159,8 @@
     "corr": "0.128 (SE 0.073)",
     "Notes": "Offspring surviving to age five. Subsistence farming, some foraging.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": -14.9,
-    "lon": -66.7,
+    "lat": -15.0,
+    "lon": -66.85,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1119,7 +1169,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Tsimane communities, Beni · regional marker"
   },
   {
     "ID": 45,
@@ -1131,8 +1182,8 @@
     "corr": "0.066 (SE 0.060)",
     "Notes": "Offspring surviving to age five. Transhumant pastoralism, some farming.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": -4.4,
-    "lon": 35.4,
+    "lat": -3.55,
+    "lon": 35.34,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1141,7 +1192,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Eastern shore of Lake Eyasi · regional marker"
   },
   {
     "ID": 46,
@@ -1153,8 +1205,8 @@
     "corr": "–0.074 (SE 0.057)",
     "Notes": "Offspring surviving to age five. Farmers with wage labor.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": 22.57,
-    "lon": 88.36,
+    "lat": 24.8,
+    "lon": 92.75,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1163,7 +1215,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Southern Assam · regional marker"
   },
   {
     "ID": 47,
@@ -1175,8 +1228,8 @@
     "corr": "0.171 (SE 0.150)",
     "Notes": "Offspring surviving to age five. Farmers, wage labor, merchants; rural and urban.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": 52.2,
-    "lon": 1.1,
+    "lat": 52.15,
+    "lon": 0.85,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1185,7 +1238,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "East Anglia · regional marker"
   },
   {
     "ID": 48,
@@ -1197,8 +1251,8 @@
     "corr": "0.165 (SE 0.045)",
     "Notes": "Offspring surviving to age five. Farmers with wage labor.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": 25.57,
-    "lon": 91.88,
+    "lat": 25.45,
+    "lon": 91.85,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1207,7 +1261,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Khasi Hills, eastern Meghalaya · regional marker"
   },
   {
     "ID": 49,
@@ -1219,8 +1274,8 @@
     "corr": "0.213 (SE 0.106)",
     "Notes": "Offspring surviving to age five. Farmers with livestock.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": 0.25,
-    "lon": 35.2,
+    "lat": -0.9,
+    "lon": 35.08,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1229,7 +1284,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Abosi area, southwestern Kenya · regional marker"
   },
   {
     "ID": 50,
@@ -1241,8 +1297,8 @@
     "corr": "0.010 (SE 0.028)",
     "Notes": "Offspring surviving to age five. Farmers with diverse off‐farm occupations.",
     "paper": "Borgerhoff Mulder et al. (2009)",
-    "lat": 64.75,
-    "lon": 20.95,
+    "lat": 64.751,
+    "lon": 20.952,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -1251,7 +1307,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Skellefteå · regional marker"
   },
   {
     "ID": 57,
@@ -1263,8 +1320,8 @@
     "corr": "Expanded sample 0.059 (SE 0.031)\nGenerations I–III 0.168, 0.036, 0.021",
     "Notes": "British peerage, male lines. Figure 2 uses the expanded sample once, dated to c. 1800 assuming 30 years per generation.",
     "paper": "Williams and Williams (1974)",
-    "lat": 52,
-    "lon": -2.03,
+    "lat": 53.836,
+    "lon": -2.423,
     "dataset": "",
     "strength": "low",
     "display_r": 0.059,
@@ -1273,7 +1330,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Great Britain · shared national marker"
   },
   {
     "ID": 58,
@@ -1285,8 +1343,8 @@
     "corr": "Overall 0.161\nMen 0.144\nWomen 0.174",
     "Notes": "Marriage in the population serves as a proxy for local reproduction.",
     "paper": "Austerlitz and Heyer (1998)",
-    "lat": 48.45,
-    "lon": -71.5,
+    "lat": 48.5,
+    "lon": -71.55,
     "dataset": "",
     "strength": "moderate",
     "display_r": 0.174,
@@ -1295,7 +1353,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Saguenay–Lac-Saint-Jean · regional marker"
   },
   {
     "ID": 59,
@@ -1307,8 +1366,8 @@
     "corr": "1698–1742  0.079 and 0.051\n1848–1892  0.058 and 0.041",
     "Notes": "Table 4. Ancestor cohorts. Only offspring represented in reconstructed maternal or paternal lines are counted.",
     "paper": "Helgason et al. (2003)",
-    "lat": 65,
-    "lon": -19,
+    "lat": 65.001,
+    "lon": -18.602,
     "dataset": "",
     "strength": "low",
     "display_r": 0.079,
@@ -1317,7 +1376,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 60,
@@ -1329,8 +1389,8 @@
     "corr": "All 0.066, 0.060\nDaughters 0.048, 0.044\nSons 0.067, 0.064",
     "Notes": "Table 6. Maternal then paternal estimates. Net fertility counts children surviving to age 21.",
     "paper": "Clark et al. (2024)",
-    "lat": 52,
-    "lon": -2.03,
+    "lat": 52.535,
+    "lon": -1.777,
     "dataset": "",
     "strength": "low",
     "display_r": 0.067,
@@ -1339,7 +1399,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "England and Wales · regional centre"
   },
   {
     "ID": 61,
@@ -1351,8 +1412,8 @@
     "corr": "All 0.066, 0.051\nDaughters 0.070, 0.056\nSons 0.059, 0.044",
     "Notes": "Table 6. Maternal then paternal estimates. Net fertility counts children surviving to age 21.",
     "paper": "Clark et al. (2024)",
-    "lat": 46.81,
-    "lon": -71.21,
+    "lat": 46.35,
+    "lon": -72.55,
     "dataset": "",
     "strength": "low",
     "display_r": 0.07,
@@ -1361,7 +1422,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "St. Lawrence Valley, historical Québec · regional marker"
   },
   {
     "ID": 62,
@@ -1373,8 +1435,8 @@
     "corr": "OLS 0.017\n2SLS 0.034",
     "Notes": "Table 2, adjusted models 4 and 8. Estimates per additional sibling.",
     "paper": "Yin (2025)",
-    "lat": 35,
-    "lon": 104,
+    "lat": 36.723,
+    "lon": 103.404,
     "dataset": "China Family Panel Studies",
     "strength": "other",
     "display_r": null,
@@ -1383,7 +1445,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Country centre"
   },
   {
     "ID": 63,
@@ -1395,8 +1458,8 @@
     "corr": "Total 0.15 (SE 0.02)\nSurvival 0.16 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 34,
-    "lon": 66,
+    "lat": 33.821,
+    "lon": 65.931,
     "dataset": "Demographic and Health Surveys",
     "strength": "moderate",
     "display_r": 0.15,
@@ -1405,7 +1468,8 @@
     "se_total": 0.02,
     "r_survival": 0.16,
     "se_survival": 0.02,
-    "ever_married_only": "Yes"
+    "ever_married_only": "Yes",
+    "map_location": "Country centre"
   },
   {
     "ID": 64,
@@ -1417,8 +1481,8 @@
     "corr": "Total 0.08 (SE 0.02)\nSurvival 0.09 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 9.5,
-    "lon": 2.3,
+    "lat": 9.639,
+    "lon": 2.327,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.08,
@@ -1427,7 +1491,8 @@
     "se_total": 0.02,
     "r_survival": 0.09,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 65,
@@ -1439,8 +1504,8 @@
     "corr": "Total -0.02 (SE 0.02)\nSurvival -0.02 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -17,
-    "lon": -65,
+    "lat": -16.683,
+    "lon": -64.682,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": -0.02,
@@ -1449,7 +1514,8 @@
     "se_total": 0.02,
     "r_survival": -0.02,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 66,
@@ -1461,8 +1527,8 @@
     "corr": "Total 0.15 (SE 0.03)\nSurvival 0.09 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -10,
-    "lon": -52,
+    "lat": -10.62,
+    "lon": -53.233,
     "dataset": "Demographic and Health Surveys",
     "strength": "moderate",
     "display_r": 0.15,
@@ -1471,7 +1537,8 @@
     "se_total": 0.03,
     "r_survival": 0.09,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 67,
@@ -1483,8 +1550,8 @@
     "corr": "Total 0.08 (SE 0.05)\nSurvival 0.08 (SE 0.05)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 12,
-    "lon": -1.6,
+    "lat": 12.271,
+    "lon": -1.762,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.08,
@@ -1493,7 +1560,8 @@
     "se_total": 0.05,
     "r_survival": 0.08,
     "se_survival": 0.05,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 68,
@@ -1505,8 +1573,8 @@
     "corr": "Total -0.03 (SE 0.01)\nSurvival -0.02 (SE 0.01)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 12.6,
-    "lon": 105,
+    "lat": 12.713,
+    "lon": 104.913,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": -0.03,
@@ -1515,7 +1583,8 @@
     "se_total": 0.01,
     "r_survival": -0.02,
     "se_survival": 0.01,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 69,
@@ -1527,8 +1596,8 @@
     "corr": "Total 0.00 (SE 0.03)\nSurvival 0.06 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 5.7,
-    "lon": 12.5,
+    "lat": 5.677,
+    "lon": 12.73,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.0,
@@ -1537,7 +1606,8 @@
     "se_total": 0.03,
     "r_survival": 0.06,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 70,
@@ -1549,8 +1619,8 @@
     "corr": "Total 0.13 (SE 0.05)\nSurvival 0.08 (SE 0.05)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 6.6,
-    "lon": 20.9,
+    "lat": 6.57,
+    "lon": 20.458,
     "dataset": "Demographic and Health Surveys",
     "strength": "moderate",
     "display_r": 0.13,
@@ -1559,7 +1629,8 @@
     "se_total": 0.05,
     "r_survival": 0.08,
     "se_survival": 0.05,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 71,
@@ -1571,8 +1642,8 @@
     "corr": "Total 0.04 (SE 0.03)\nSurvival 0.06 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 15,
-    "lon": 19,
+    "lat": 15.279,
+    "lon": 18.639,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.04,
@@ -1581,7 +1652,8 @@
     "se_total": 0.03,
     "r_survival": 0.06,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 72,
@@ -1593,8 +1665,8 @@
     "corr": "Total -0.01 (SE 0.05)\nSurvival -0.03 (SE 0.05)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -1,
-    "lon": 15.5,
+    "lat": -0.838,
+    "lon": 15.22,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": -0.01,
@@ -1603,7 +1675,8 @@
     "se_total": 0.05,
     "r_survival": -0.03,
     "se_survival": 0.05,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 73,
@@ -1615,8 +1688,8 @@
     "corr": "Total 0.09 (SE 0.04)\nSurvival 0.07 (SE 0.04)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -3,
-    "lon": 23.5,
+    "lat": -2.849,
+    "lon": 23.591,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.09,
@@ -1625,7 +1698,8 @@
     "se_total": 0.04,
     "r_survival": 0.07,
     "se_survival": 0.04,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 74,
@@ -1637,8 +1711,8 @@
     "corr": "Total 0.07 (SE 0.05)\nSurvival 0.10 (SE 0.05)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 7.6,
-    "lon": -5.5,
+    "lat": 7.62,
+    "lon": -5.553,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.07,
@@ -1647,7 +1721,8 @@
     "se_total": 0.05,
     "r_survival": 0.1,
     "se_survival": 0.05,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 75,
@@ -1660,7 +1735,7 @@
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
     "lat": 18.9,
-    "lon": -70.4,
+    "lon": -70.489,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.01,
@@ -1669,7 +1744,8 @@
     "se_total": 0.01,
     "r_survival": -0.01,
     "se_survival": 0.01,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 76,
@@ -1681,8 +1757,8 @@
     "corr": "Total 0.13 (SE 0.02)\nSurvival 0.17 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 9,
-    "lon": 39.5,
+    "lat": 8.613,
+    "lon": 39.621,
     "dataset": "Demographic and Health Surveys",
     "strength": "moderate",
     "display_r": 0.13,
@@ -1691,7 +1767,8 @@
     "se_total": 0.02,
     "r_survival": 0.17,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 77,
@@ -1703,8 +1780,8 @@
     "corr": "Total -0.01 (SE 0.05)\nSurvival -0.03 (SE 0.05)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -0.6,
-    "lon": 11.8,
+    "lat": -0.591,
+    "lon": 11.792,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": -0.01,
@@ -1713,7 +1790,8 @@
     "se_total": 0.05,
     "r_survival": -0.03,
     "se_survival": 0.05,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 78,
@@ -1725,8 +1803,8 @@
     "corr": "Total 0.12 (SE 0.03)\nSurvival 0.04 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 7.8,
-    "lon": -1.1,
+    "lat": 7.963,
+    "lon": -1.254,
     "dataset": "Demographic and Health Surveys",
     "strength": "moderate",
     "display_r": 0.12,
@@ -1735,7 +1813,8 @@
     "se_total": 0.03,
     "r_survival": 0.04,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 79,
@@ -1747,8 +1826,8 @@
     "corr": "Total 0.03 (SE 0.03)\nSurvival 0.03 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 15.6,
-    "lon": -90.3,
+    "lat": 15.693,
+    "lon": -90.371,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.03,
@@ -1757,7 +1836,8 @@
     "se_total": 0.03,
     "r_survival": 0.03,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 80,
@@ -1769,8 +1849,8 @@
     "corr": "Total 0.11 (SE 0.03)\nSurvival 0.14 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 10.5,
-    "lon": -10.7,
+    "lat": 10.436,
+    "lon": -10.937,
     "dataset": "Demographic and Health Surveys",
     "strength": "moderate",
     "display_r": 0.11,
@@ -1779,7 +1859,8 @@
     "se_total": 0.03,
     "r_survival": 0.14,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 81,
@@ -1791,8 +1872,8 @@
     "corr": "Total 0.07 (SE 0.02)\nSurvival 0.01 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 19,
-    "lon": -72.5,
+    "lat": 18.979,
+    "lon": -72.674,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.07,
@@ -1801,7 +1882,8 @@
     "se_total": 0.02,
     "r_survival": 0.01,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 82,
@@ -1813,8 +1895,8 @@
     "corr": "Total 0.01 (SE 0.01)\nSurvival 0.01 (SE 0.01)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -2,
-    "lon": 114,
+    "lat": -2.254,
+    "lon": 116.551,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.01,
@@ -1823,7 +1905,8 @@
     "se_total": 0.01,
     "r_survival": 0.01,
     "se_survival": 0.01,
-    "ever_married_only": "Yes"
+    "ever_married_only": "Yes",
+    "map_location": "Country centre"
   },
   {
     "ID": 83,
@@ -1835,8 +1918,8 @@
     "corr": "Total 0.05 (SE 0.04)\nSurvival 0.02 (SE 0.04)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 31,
-    "lon": 36.5,
+    "lat": 31.237,
+    "lon": 36.765,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.05,
@@ -1845,7 +1928,8 @@
     "se_total": 0.04,
     "r_survival": 0.02,
     "se_survival": 0.04,
-    "ever_married_only": "Yes"
+    "ever_married_only": "Yes",
+    "map_location": "Country centre"
   },
   {
     "ID": 84,
@@ -1857,8 +1941,8 @@
     "corr": "Total -0.04 (SE 0.02)\nSurvival 0.00 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 0.2,
-    "lon": 37.8,
+    "lat": 0.521,
+    "lon": 37.869,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": -0.04,
@@ -1867,7 +1951,8 @@
     "se_total": 0.02,
     "r_survival": 0.0,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 85,
@@ -1879,8 +1964,8 @@
     "corr": "Total 0.08 (SE 0.03)\nSurvival 0.02 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -29.6,
-    "lon": 28.3,
+    "lat": -29.579,
+    "lon": 28.23,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.08,
@@ -1889,7 +1974,8 @@
     "se_total": 0.03,
     "r_survival": 0.02,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 86,
@@ -1901,8 +1987,8 @@
     "corr": "Total 0.07 (SE 0.04)\nSurvival 0.05 (SE 0.04)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 6.4,
-    "lon": -9.4,
+    "lat": 6.451,
+    "lon": -9.318,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.07,
@@ -1911,7 +1997,8 @@
     "se_total": 0.04,
     "r_survival": 0.05,
     "se_survival": 0.04,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 87,
@@ -1923,8 +2010,8 @@
     "corr": "Total 0.02 (SE 0.02)\nSurvival 0.01 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -19,
-    "lon": 46.8,
+    "lat": -19.32,
+    "lon": 46.743,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.02,
@@ -1933,7 +2020,8 @@
     "se_total": 0.02,
     "r_survival": 0.01,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 88,
@@ -1945,8 +2033,8 @@
     "corr": "Total 0.03 (SE 0.02)\nSurvival 0.05 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -13.3,
-    "lon": 34,
+    "lat": -13.515,
+    "lon": 34.241,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.03,
@@ -1955,7 +2043,8 @@
     "se_total": 0.02,
     "r_survival": 0.05,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 89,
@@ -1967,8 +2056,8 @@
     "corr": "Total 0.08 (SE 0.02)\nSurvival 0.10 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 17,
-    "lon": -4,
+    "lat": 17.316,
+    "lon": -3.587,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.08,
@@ -1977,7 +2066,8 @@
     "se_total": 0.02,
     "r_survival": 0.1,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 90,
@@ -1989,8 +2079,8 @@
     "corr": "Total -0.06 (SE 0.02)\nSurvival -0.04 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 31.8,
-    "lon": -6.3,
+    "lat": 29.775,
+    "lon": -8.661,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": -0.06,
@@ -1999,7 +2089,8 @@
     "se_total": 0.02,
     "r_survival": -0.04,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 91,
@@ -2011,8 +2102,8 @@
     "corr": "Total 0.10 (SE 0.03)\nSurvival 0.14 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -17.9,
-    "lon": 35.4,
+    "lat": -17.242,
+    "lon": 35.622,
     "dataset": "Demographic and Health Surveys",
     "strength": "moderate",
     "display_r": 0.1,
@@ -2021,7 +2112,8 @@
     "se_total": 0.03,
     "r_survival": 0.14,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 92,
@@ -2033,8 +2125,8 @@
     "corr": "Total 0.08 (SE 0.04)\nSurvival 0.06 (SE 0.04)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -22.2,
-    "lon": 17.5,
+    "lat": -22.071,
+    "lon": 17.197,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.08,
@@ -2043,7 +2135,8 @@
     "se_total": 0.04,
     "r_survival": 0.06,
     "se_survival": 0.04,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 93,
@@ -2055,8 +2148,8 @@
     "corr": "Total 0.03 (SE 0.02)\nSurvival 0.06 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 28.3,
-    "lon": 84,
+    "lat": 28.257,
+    "lon": 83.947,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.03,
@@ -2065,7 +2158,8 @@
     "se_total": 0.02,
     "r_survival": 0.06,
     "se_survival": 0.02,
-    "ever_married_only": "Yes"
+    "ever_married_only": "Yes",
+    "map_location": "Country centre"
   },
   {
     "ID": 94,
@@ -2077,8 +2171,8 @@
     "corr": "Total 0.11 (SE 0.03)\nSurvival 0.13 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 17.6,
-    "lon": 9.2,
+    "lat": 17.412,
+    "lon": 9.332,
     "dataset": "Demographic and Health Surveys",
     "strength": "moderate",
     "display_r": 0.11,
@@ -2087,7 +2181,8 @@
     "se_total": 0.03,
     "r_survival": 0.13,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 95,
@@ -2099,8 +2194,8 @@
     "corr": "Total 0.08 (SE 0.02)\nSurvival 0.08 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 9.1,
-    "lon": 8.7,
+    "lat": 9.592,
+    "lon": 8.086,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.08,
@@ -2109,7 +2204,8 @@
     "se_total": 0.02,
     "r_survival": 0.08,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 96,
@@ -2121,8 +2217,8 @@
     "corr": "Total 0.00 (SE 0.01)\nSurvival -0.02 (SE 0.01)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -9,
-    "lon": -75,
+    "lat": -9.085,
+    "lon": -74.434,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.0,
@@ -2131,7 +2227,8 @@
     "se_total": 0.01,
     "r_survival": -0.02,
     "se_survival": 0.01,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 97,
@@ -2143,8 +2240,8 @@
     "corr": "Total 0.03 (SE 0.02)\nSurvival 0.01 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 12.7,
-    "lon": 122,
+    "lat": 11.558,
+    "lon": 122.821,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.03,
@@ -2153,7 +2250,8 @@
     "se_total": 0.02,
     "r_survival": 0.01,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 98,
@@ -2165,8 +2263,8 @@
     "corr": "Total -0.03 (SE 0.02)\nSurvival 0.01 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -1.95,
-    "lon": 29.9,
+    "lat": -1.991,
+    "lon": 29.952,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": -0.03,
@@ -2175,7 +2273,8 @@
     "se_total": 0.02,
     "r_survival": 0.01,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 99,
@@ -2187,8 +2286,8 @@
     "corr": "Total 0.16 (SE 0.07)\nSurvival 0.19 (SE 0.07)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 0.3,
-    "lon": 6.6,
+    "lat": 0.389,
+    "lon": 6.689,
     "dataset": "Demographic and Health Surveys",
     "strength": "moderate",
     "display_r": 0.16,
@@ -2197,7 +2296,8 @@
     "se_total": 0.07,
     "r_survival": 0.19,
     "se_survival": 0.07,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 100,
@@ -2209,8 +2309,8 @@
     "corr": "Total 0.05 (SE 0.03)\nSurvival 0.07 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 14.5,
-    "lon": -14.5,
+    "lat": 14.367,
+    "lon": -14.467,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.05,
@@ -2219,7 +2319,8 @@
     "se_total": 0.03,
     "r_survival": 0.07,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 101,
@@ -2231,8 +2332,8 @@
     "corr": "Total 0.07 (SE 0.03)\nSurvival 0.01 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -30,
-    "lon": 25,
+    "lat": -28.977,
+    "lon": 25.193,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.07,
@@ -2241,7 +2342,8 @@
     "se_total": 0.03,
     "r_survival": 0.01,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 102,
@@ -2253,8 +2355,8 @@
     "corr": "Total 0.06 (SE 0.04)\nSurvival -0.04 (SE 0.04)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 15.6,
-    "lon": 30.3,
+    "lat": 15.96,
+    "lon": 29.901,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.06,
@@ -2263,7 +2365,8 @@
     "se_total": 0.04,
     "r_survival": -0.04,
     "se_survival": 0.04,
-    "ever_married_only": "Yes"
+    "ever_married_only": "Yes",
+    "map_location": "Country centre"
   },
   {
     "ID": 103,
@@ -2275,8 +2378,8 @@
     "corr": "Total -0.06 (SE 0.05)\nSurvival -0.05 (SE 0.05)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -26.5,
-    "lon": 31.5,
+    "lat": -26.561,
+    "lon": 31.48,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": -0.06,
@@ -2285,7 +2388,8 @@
     "se_total": 0.05,
     "r_survival": -0.05,
     "se_survival": 0.05,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 104,
@@ -2297,8 +2401,8 @@
     "corr": "Total 0.00 (SE 0.02)\nSurvival 0.03 (SE 0.02)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -6.3,
-    "lon": 35.1,
+    "lat": -6.446,
+    "lon": 34.967,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.0,
@@ -2307,7 +2411,8 @@
     "se_total": 0.02,
     "r_survival": 0.03,
     "se_survival": 0.02,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 105,
@@ -2319,8 +2424,8 @@
     "corr": "Total 0.03 (SE 0.03)\nSurvival 0.01 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -8.8,
-    "lon": 125.7,
+    "lat": -8.824,
+    "lon": 125.852,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.03,
@@ -2329,7 +2434,8 @@
     "se_total": 0.03,
     "r_survival": 0.01,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 106,
@@ -2341,8 +2447,8 @@
     "corr": "Total 0.06 (SE 0.04)\nSurvival 0.10 (SE 0.04)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": 8.5,
-    "lon": 1,
+    "lat": 8.522,
+    "lon": 0.964,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.06,
@@ -2351,7 +2457,8 @@
     "se_total": 0.04,
     "r_survival": 0.1,
     "se_survival": 0.04,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 107,
@@ -2363,8 +2470,8 @@
     "corr": "Total 0.03 (SE 0.03)\nSurvival 0.03 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -13.2,
-    "lon": 27.8,
+    "lat": -13.487,
+    "lon": 27.789,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.03,
@@ -2373,7 +2480,8 @@
     "se_total": 0.03,
     "r_survival": 0.03,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 108,
@@ -2385,8 +2493,8 @@
     "corr": "Total 0.09 (SE 0.03)\nSurvival 0.08 (SE 0.03)",
     "Notes": "Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.",
     "paper": "Murphy (2012)",
-    "lat": -19,
-    "lon": 29.8,
+    "lat": -19.01,
+    "lon": 29.863,
     "dataset": "Demographic and Health Surveys",
     "strength": "low",
     "display_r": 0.09,
@@ -2395,7 +2503,8 @@
     "se_total": 0.03,
     "r_survival": 0.08,
     "se_survival": 0.03,
-    "ever_married_only": "No"
+    "ever_married_only": "No",
+    "map_location": "Country centre"
   },
   {
     "ID": 109,
@@ -2407,8 +2516,8 @@
     "corr": "Low, medium and high fertility relative to the cohort median (Table 2).",
     "Notes": "Murphy (1999, pp. 127–128) calculated χ² values of 10.65 and 57.98 from these categories for the 1830–39 and 1860–69 maternal cohorts, respectively.",
     "paper": "Anderton et al. (1987)",
-    "lat": 40.76,
-    "lon": -111.89,
+    "lat": 39.277,
+    "lon": -111.653,
     "dataset": "",
     "strength": "other",
     "display_r": null,
@@ -2417,7 +2526,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Utah · state centre"
   },
   {
     "ID": 111,
@@ -2429,8 +2539,8 @@
     "corr": "Sons 0.21 (SE 0.06)\nDaughters 0.12 (SE 0.06)",
     "Notes": "Children surviving to at least age ten. Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": 12.97,
-    "lon": 77.59,
+    "lat": 12.972,
+    "lon": 77.594,
     "dataset": "Table 2, reproductive success",
     "strength": "high",
     "display_r": 0.21,
@@ -2439,7 +2549,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Bengaluru · city"
   },
   {
     "ID": 112,
@@ -2451,8 +2562,8 @@
     "corr": "Sons −0.41 (SE 0.16)\nDaughters 0.08 (SE 0.09)",
     "Notes": "Surviving children in two lakeside villages. Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": -14.2,
-    "lon": 35.0,
+    "lat": -14.15,
+    "lon": 34.84,
     "dataset": "Table 2, reproductive success",
     "strength": "low",
     "display_r": 0.08,
@@ -2461,7 +2572,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Southern shore of Lake Malawi · regional marker"
   },
   {
     "ID": 113,
@@ -2473,8 +2585,8 @@
     "corr": "Sons 0.18 (SE 0.13)\nDaughters 0.20 (SE 0.17)",
     "Notes": "Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": -4.4,
-    "lon": 35.4,
+    "lat": -3.55,
+    "lon": 35.34,
     "dataset": "Table 2, reproductive success",
     "strength": "moderate",
     "display_r": 0.2,
@@ -2483,7 +2595,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Eastern shore of Lake Eyasi · regional marker"
   },
   {
     "ID": 114,
@@ -2495,8 +2608,8 @@
     "corr": "Sons 0.15 (SE 0.07)\nDaughters −0.03 (SE 0.05)",
     "Notes": "Survival to age five, adjusted for younger children. Two villages, pre-1975 data only. Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": 13.33,
-    "lon": -16.01,
+    "lat": 13.34,
+    "lon": -16.04,
     "dataset": "Table 2, reproductive success",
     "strength": "moderate",
     "display_r": 0.15,
@@ -2505,7 +2618,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "West Kiang · regional marker"
   },
   {
     "ID": 115,
@@ -2527,7 +2641,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Kaokoveld, Kunene · regional marker"
   },
   {
     "ID": 116,
@@ -2539,8 +2654,8 @@
     "corr": "Sons 0.06 (SE 0.11)\nDaughters 0.03 (SE 0.13)",
     "Notes": "Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": -0.35,
-    "lon": 35.2,
+    "lat": -0.9,
+    "lon": 35.08,
     "dataset": "Table 2, reproductive success",
     "strength": "low",
     "display_r": 0.06,
@@ -2549,7 +2664,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Abosi area, southwestern Kenya · regional marker"
   },
   {
     "ID": 117,
@@ -2561,8 +2677,8 @@
     "corr": "Sons −0.14 (SE 0.13)\nDaughters 0.42 (SE 0.11)",
     "Notes": "Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": -8.57,
-    "lon": 123.4,
+    "lat": -8.576,
+    "lon": 123.417,
     "dataset": "Table 2, reproductive success",
     "strength": "high",
     "display_r": 0.42,
@@ -2571,7 +2687,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Lamalera, Lembata · village"
   },
   {
     "ID": 118,
@@ -2583,8 +2700,8 @@
     "corr": "Sons 0.07 (SE 0.12)\nDaughters −0.01 (SE 0.11)",
     "Notes": "Children surviving to age 15. Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": 20.0,
-    "lon": -89.0,
+    "lat": 20.189,
+    "lon": -89.828,
     "dataset": "Table 2, reproductive success",
     "strength": "low",
     "display_r": 0.07,
@@ -2593,7 +2710,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Xculoc, Campeche · village"
   },
   {
     "ID": 119,
@@ -2605,8 +2723,8 @@
     "corr": "Sons −0.13 (SE 0.11)\nDaughters 0.06 (SE 0.07)",
     "Notes": "Number of children in matrilineal and patrilineal communities in Yunnan. Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": 27.7,
-    "lon": 100.8,
+    "lat": 27.75,
+    "lon": 100.55,
     "dataset": "Table 2, reproductive success",
     "strength": "low",
     "display_r": 0.06,
@@ -2615,7 +2733,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Mosuo communities in northwestern Yunnan · regional marker"
   },
   {
     "ID": 120,
@@ -2627,8 +2746,8 @@
     "corr": "Sons −0.04 (SE 0.06)\nDaughters 0.04 (SE 0.07)",
     "Notes": "Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": -7.2,
-    "lon": 31.2,
+    "lat": -7.1,
+    "lon": 31.06,
     "dataset": "Table 2, reproductive success",
     "strength": "low",
     "display_r": 0.04,
@@ -2637,7 +2756,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Mirumba, Mpimbwe · village"
   },
   {
     "ID": 121,
@@ -2649,8 +2769,8 @@
     "corr": "Sons 0.05 (SE 0.05)\nDaughters 0.09 (SE 0.05)",
     "Notes": "Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": -14.9,
-    "lon": -66.7,
+    "lat": -15.0,
+    "lon": -66.85,
     "dataset": "Table 2, reproductive success",
     "strength": "low",
     "display_r": 0.09,
@@ -2659,7 +2779,8 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Tsimane communities, Beni · regional marker"
   },
   {
     "ID": 122,
@@ -2671,8 +2792,8 @@
     "corr": "Sons −0.15 (SE 0.15)\nDaughters −0.14 (SE 0.12)",
     "Notes": "Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.",
     "paper": "Borgerhoff Mulder et al. (2019)",
-    "lat": 71.1,
-    "lon": 92.8,
+    "lat": 71.114,
+    "lon": 92.823,
     "dataset": "Table 2, reproductive success",
     "strength": "low",
     "display_r": -0.14,
@@ -2681,6 +2802,7 @@
     "se_total": null,
     "r_survival": null,
     "se_survival": null,
-    "ever_married_only": null
+    "ever_married_only": null,
+    "map_location": "Ust’-Avam · village"
   }
 ]

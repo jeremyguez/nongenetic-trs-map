@@ -38,3 +38,17 @@ sources = json.loads(source_text.split("Object.freeze(", 1)[1].split(");", 1)[0]
 assert set(sources) == {r["paper"] for r in records}
 assert len(set(sources.values())) == len(sources)
 assert all(url.startswith("https://doi.org/10.") for url in sources.values())
+
+# National samples and records from the same site must remain together at every zoom.
+by_id = {r["ID"]: r for r in records}
+assert all(r["map_location"].strip() for r in records)
+def location(i):
+    return by_id[i]["lat"], by_id[i]["lon"]
+
+for ids in [(1, 4, 13, 14, 16, 57, 110), (3, 28), (5, 6), (7, 9, 15, 18, 21, 22, 37),
+            (8, 24, 109), (10, 39), (17, 38), (20, 56), (26, 123), (29, 35), (30, 32),
+            (34, 61), (40, 117), (42, 114), (43, 120), (44, 121), (45, 113), (49, 116), (52, 53)]:
+    assert len({location(i) for i in ids}) == 1, ids
+for ids in [(3, 35), (7, 2, 5, 8, 11), (26, 27, 50), (30, 23), (36, 34, 58),
+            (82, 40), (84, 49), (104, 43, 45), (65, 44), (88, 112), (62, 119), (92, 115)]:
+    assert len({location(i) for i in ids}) == len(ids), ids

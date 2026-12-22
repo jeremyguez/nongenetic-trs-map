@@ -4,6 +4,14 @@
 
 The map covers 122 records from 39 publications. An entry can represent one survey, population, lineage or set of age groups. Some samples overlap. The pooled seven-country ISSP series in Table S1 has no marker and is excluded from Figure 2. Coordinates are approximate geographic anchors, not respondent locations. Click a numbered circle to list nearby records and zoom. Ring segments show the fraction of records in each category. All entries are also available in the searchable list.
 
+## Map locations
+
+The `map_location` field describes what each marker represents. Records with only a country location share a central point, including when the sample covers a particular social group. A country marker does not imply a nationally representative sample. Records with a more specific location use the site, survey location or a representative point in the study area. Multiple sites contributing to one estimate receive one marker. Zooming separates nearby sites while keeping records at identical coordinates together.
+
+Country and administrative centres use [Natural Earth boundaries and lakes](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/) at 1:10m. We calculated area centroids in a local Lambert azimuthal equal-area projection, moving offshore points to nearby land within the relevant boundary. We used the main landmass for the contiguous USA, Great Britain, metropolitan France, mainland Spain, Norway and Australia. West Germany uses the western states. The S-Leut genealogy (ID 22) has a US marker because the paper does not identify a single study colony.
+
+Historical and field samples use the geography described in the linked studies. For example, the two historical Québec series use the St. Lawrence Valley, distinct from Saguenay–Lac-Saint-Jean. [Rotering (2017)](https://hlcs.nl/article/download/9347/9842) covers multiple parishes mainly in the Sundsvall and Skellefteå regions. The [comparative population studies (2010)](https://sites.santafe.edu/~bowles/CurrentAnthropology2010.pdf) and [2019 supplement](https://doi.org/10.6084/m9.figshare.8223470.v2) describe field sites and regional populations. Regional markers indicate approximate coverage. Village markers identify settlements, never individual homes.
+
 ## Data
 
 The interactive map reads `data.json`. The downloadable `data.csv` contains the same fields, with quoted multiline cells and blank values for missing fields. Run `python3 check_data.py` to check agreement. To preview locally, run `python3 -m http.server 8000` and open http://localhost:8000. The site uses Leaflet 1.9.4 and OpenStreetMap tiles.

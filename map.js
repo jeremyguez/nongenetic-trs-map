@@ -27,7 +27,7 @@ function value(d) {
 }
 function addEstimate(tip,d) {
   const entry = node('div',null,'entry');
-  entry.append(node('strong',d.region),node('div',d.paper),node('small',d.type_of_measure),
+  entry.append(node('strong',d.region),node('small',d.map_location,'location'),node('div',d.paper),node('small',d.type_of_measure),
     node('div',d.corr,'tooltip-values'));
   tip.append(entry);
 }
@@ -95,7 +95,7 @@ function display(d, fromList=false) {
   size.classList.add('resize');
   size.onclick=togglePanelSize;
   title.append(heading,size,close);
-  card.append(title,node('strong',d.region),node('div',[d.dataset,d.period].filter(Boolean).join(' · '),'help'),
+  card.append(title,node('strong',d.region),node('div',d.map_location,'help'),node('div',[d.dataset,d.period].filter(Boolean).join(' · '),'help'),
     node('p',d.pair+' · '+d.type_of_measure),node('p',d.corr,'estimate'),node('p','Sample: '+d.sampleSize),
     node('p',d.Notes,'help'),node('p','Used in figure: '+d.figures,'help'));
   if (fromList && map) map.setView(coord(d),Math.max(5,map.getZoom()),{animate:false});
@@ -117,7 +117,7 @@ function list() {
     const label = node('span');
     label.append(node('strong',d.region),node('small',d.paper+(d.dataset?' · '+d.dataset:'')));
     b.append(node('span',null,'dot '+d.strength),label,node('em',value(d)));
-    b.title = d.type_of_measure+' · '+d.corr;
+    b.title = d.map_location+' · '+d.type_of_measure+' · '+d.corr;
     b.onclick = () => display(d,true);
     return b;
   }));
@@ -167,14 +167,16 @@ function draw() {
       const circle=node('div',null,'ring');
       circle.style.background='conic-gradient('+segments.join(',')+')';
       circle.append(node('span',items.length));
-      const pos=map.layerPointToLatLng(center);
+      const samePoint=items.every(item=>item.lat===d.lat && item.lon===d.lon);
+      const pos=samePoint ? coord(d) : map.layerPointToLatLng(center);
       const icon=L.divIcon({className:'group-icon',html:circle,iconSize:[28,28]});
       const marker=L.marker(pos,{icon,alt:'Show '+items.length+' records'}).addTo(layer);
       const compact = items.length>3 || items.reduce((n,x)=>n+x.corr.length,0)>280;
       if (compact) {
         tip.append(node('strong',items.length+' records · click to explore'));
+        if (samePoint) tip.append(node('small',d.map_location,'location'));
         for (const item of items.slice(0,5)) {
-          tip.append(node('div',item.region+' · '+value(item)));
+          tip.append(node('div',(samePoint ? item.paper : item.region)+' · '+value(item)));
         }
         if(items.length>5) tip.append(node('small','+ '+(items.length-5)+' more'));
       } else {
@@ -185,6 +187,11 @@ function draw() {
         nearby=items; display(null); list();
         el('heading').scrollIntoView({block:'nearest'});
         el('info').scrollTop=el('heading').getBoundingClientRect().top-el('info').getBoundingClientRect().top+el('info').scrollTop;
+        if (samePoint) {
+          // Coincident studies stay together at every zoom level.
+          if (map.getZoom()<5) map.setView(pos,5,{animate:false});
+          return;
+        }
         const bounds=L.latLngBounds(items.map(coord));
         map.fitBounds(bounds,{maxZoom:Math.max(6,map.getZoom()),padding:[32,32],animate:false});
       });
@@ -212,7 +219,7 @@ async function init() {
   const response = await fetch('data.json',{cache:'no-cache'});
   if (!response.ok) throw Error('Data unavailable');
   records=await response.json();
-  for (const d of records) d.search=normalized([d.region,d.paper,d.dataset,d.period,d.pair,d.type_of_measure].join(' '));
+  for (const d of records) d.search=normalized([d.region,d.map_location,d.paper,d.dataset,d.period,d.pair,d.type_of_measure].join(' '));
   records.sort((a,b)=>a.region.localeCompare(b.region,'en')||a.paper.localeCompare(b.paper,'en'));
   for (const [key,label] of Object.entries(labels)) {
     const b=node('button'); b.dataset.key=key;

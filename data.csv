@@ -1,233 +1,233 @@
-ID,period,region,sampleSize,pair,type_of_measure,corr,Notes,paper,lat,lon,dataset,strength,display_r,figures,r_total,se_total,r_survival,se_survival,ever_married_only
+ID,period,region,sampleSize,pair,type_of_measure,corr,Notes,paper,lat,lon,dataset,strength,display_r,figures,r_total,se_total,r_survival,se_survival,ever_married_only,map_location
 1,19th Century,UK,"4,418 pairs (I), 1,000 each (II–IV)",Mother–daughter,Correlation,"I  0.0418
 II  0.2096
 III  0.1045
-IV  0.2130","Tables I–IV. I includes multiple daughters per family. II–IV use one daughter, from the peerage, landed gentry and peerage/baronetage, respectively. IV requires 15 years of marriage in both generations.",Pearson et al. (1899),52.0,-2.03,,high,0.213,1,,,,,
+IV  0.2130","Tables I–IV. I includes multiple daughters per family. II–IV use one daughter, from the peerage, landed gentry and peerage/baronetage, respectively. IV requires 15 years of marriage in both generations.",Pearson et al. (1899),53.836,-2.423,,high,0.213,1,,,,,,Great Britain · shared national marker
 110,19th century,UK,"6,070 pairs (V), 1,000 each (VI–VII)",Father–son,Correlation,"V  0.0514
 VI  0.0656
-VII  0.1161",V includes multiple sons. VI (peerage) and VII (landed gentry) use one son per family. VII requires 15 years of marriage in both generations.,Pearson et al. (1899),52,-2.03,,moderate,0.1161,1,,,,,
-2,Early 20th Century,USA (Oregon),"638 families: 118 rural, 520 urban",Mother–Daughter,Correlation,"Overall: 0.124, Urban: 0.111, Rural: 0.104",Oregon students reported family sizes. Figure 2 uses the overall estimate (estimated cohort 1882).,Huestis and Maxwell (1932),44.0,-120.0,,moderate,0.124,1 and 2,,,,,
-3,1948,France,"3,076 men surveyed. Paternal N = 1,035, maternal N = 1,036",Two parental branches,Correlation,0.265 (paternal) 0.237 (maternal),Farm operators’ sons. Murphy (1999) reconstructed the correlations from grouped data.,Bresard (1950),46.0,2.0,,high,0.265,1,,,,,
-4,1946 survey,UK,"1,377 of 1,482 families",Parent–Child,Correlation,0.187,Birth year estimated at 1900 for Figure 2.,Berent (1953),53.0,-2.1,,moderate,0.187,1 and 2,,,,,
-5,1927–1941,USA (Indianapolis),"1,444 couples",Parent–Child,Correlation,"0.09 (women, not significant), -0.05 (men, not significant), 0.29 (partners with same sibship size, significant)",Efficient planners. The 0.29 estimate is restricted to spouses with equal sibship sizes.,Kantner and Potter (1954),39.77,-86.16,,high,0.29,1,,,,,
-6,1927–1941,USA (Indianapolis),"1,444 couples surveyed",Couple vs. siblings or friends,Within-generation correlation,"Wife’s and husband’s siblings, respectively, 0.25 and 0.22 (transformed, 0.25 and 0.15). Friends, 0.40.",Horizontal associations. The estimate for friends concerns inefficient planners (N = 268).,Potter and Kantner (1955),39.77,-86.16,,other,,1,,,,,
-7,1955–1962,USA,"2,713 (1955), 8,300 (1962), 4,000 (1962 older group)",Parent–Child,Regression slope,0.066 (1955) 0.061 (1962) 0.111 (1962 older cohort),Separate estimates by survey and age group.,Duncan et al. (1965),39.5,-98.35,,other,,1,,,,,
-8,1825–1925,USA (Mormon),"1,070 families (4 generations)",Parent–Child,Correlation,"0.21 (1st to 2nd gen, fathers) 0.23 (1st to 2nd gen, mothers) 0.17 (2nd to 3rd gen, fathers) 0.24 (2nd to 3rd gen, mothers) -0.03 (3rd to 4th gen, fathers) -0.15 (3rd to 4th gen, mothers)",Four generations. The direction changes in the final transition.,Wise and Condie (1975),40.76,-111.89,,high,0.24,1,,,,,
-9,1968–1970,USA,973 in Table 3,Husband’s sibship and couple’s children,Correlation,0.177,White non-Catholic women aged 35 or older. Table 5 does not give a separate N for this correlation.,Ben-Porath (1975),39.5,-98.35,,moderate,0.177,1,,,,,
-10,1974 survey,Israel,713 Jewish families,Parent–Child,OLS slope,"0.089 (mother’s siblings), nonsignificant (father’s siblings)",The association with maternal sibship size persists across specifications. Paternal wages show no clear effect.,Danziger and Neuman (1989),31.05,34.85,Labour Mobility Survey,other,,1,,,,,
+VII  0.1161",V includes multiple sons. VI (peerage) and VII (landed gentry) use one son per family. VII requires 15 years of marriage in both generations.,Pearson et al. (1899),53.836,-2.423,,moderate,0.1161,1,,,,,,Great Britain · shared national marker
+2,Early 20th Century,USA (Oregon),"638 families: 118 rural, 520 urban",Mother–Daughter,Correlation,"Overall: 0.124, Urban: 0.111, Rural: 0.104",Oregon students reported family sizes. Figure 2 uses the overall estimate (estimated cohort 1882).,Huestis and Maxwell (1932),44.045,-123.073,,moderate,0.124,1 and 2,,,,,,"University of Oregon, Eugene · survey site"
+3,1948,France,"3,076 men surveyed. Paternal N = 1,035, maternal N = 1,036",Two parental branches,Correlation,0.265 (paternal) 0.237 (maternal),Farm operators’ sons. Murphy (1999) reconstructed the correlations from grouped data.,Bresard (1950),46.574,2.459,,high,0.265,1,,,,,,Country centre
+4,1946 survey,UK,"1,377 of 1,482 families",Parent–Child,Correlation,0.187,Birth year estimated at 1900 for Figure 2.,Berent (1953),53.836,-2.423,,moderate,0.187,1 and 2,,,,,,Great Britain · shared national marker
+5,1927–1941,USA (Indianapolis),"1,444 couples",Parent–Child,Correlation,"0.09 (women, not significant), -0.05 (men, not significant), 0.29 (partners with same sibship size, significant)",Efficient planners. The 0.29 estimate is restricted to spouses with equal sibship sizes.,Kantner and Potter (1954),39.768,-86.158,,high,0.29,1,,,,,,Indianapolis · city
+6,1927–1941,USA (Indianapolis),"1,444 couples surveyed",Couple vs. siblings or friends,Within-generation correlation,"Wife’s and husband’s siblings, respectively, 0.25 and 0.22 (transformed, 0.25 and 0.15). Friends, 0.40.",Horizontal associations. The estimate for friends concerns inefficient planners (N = 268).,Potter and Kantner (1955),39.768,-86.158,,other,,1,,,,,,Indianapolis · city
+7,1955–1962,USA,"2,713 (1955), 8,300 (1962), 4,000 (1962 older group)",Parent–Child,Regression slope,0.066 (1955) 0.061 (1962) 0.111 (1962 older cohort),Separate estimates by survey and age group.,Duncan et al. (1965),39.77,-99.066,,other,,1,,,,,,Contiguous United States · shared national marker
+8,1825–1925,USA (Mormon),"1,070 families (4 generations)",Parent–Child,Correlation,"0.21 (1st to 2nd gen, fathers) 0.23 (1st to 2nd gen, mothers) 0.17 (2nd to 3rd gen, fathers) 0.24 (2nd to 3rd gen, mothers) -0.03 (3rd to 4th gen, fathers) -0.15 (3rd to 4th gen, mothers)",Four generations. The direction changes in the final transition.,Wise and Condie (1975),39.277,-111.653,,high,0.24,1,,,,,,Utah · state centre
+9,1968–1970,USA,973 in Table 3,Husband’s sibship and couple’s children,Correlation,0.177,White non-Catholic women aged 35 or older. Table 5 does not give a separate N for this correlation.,Ben-Porath (1975),39.77,-99.066,,moderate,0.177,1,,,,,,Contiguous United States · shared national marker
+10,1974 survey,Israel,713 Jewish families,Parent–Child,OLS slope,"0.089 (mother’s siblings), nonsignificant (father’s siblings)",The association with maternal sibship size persists across specifications. Paternal wages show no clear effect.,Danziger and Neuman (1989),31.313,35.004,Labour Mobility Survey,other,,1,,,,,,Country centre
 11,1947–1971,USA (Pennsylvania),"1,095 followed, 901 in the overall model",Family of origin and own family,Standardized slope,"Overall 0.140
 First-born 0.256, later-born 0.132
 Same lifestyle 0.218, changed 0.118
 Satisfied 0.175, dissatisfied 0.022
-First-born, same lifestyle 0.419",Sociological sibship. In these simple regressions the standardized slope equals r. The last subgroup has 62 women. Figure 2 uses 0.140.,Johnson and Stokes (1976),41.2,-77.19,,high,0.419,1 and 2,,,,,
-12,16th–19th Century,UK,"10,931 pairs",Mother–Daughter,Correlation,0.0206 (P = 0.031),"14 parishes. Excluding Earsdon, r = 0.0116 (p = 0.244). Figure 2 uses all parishes.",Langford and Wilson (1985),51.0,-2.5,,low,0.0206,1 and 2,,,,,
-13,1976 (Family Formation Survey),UK,"1,816 women (30–39), 1,692 women (40–49)",Total number of sibs of the couple,Explained variance (R²),≈2% of variance explained by total number of sibs,Combined sibship sizes of the two spouses.,Murphy (1987),51.0,-1.0,Family Formation Survey,other,,1,,,,,
+First-born, same lifestyle 0.419",Sociological sibship. In these simple regressions the standardized slope equals r. The last subgroup has 62 women. Figure 2 uses 0.140.,Johnson and Stokes (1976),40.879,-77.801,,high,0.419,1 and 2,,,,,,Pennsylvania · state centre
+12,16th–19th Century,UK,"10,931 pairs",Mother–Daughter,Correlation,0.0206 (P = 0.031),"14 parishes. Excluding Earsdon, r = 0.0116 (p = 0.244). Figure 2 uses all parishes.",Langford and Wilson (1985),52.564,-1.46,,low,0.0206,1 and 2,,,,,,14 English parishes · England centre
+13,1976 (Family Formation Survey),UK,"1,816 women (30–39), 1,692 women (40–49)",Total number of sibs of the couple,Explained variance (R²),≈2% of variance explained by total number of sibs,Combined sibship sizes of the two spouses.,Murphy (1987),53.836,-2.423,Family Formation Survey,other,,1,,,,,,Great Britain · shared national marker
 14,1976,UK,All women aged 40–44 (891) and 45–49 (875) in Figure 2,Parent–offspring,Correlation,"40–44 years 0.131
 45–49 years 0.143
-Range by age and spousal sibship similarity 0.119–0.274",Figure 2 uses the two estimates for all women.,Murphy (1999),51.0,0.0,Family Formation Survey,high,0.274,1 and 2,,,,,
+Range by age and spousal sibship similarity 0.119–0.274",Figure 2 uses the two estimates for all women.,Murphy (1999),53.836,-2.423,Family Formation Survey,high,0.274,1 and 2,,,,,,Great Britain · shared national marker
 15,1987–1988,USA,"2,731 aged 35–44, 1,528 aged 45–54, 1,356 aged 55–64, 1,200 aged 65–74, 797 aged 75+",Parent–offspring,Correlation,"35–44  0.229
 45–54  0.177
 55–64  0.154
 65–74  0.143
-75+  0.104",Same NSFH series as Murphy and Wang (2001). Counted once in Figure 2 under the latter study.,Murphy (1999),39.5,-98.35,NSFH,high,0.229,1,,,,,
-16,1986,Great Britain,218 aged 55–64,Siblings and adult children,Correlation,0.027,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),53,-2,ISSP,low,0.027,1,,,,,
-17,1986,West Germany,396 aged 55–64,Siblings and adult children,Correlation,0.058,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),51,9,ISSP,low,0.058,1,,,,,
-18,1986,USA,178 aged 55–64,Siblings and adult children,Correlation,0.165,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),39.5,-98.35,ISSP,moderate,0.165,1,,,,,
-19,1986,Austria,195 aged 55–64,Siblings and adult children,Correlation,0.221,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),48.21,16.37,ISSP,high,0.221,1,,,,,
-20,1986,Hungary,130 aged 55–64,Siblings and adult children,Correlation,0.189,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),47.5,19.04,ISSP,moderate,0.189,1,,,,,
-51,1986,Australia,158 aged 55–64,Siblings and adult children,Correlation,0.129,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),-25,133,ISSP,moderate,0.129,1,,,,,
-52,1986,Italy,159 aged 55–64,Siblings and adult children,Correlation,0.117,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),42.5,12.5,ISSP,moderate,0.117,1,,,,,
-21,1987–1988,USA,"Ages 45–54 (1,528), 55–64 (1,356), 65–74 (1,200), 75+ (797)",Parent–offspring,Correlation,0.104 (75+); 0.143 (65–74); 0.154 (55–64); 0.177 (45–54),Table II. Figure 2 uses these four NSFH groups. See also Murphy (1999).,Murphy and Wang (2001),39.5,-98.35,NSFH,moderate,0.177,1 and 2,,,,,
+75+  0.104",Same NSFH series as Murphy and Wang (2001). Counted once in Figure 2 under the latter study.,Murphy (1999),39.77,-99.066,NSFH,high,0.229,1,,,,,,Contiguous United States · shared national marker
+16,1986,Great Britain,218 aged 55–64,Siblings and adult children,Correlation,0.027,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),53.836,-2.423,ISSP,low,0.027,1,,,,,,Great Britain · shared national marker
+17,1986,West Germany,396 aged 55–64,Siblings and adult children,Correlation,0.058,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),50.545,9.446,ISSP,low,0.058,1,,,,,,West Germany · regional centre
+18,1986,USA,178 aged 55–64,Siblings and adult children,Correlation,0.165,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),39.77,-99.066,ISSP,moderate,0.165,1,,,,,,Contiguous United States · shared national marker
+19,1986,Austria,195 aged 55–64,Siblings and adult children,Correlation,0.221,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),47.592,14.116,ISSP,high,0.221,1,,,,,,Country centre
+20,1986,Hungary,130 aged 55–64,Siblings and adult children,Correlation,0.189,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),47.168,19.39,ISSP,moderate,0.189,1,,,,,,Country centre
+51,1986,Australia,158 aged 55–64,Siblings and adult children,Correlation,0.129,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),-25.63,134.218,ISSP,moderate,0.129,1,,,,,,Country centre
+52,1986,Italy,159 aged 55–64,Siblings and adult children,Correlation,0.117,Table I. Living adult siblings and children (18+).,Murphy and Wang (2001),42.702,12.205,ISSP,moderate,0.117,1,,,,,,Country centre
+21,1987–1988,USA,"Ages 45–54 (1,528), 55–64 (1,356), 65–74 (1,200), 75+ (797)",Parent–offspring,Correlation,0.104 (75+); 0.143 (65–74); 0.154 (55–64); 0.177 (45–54),Table II. Figure 2 uses these four NSFH groups. See also Murphy (1999).,Murphy and Wang (2001),39.77,-99.066,NSFH,moderate,0.177,1 and 2,,,,,,Contiguous United States · shared national marker
 53,1995–1996,Italy,"4,811 women",Mother–daughter,Correlation,"<30  0.288
 30–34  0.250
 35–39  0.248
 40–44  0.258
-45–49  0.237",Table IV. Figure 2 uses age groups starting at 40 years.,Murphy and Wang (2001),42.5,12.5,Fertility and Family Surveys,high,0.288,1 and 2,,,,,
+45–49  0.237",Table IV. Figure 2 uses age groups starting at 40 years.,Murphy and Wang (2001),42.702,12.205,Fertility and Family Surveys,high,0.288,1 and 2,,,,,,Country centre
 54,1988–1989,Norway,"4,017 women",Mother–daughter,Correlation,"<30  0.165
 30–34  0.125
 35–39  0.162
-40–44  0.091",Table IV. Women aged 40–44 in this survey were born in 1945.,Murphy and Wang (2001),61,9,Fertility and Family Surveys,moderate,0.165,1 and 2,,,,,
+40–44  0.091",Table IV. Women aged 40–44 in this survey were born in 1945.,Murphy and Wang (2001),63.791,12.258,Fertility and Family Surveys,moderate,0.165,1 and 2,,,,,,Country centre
 55,1991,Poland,"4,167 women",Mother–daughter,Correlation,"<30  0.170
 30–34  0.235
 35–39  0.243
 40–44  0.197
-45–49  0.202",Table IV. Figure 2 uses age groups starting at 40 years.,Murphy and Wang (2001),52,19,Fertility and Family Surveys,high,0.243,1 and 2,,,,,
+45–49  0.202",Table IV. Figure 2 uses age groups starting at 40 years.,Murphy and Wang (2001),52.105,19.422,Fertility and Family Surveys,high,0.243,1 and 2,,,,,,Country centre
 22,1860–1980,USA (Hutterites),161 three-generation pedigrees,Parental couple–son or daughter,Pearson r,"Sons and daughters, respectively
 Total 0.34, 0.24
-Effective 0.34, 0.19","Table 1. Regression estimates in the same order are 0.31 and 0.23 (total), 0.29 and 0.18 (effective).",Pluzhnikov et al. (2007),44.0,-100.0,,high,0.34,1,,,,,
-23,1871–1970,Spain (Aranjuez),"409 pairs from 2,166 reproductive histories",Mother–daughter,Correlation,"0.151 (1891–1910), 0.190 (1911–1922), 0.142 (1923–1945)","Table 4. The three first-birth periods include 127, 155 and 127 pairs, respectively. Figure 2 estimates birth years as period midpoints minus 25 years.",Reher et al. (2008),40.03,-3.62,,moderate,0.19,1 and 2,,,,,
+Effective 0.34, 0.19","Table 1. Regression estimates in the same order are 0.31 and 0.23 (total), 0.29 and 0.18 (effective).",Pluzhnikov et al. (2007),39.77,-99.066,,high,0.34,1,,,,,,Contiguous United States · shared national marker
+23,1871–1970,Spain (Aranjuez),"409 pairs from 2,166 reproductive histories",Mother–daughter,Correlation,"0.151 (1891–1910), 0.190 (1911–1922), 0.142 (1923–1945)","Table 4. The three first-birth periods include 127, 155 and 127 pairs, respectively. Figure 2 estimates birth years as period midpoints minus 25 years.",Reher et al. (2008),40.033,-3.603,,moderate,0.19,1 and 2,,,,,,Aranjuez · town
 24,1840–1899 birth cohorts,USA (Utah),"19,938 mother-daughter pairs",Mother–Daughter,Correlation,"Overall 0.085
 First-born 0.115, later-born 0.080
-By decade 0.063, 0.051, 0.047, 0.088, 0.106, 0.092",Figure 2 uses the six birth decades from the 1840s through the 1890s.,Jennings et al. (2012),40.76,-111.89,,moderate,0.115,1 and 2,,,,,
+By decade 0.063, 0.051, 0.047, 0.088, 0.106, 0.092",Figure 2 uses the six birth decades from the 1840s through the 1890s.,Jennings et al. (2012),39.277,-111.653,,moderate,0.115,1 and 2,,,,,,Utah · state centre
 25,1876–2004,"Saba, Dutch Caribbean","1,628 daughters and 1,603 sons",Mother–offspring,Pearson r,"Daughters 0.084
-Sons 0.081","Cohort-relative numbers of children ever born (Table 1). The stratified analysis in Table 2 includes 2,728 pairs.",Jennings and Leslie (2013),17.63,-63.23,,low,0.084,1,,,,,
+Sons 0.081","Cohort-relative numbers of children ever born (Table 1). The stratified analysis in Table 2 includes 2,728 pairs.",Jennings and Leslie (2013),17.633,-63.237,,low,0.084,1,,,,,,Saba · island
 123,1940–1958 birth cohorts,Sweden,"1,096,120 men and 1,312,960 women (full study)",Father–son and mother–daughter,Pearson r,"Father–son ≈0.06
-Mother–daughter ≈0.10","Completed fertility at age 50 for men and 45 for women. The map uses the larger of the two approximate levels reported across cohorts (p. 239, dotted lines in Figs. 1 and 2). Neither is a pooled correlation. Figure 2 uses 19 annual mother–daughter correlations digitized from the dotted line in the original Figure 2.",Dahlberg (2013),59.33,18.07,Swedish registers,moderate,0.1,1 and 2,,,,,
+Mother–daughter ≈0.10","Completed fertility at age 50 for men and 45 for women. The map uses the larger of the two approximate levels reported across cohorts (p. 239, dotted lines in Figs. 1 and 2). Neither is a pooled correlation. Figure 2 uses 19 annual mother–daughter correlations digitized from the dotted line in the original Figure 2.",Dahlberg (2013),62.445,16.335,Swedish registers,moderate,0.1,1 and 2,,,,,,Country centre
 26,1970 cohort,Sweden,1970 birth cohort observed to age 38,Mother or father and offspring,Correlation,"Mother–daughter 0.12
 Father–daughter 0.10
 Mother–son 0.05
-Father–son 0.03","Follow-up ended at age 38, so this cohort is excluded from Figure 2. The same cohort also shows grandparent (0.03–0.05) and aunt/uncle (0.02–0.05) associations.",Kolk (2014),59.33,18.07,,moderate,0.12,1,,,,,
+Father–son 0.03","Follow-up ended at age 38, so this cohort is excluded from Figure 2. The same cohort also shows grandparent (0.03–0.05) and aunt/uncle (0.02–0.05) associations.",Kolk (2014),62.445,16.335,,moderate,0.12,1,,,,,,Country centre
 27,1850–1889 birth cohorts,Sweden,"5,008 mother–daughter and 4,670 mother-in-law pairs",Women and mothers or mothers-in-law,Correlation,"Mother 0.0849
 Mother-in-law 0.0456
-By decade 0.112, 0.108, 0.075, 0.0549",Figure 2 uses the four mother–daughter estimates from the 1850s through the 1880s.,Rotering (2017),59.33,17.07,,moderate,0.112,1 and 2,,,,,
+By decade 0.112, 0.108, 0.075, 0.0549",Figure 2 uses the four mother–daughter estimates from the 1850s through the 1880s.,Rotering (2017),63.58,18.3,,moderate,0.112,1 and 2,,,,,,"Swedish parishes, mainly in the Sundsvall and Skellefteå regions · regional marker"
 28,"Birth cohorts: 1922–1966 (women), 1932–1966 (men)",France,"119,910 women and 62,176 men in common cohorts",Parent–offspring,Correlation,"1932–1966 overall, women 0.175, men 0.128
 Women by cohort 0.147, 0.167, 0.176, 0.187, 0.191, 0.186, 0.188, 0.166, 0.153
-Men 0.123, 0.136, 0.146, 0.143, 0.131, 0.112, 0.111","Five-year cohorts starting in 1922 for women (136,735 total) and 1932 for men. Figure 2 uses women only.",Beaujouan and Solaz (2019),46.0,3.0,,moderate,0.191,1 and 2,,,,,
-29,1652–1974,"Béarn, France","1,548 unions",Couple and each spouse’s parents,Spearman ρ,Full sample 0.145 (husband’s side) and 0.130 (wife’s side). Subgroup 0.359 (n = 76).,"Only children who became parents were counted (Table 4). The subgroup on the husband’s side combines farming, inheritance and consanguinity (pp. 135–136).",Darlu (2019),43.3,-0.7,,high,0.359,1,,,,,
-30,2011,Spain,"6,282 individuals",Parent–Child,Regression slope,0.04–0.09,Estimates vary with education.,Morales (2021),41.03,-4.62,,other,,1,,,,,
-31,1962–1972,Romania,"Various censuses, about 140,000 individuals",Mother–Daughter,Regression estimates,"0.04–0.07 (OLS), 0.02–0.04 (RDD)",Ordinary least squares and regression discontinuity estimates are reported separately.,Gutierrez (2022),44.43,26.1,,other,,1,,,,,
-32,1901–1946 birth cohorts,Spain,"74,592 individuals",Parent–Child,Correlation,"≈0.068, 0.051, 0.072, 0.077, 0.097, 0.080, 0.109, 0.113, 0.155","Figure 2 uses values read from the authors’ Figure 3 for 1901–09, five-year cohorts from 1910–44 and 1945–46.",Requena and Reher (2023),40,-3.7,,moderate,0.155,1 and 2,,,,,
+Men 0.123, 0.136, 0.146, 0.143, 0.131, 0.112, 0.111","Five-year cohorts starting in 1922 for women (136,735 total) and 1932 for men. Figure 2 uses women only.",Beaujouan and Solaz (2019),46.574,2.459,,moderate,0.191,1 and 2,,,,,,Country centre
+29,1652–1974,"Béarn, France","1,548 unions",Couple and each spouse’s parents,Spearman ρ,Full sample 0.145 (husband’s side) and 0.130 (wife’s side). Subgroup 0.359 (n = 76).,"Only children who became parents were counted (Table 4). The subgroup on the husband’s side combines farming, inheritance and consanguinity (pp. 135–136).",Darlu (2019),43.089,-0.254,,high,0.359,1,,,,,,"Arthez-d’Asson, Béarn · village"
+30,2011,Spain,"6,282 individuals",Parent–Child,Regression slope,0.04–0.09,Estimates vary with education.,Morales (2021),40.363,-3.572,,other,,1,,,,,,Country centre
+31,1962–1972,Romania,"Various censuses, about 140,000 individuals",Mother–Daughter,Regression estimates,"0.04–0.07 (OLS), 0.02–0.04 (RDD)",Ordinary least squares and regression discontinuity estimates are reported separately.,Gutierrez (2022),45.85,24.983,,other,,1,,,,,,Country centre
+32,1901–1946 birth cohorts,Spain,"74,592 individuals",Parent–Child,Correlation,"≈0.068, 0.051, 0.072, 0.077, 0.097, 0.080, 0.109, 0.113, 0.155","Figure 2 uses values read from the authors’ Figure 3 for 1901–09, five-year cohorts from 1910–44 and 1945–46.",Requena and Reher (2023),40.363,-3.572,,moderate,0.155,1 and 2,,,,,,Country centre
 34,1608–1800,Québec,"3,905 mother–daughter pairs for total births",Parent–offspring,Correlation,"Total births 0.05 (mother–daughter), 0.01 (paternal)
-Established in colony 0.12 and 0.11",Figure 2 uses 0.05. The date 1680 approximates the daughters’ cohort from the maternal marriage cutoff.,Gagnon and Heyer (2001),46.81,-71.21,PRDH database,low,0.05,1 and 2,,,,,
+Established in colony 0.12 and 0.11",Figure 2 uses 0.05. The date 1680 approximates the daughters’ cohort from the maternal marriage cutoff.,Gagnon and Heyer (2001),46.35,-72.55,PRDH database,low,0.05,1 and 2,,,,,,"St. Lawrence Valley, historical Québec · regional marker"
 35,1744–1889,France (Arthez-d’Asson),257 parent–offspring and 200 sibling observations,Parent–offspring and siblings,Correlation,"Parent–offspring 0.015
-Brother–sister 0.185",Parents born before 1789. Figure 2 uses only the intergenerational value.,Bocquet-Appel and Jakobi (1993),43.09,-0.25,,low,0.015,1 and 2,,,,,
-36,1985,Canada,Women aged 55–59 through 85+,Living siblings and children,Correlation,"0.3138, 0.3266, 0.2407, 0.1874, −0.0578, 0.0943, 0.1663",Table 5C. Only siblings and children alive in 1985 were counted.,Pullum and Wolf (1991),55,-106,General Social Survey,high,0.3266,1,,,,,
-37,1984,USA,Women aged 55–59 through 90+,Living sisters and daughters,Correlation,"0.0916, 0.0246, 0.0686, 0.0738, 0.0825, 0.0710, 0.0886, −0.1346","Five-year age groups, then 90+. Table 5B.",Pullum and Wolf (1991),39.5,-98.35,Supplement on Aging,low,0.0916,1,,,,,
+Brother–sister 0.185",Parents born before 1789. Figure 2 uses only the intergenerational value.,Bocquet-Appel and Jakobi (1993),43.089,-0.254,,low,0.015,1 and 2,,,,,,"Arthez-d’Asson, Béarn · village"
+36,1985,Canada,Women aged 55–59 through 85+,Living siblings and children,Correlation,"0.3138, 0.3266, 0.2407, 0.1874, −0.0578, 0.0943, 0.1663",Table 5C. Only siblings and children alive in 1985 were counted.,Pullum and Wolf (1991),60.624,-96.691,General Social Survey,high,0.3266,1,,,,,,Country centre
+37,1984,USA,Women aged 55–59 through 90+,Living sisters and daughters,Correlation,"0.0916, 0.0246, 0.0686, 0.0738, 0.0825, 0.0710, 0.0886, −0.1346","Five-year age groups, then 90+. Table 5B.",Pullum and Wolf (1991),39.77,-99.066,Supplement on Aging,low,0.0916,1,,,,,,Contiguous United States · shared national marker
 38,1981–1982 survey,West Germany,"729, 727 and 709 women",Siblings and children ever born,Correlation,"1949–51  0.1519
 1939–41  0.2127
-1929–31  0.1552","Figure 2 uses the two older cohorts. We follow Table 5D and Murphy (1999, p. 137) despite the ambiguous kinship description on p. 407.",Pullum and Wolf (1991),51,9,German Life History Survey,high,0.2127,1 and 2,,,,,
-39,1974,Israel,708 aged 35+,Siblings and children ever born,Correlation,0.286,Same survey as Danziger and Neuman (1989). Table 5E.,Pullum and Wolf (1991),32.05,35.0,Labour Mobility Survey,high,0.286,1,,,,,
-56,1984,Hungary,Women aged 55–59 through 90+,Children and grandchildren,Kin-count correlation,"0.7431, 0.8070, 0.8255, 0.8337, 0.8349, 0.8039, 0.7859, 0.7043","Five-year age groups, then 90+. Counts of living relatives. Table 5A.",Pullum and Wolf (1991),47.5,19.04,Microcensus,other,,1,,,,,
-40,2006,Indonesia (Lamalera),121,Parent–Child,Regression coefficient,0.161 (SE 0.174),"Offspring surviving to age five. Sedentary fishers, trade, and some farming.",Borgerhoff Mulder et al. (2009),-8.57,123.4,,other,,1,,,,,
-41,1998,Australia (Meriam),91,Parent–Child,Regression coefficient,0.088 (SE 0.247),"Offspring surviving to age five. Sedentary fishers, some farming.",Borgerhoff Mulder et al. (2009),-9.92,144.05,,other,,1,,,,,
-42,1950–1980,Gambia,967,Parent–Child,Regression coefficient,0.088 (SE 0.086),Offspring surviving to age five. Subsistence rice and cash farmers.,Borgerhoff Mulder et al. (2009),13.47,-16.57,,other,,1,,,,,
-43,1995–2006,Tanzania (Pimbwe),599,Parent–Child,Regression coefficient,–0.057 (SE 0.107),"Offspring surviving to age five. Subsistence farming, some cash farming, some foraging.",Borgerhoff Mulder et al. (2009),-7.2,31.2,,other,,1,,,,,
-44,2002–2008,Bolivia (Tsimane),849,Parent–Child,Regression coefficient,0.128 (SE 0.073),"Offspring surviving to age five. Subsistence farming, some foraging.",Borgerhoff Mulder et al. (2009),-14.9,-66.7,,other,,1,,,,,
-45,1987–1989,Tanzania (Datoga),133,Parent–Child,Regression coefficient,0.066 (SE 0.060),"Offspring surviving to age five. Transhumant pastoralism, some farming.",Borgerhoff Mulder et al. (2009),-4.4,35.4,,other,,1,,,,,
-46,2000–2001,India (Bengali),382,Parent–Child,Regression coefficient,–0.074 (SE 0.057),Offspring surviving to age five. Farmers with wage labor.,Borgerhoff Mulder et al. (2009),22.57,88.36,,other,,1,,,,,
-47,1540–1845,England (East Anglians),200,Parent–Child,Regression coefficient,0.171 (SE 0.150),"Offspring surviving to age five. Farmers, wage labor, merchants; rural and urban.",Borgerhoff Mulder et al. (2009),52.2,1.1,,other,,1,,,,,
-48,2000–2001,India (Khasi),650,Parent–Child,Regression coefficient,0.165 (SE 0.045),Offspring surviving to age five. Farmers with wage labor.,Borgerhoff Mulder et al. (2009),25.57,91.88,,other,,1,,,,,
-49,1981–1990,Kenya (Kipsigis),270,Parent–Child,Regression coefficient,0.213 (SE 0.106),Offspring surviving to age five. Farmers with livestock.,Borgerhoff Mulder et al. (2009),0.25,35.2,,other,,1,,,,,
-50,1800–1888,Sweden (Skellefteå),"2,515",Parent–Child,Regression coefficient,0.010 (SE 0.028),Offspring surviving to age five. Farmers with diverse off‐farm occupations.,Borgerhoff Mulder et al. (2009),64.75,20.95,,other,,1,,,,,
+1929–31  0.1552","Figure 2 uses the two older cohorts. We follow Table 5D and Murphy (1999, p. 137) despite the ambiguous kinship description on p. 407.",Pullum and Wolf (1991),50.545,9.446,German Life History Survey,high,0.2127,1 and 2,,,,,,West Germany · regional centre
+39,1974,Israel,708 aged 35+,Siblings and children ever born,Correlation,0.286,Same survey as Danziger and Neuman (1989). Table 5E.,Pullum and Wolf (1991),31.313,35.004,Labour Mobility Survey,high,0.286,1,,,,,,Country centre
+56,1984,Hungary,Women aged 55–59 through 90+,Children and grandchildren,Kin-count correlation,"0.7431, 0.8070, 0.8255, 0.8337, 0.8349, 0.8039, 0.7859, 0.7043","Five-year age groups, then 90+. Counts of living relatives. Table 5A.",Pullum and Wolf (1991),47.168,19.39,Microcensus,other,,1,,,,,,Country centre
+40,2006,Indonesia (Lamalera),121,Parent–Child,Regression coefficient,0.161 (SE 0.174),"Offspring surviving to age five. Sedentary fishers, trade, and some farming.",Borgerhoff Mulder et al. (2009),-8.576,123.417,,other,,1,,,,,,"Lamalera, Lembata · village"
+41,1998,Australia (Meriam),91,Parent–Child,Regression coefficient,0.088 (SE 0.247),"Offspring surviving to age five. Sedentary fishers, some farming.",Borgerhoff Mulder et al. (2009),-9.917,144.052,,other,,1,,,,,,"Mer (Murray Island), Torres Strait · island"
+42,1950–1980,Gambia,967,Parent–Child,Regression coefficient,0.088 (SE 0.086),Offspring surviving to age five. Subsistence rice and cash farmers.,Borgerhoff Mulder et al. (2009),13.34,-16.04,,other,,1,,,,,,West Kiang · regional marker
+43,1995–2006,Tanzania (Pimbwe),599,Parent–Child,Regression coefficient,–0.057 (SE 0.107),"Offspring surviving to age five. Subsistence farming, some cash farming, some foraging.",Borgerhoff Mulder et al. (2009),-7.1,31.06,,other,,1,,,,,,"Mirumba, Mpimbwe · village"
+44,2002–2008,Bolivia (Tsimane),849,Parent–Child,Regression coefficient,0.128 (SE 0.073),"Offspring surviving to age five. Subsistence farming, some foraging.",Borgerhoff Mulder et al. (2009),-15.0,-66.85,,other,,1,,,,,,"Tsimane communities, Beni · regional marker"
+45,1987–1989,Tanzania (Datoga),133,Parent–Child,Regression coefficient,0.066 (SE 0.060),"Offspring surviving to age five. Transhumant pastoralism, some farming.",Borgerhoff Mulder et al. (2009),-3.55,35.34,,other,,1,,,,,,Eastern shore of Lake Eyasi · regional marker
+46,2000–2001,India (Bengali),382,Parent–Child,Regression coefficient,–0.074 (SE 0.057),Offspring surviving to age five. Farmers with wage labor.,Borgerhoff Mulder et al. (2009),24.8,92.75,,other,,1,,,,,,Southern Assam · regional marker
+47,1540–1845,England (East Anglians),200,Parent–Child,Regression coefficient,0.171 (SE 0.150),"Offspring surviving to age five. Farmers, wage labor, merchants; rural and urban.",Borgerhoff Mulder et al. (2009),52.15,0.85,,other,,1,,,,,,East Anglia · regional marker
+48,2000–2001,India (Khasi),650,Parent–Child,Regression coefficient,0.165 (SE 0.045),Offspring surviving to age five. Farmers with wage labor.,Borgerhoff Mulder et al. (2009),25.45,91.85,,other,,1,,,,,,"Khasi Hills, eastern Meghalaya · regional marker"
+49,1981–1990,Kenya (Kipsigis),270,Parent–Child,Regression coefficient,0.213 (SE 0.106),Offspring surviving to age five. Farmers with livestock.,Borgerhoff Mulder et al. (2009),-0.9,35.08,,other,,1,,,,,,"Abosi area, southwestern Kenya · regional marker"
+50,1800–1888,Sweden (Skellefteå),"2,515",Parent–Child,Regression coefficient,0.010 (SE 0.028),Offspring surviving to age five. Farmers with diverse off‐farm occupations.,Borgerhoff Mulder et al. (2009),64.751,20.952,,other,,1,,,,,,Skellefteå · regional marker
 57,First generation born 1740–1800,UK,"1,003 observations in the expanded sample",Sibship and own children,Correlation,"Expanded sample 0.059 (SE 0.031)
-Generations I–III 0.168, 0.036, 0.021","British peerage, male lines. Figure 2 uses the expanded sample once, dated to c. 1800 assuming 30 years per generation.",Williams and Williams (1974),52,-2.03,,low,0.059,1 and 2,,,,,
+Generations I–III 0.168, 0.036, 0.021","British peerage, male lines. Figure 2 uses the expanded sample once, dated to c. 1800 assuming 30 years per generation.",Williams and Williams (1974),53.836,-2.423,,low,0.059,1 and 2,,,,,,Great Britain · shared national marker
 58,1870–1930,"Québec, Canada","10,589 individuals in Saguenay–Lac-Saint-Jean",Parent–offspring,Correlation,"Overall 0.161
 Men 0.144
-Women 0.174",Marriage in the population serves as a proxy for local reproduction.,Austerlitz and Heyer (1998),48.45,-71.5,,moderate,0.174,1,,,,,
+Women 0.174",Marriage in the population serves as a proxy for local reproduction.,Austerlitz and Heyer (1998),48.5,-71.55,,moderate,0.174,1,,,,,,Saguenay–Lac-Saint-Jean · regional marker
 59,1698–1742 and 1848–1892,Iceland,"Mother–daughter pairs 59,554 and 69,464. Father–son pairs 70,151 and 65,136",Mother–daughter and father–son,Correlation,"1698–1742  0.079 and 0.051
-1848–1892  0.058 and 0.041",Table 4. Ancestor cohorts. Only offspring represented in reconstructed maternal or paternal lines are counted.,Helgason et al. (2003),65,-19,,low,0.079,1,,,,,
+1848–1892  0.058 and 0.041",Table 4. Ancestor cohorts. Only offspring represented in reconstructed maternal or paternal lines are counted.,Helgason et al. (2003),65.001,-18.602,,low,0.079,1,,,,,,Country centre
 60,1650–1849,England and Wales,"15,419 and 16,184 observations",Mother and father with offspring,Correlation,"All 0.066, 0.060
 Daughters 0.048, 0.044
-Sons 0.067, 0.064",Table 6. Maternal then paternal estimates. Net fertility counts children surviving to age 21.,Clark et al. (2024),52,-2.03,,low,0.067,1,,,,,
+Sons 0.067, 0.064",Table 6. Maternal then paternal estimates. Net fertility counts children surviving to age 21.,Clark et al. (2024),52.535,-1.777,,low,0.067,1,,,,,,England and Wales · regional centre
 61,1600–1788,"Québec, Canada","123,374 and 110,183 observations",Mother and father with offspring,Correlation,"All 0.066, 0.051
 Daughters 0.070, 0.056
-Sons 0.059, 0.044",Table 6. Maternal then paternal estimates. Net fertility counts children surviving to age 21.,Clark et al. (2024),46.81,-71.21,,low,0.07,1,,,,,
+Sons 0.059, 0.044",Table 6. Maternal then paternal estimates. Net fertility counts children surviving to age 21.,Clark et al. (2024),46.35,-72.55,,low,0.07,1,,,,,,"St. Lawrence Valley, historical Québec · regional marker"
 62,2010 and 2014,China,"4,265 couples (OLS), 4,258 (2SLS)",Combined sibling counts of spouses and couple’s children,Regression slope,"OLS 0.017
-2SLS 0.034","Table 2, adjusted models 4 and 8. Estimates per additional sibling.",Yin (2025),35,104,China Family Panel Studies,other,,1,,,,,
+2SLS 0.034","Table 2, adjusted models 4 and 8. Estimates per additional sibling.",Yin (2025),36.723,103.404,China Family Panel Studies,other,,1,,,,,,Country centre
 63,"DHS, pooled where available",Afghanistan,"2,624 ever-married women aged 45–49",Mother–daughter,Pearson r,"Total 0.15 (SE 0.02)
-Survival 0.16 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),34,66,Demographic and Health Surveys,moderate,0.15,1,0.15,0.02,0.16,0.02,Yes
+Survival 0.16 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),33.821,65.931,Demographic and Health Surveys,moderate,0.15,1,0.15,0.02,0.16,0.02,Yes,Country centre
 64,"DHS, pooled where available",Benin,"1,883 women aged 45–49",Mother–daughter,Pearson r,"Total 0.08 (SE 0.02)
-Survival 0.09 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),9.5,2.3,Demographic and Health Surveys,low,0.08,1,0.08,0.02,0.09,0.02,No
+Survival 0.09 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),9.639,2.327,Demographic and Health Surveys,low,0.08,1,0.08,0.02,0.09,0.02,No,Country centre
 65,"DHS, pooled where available",Bolivia,"3,793 women aged 45–49",Mother–daughter,Pearson r,"Total -0.02 (SE 0.02)
-Survival -0.02 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-17,-65,Demographic and Health Surveys,low,-0.02,1,-0.02,0.02,-0.02,0.02,No
+Survival -0.02 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-16.683,-64.682,Demographic and Health Surveys,low,-0.02,1,-0.02,0.02,-0.02,0.02,No,Country centre
 66,"DHS, pooled where available",Brazil,"1,147 women aged 45–49",Mother–daughter,Pearson r,"Total 0.15 (SE 0.03)
-Survival 0.09 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-10,-52,Demographic and Health Surveys,moderate,0.15,1,0.15,0.03,0.09,0.03,No
+Survival 0.09 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-10.62,-53.233,Demographic and Health Surveys,moderate,0.15,1,0.15,0.03,0.09,0.03,No,Country centre
 67,"DHS, pooled where available",Burkina Faso,478 women aged 45–49,Mother–daughter,Pearson r,"Total 0.08 (SE 0.05)
-Survival 0.08 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),12,-1.6,Demographic and Health Surveys,low,0.08,1,0.08,0.05,0.08,0.05,No
+Survival 0.08 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),12.271,-1.762,Demographic and Health Surveys,low,0.08,1,0.08,0.05,0.08,0.05,No,Country centre
 68,"DHS, pooled where available",Cambodia,"5,173 women aged 45–49",Mother–daughter,Pearson r,"Total -0.03 (SE 0.01)
-Survival -0.02 (SE 0.01)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),12.6,105,Demographic and Health Surveys,low,-0.03,1,-0.03,0.01,-0.02,0.01,No
+Survival -0.02 (SE 0.01)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),12.713,104.913,Demographic and Health Surveys,low,-0.03,1,-0.03,0.01,-0.02,0.01,No,Country centre
 69,"DHS, pooled where available",Cameroon,"1,067 women aged 45–49",Mother–daughter,Pearson r,"Total 0.00 (SE 0.03)
-Survival 0.06 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),5.7,12.5,Demographic and Health Surveys,low,0.0,1,0.0,0.03,0.06,0.03,No
+Survival 0.06 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),5.677,12.73,Demographic and Health Surveys,low,0.0,1,0.0,0.03,0.06,0.03,No,Country centre
 70,"DHS, pooled where available",Central African Republic,424 women aged 45–49,Mother–daughter,Pearson r,"Total 0.13 (SE 0.05)
-Survival 0.08 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),6.6,20.9,Demographic and Health Surveys,moderate,0.13,1,0.13,0.05,0.08,0.05,No
+Survival 0.08 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),6.57,20.458,Demographic and Health Surveys,moderate,0.13,1,0.13,0.05,0.08,0.05,No,Country centre
 71,"DHS, pooled where available",Chad,"1,078 women aged 45–49",Mother–daughter,Pearson r,"Total 0.04 (SE 0.03)
-Survival 0.06 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),15,19,Demographic and Health Surveys,low,0.04,1,0.04,0.03,0.06,0.03,No
+Survival 0.06 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),15.279,18.639,Demographic and Health Surveys,low,0.04,1,0.04,0.03,0.06,0.03,No,Country centre
 72,"DHS, pooled where available",Congo (Brazzaville),421 women aged 45–49,Mother–daughter,Pearson r,"Total -0.01 (SE 0.05)
-Survival -0.03 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-1,15.5,Demographic and Health Surveys,low,-0.01,1,-0.01,0.05,-0.03,0.05,No
+Survival -0.03 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-0.838,15.22,Demographic and Health Surveys,low,-0.01,1,-0.01,0.05,-0.03,0.05,No,Country centre
 73,"DHS, pooled where available",Congo (Democratic Republic),685 women aged 45–49,Mother–daughter,Pearson r,"Total 0.09 (SE 0.04)
-Survival 0.07 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-3,23.5,Demographic and Health Surveys,low,0.09,1,0.09,0.04,0.07,0.04,No
+Survival 0.07 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-2.849,23.591,Demographic and Health Surveys,low,0.09,1,0.09,0.04,0.07,0.04,No,Country centre
 74,"DHS, pooled where available",Côte d'Ivoire,487 women aged 45–49,Mother–daughter,Pearson r,"Total 0.07 (SE 0.05)
-Survival 0.10 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),7.6,-5.5,Demographic and Health Surveys,low,0.07,1,0.07,0.05,0.1,0.05,No
+Survival 0.10 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),7.62,-5.553,Demographic and Health Surveys,low,0.07,1,0.07,0.05,0.1,0.05,No,Country centre
 75,"DHS, pooled where available",Dominican Republic,"4,747 women aged 45–49",Mother–daughter,Pearson r,"Total 0.01 (SE 0.01)
-Survival -0.01 (SE 0.01)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),18.9,-70.4,Demographic and Health Surveys,low,0.01,1,0.01,0.01,-0.01,0.01,No
+Survival -0.01 (SE 0.01)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),18.9,-70.489,Demographic and Health Surveys,low,0.01,1,0.01,0.01,-0.01,0.01,No,Country centre
 76,"DHS, pooled where available",Ethiopia,"2,315 women aged 45–49",Mother–daughter,Pearson r,"Total 0.13 (SE 0.02)
-Survival 0.17 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),9,39.5,Demographic and Health Surveys,moderate,0.13,1,0.13,0.02,0.17,0.02,No
+Survival 0.17 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),8.613,39.621,Demographic and Health Surveys,moderate,0.13,1,0.13,0.02,0.17,0.02,No,Country centre
 77,"DHS, pooled where available",Gabon,351 women aged 45–49,Mother–daughter,Pearson r,"Total -0.01 (SE 0.05)
-Survival -0.03 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-0.6,11.8,Demographic and Health Surveys,low,-0.01,1,-0.01,0.05,-0.03,0.05,No
+Survival -0.03 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-0.591,11.792,Demographic and Health Surveys,low,-0.01,1,-0.01,0.05,-0.03,0.05,No,Country centre
 78,"DHS, pooled where available",Ghana,965 women aged 45–49,Mother–daughter,Pearson r,"Total 0.12 (SE 0.03)
-Survival 0.04 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),7.8,-1.1,Demographic and Health Surveys,moderate,0.12,1,0.12,0.03,0.04,0.03,No
+Survival 0.04 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),7.963,-1.254,Demographic and Health Surveys,moderate,0.12,1,0.12,0.03,0.04,0.03,No,Country centre
 79,"DHS, pooled where available",Guatemala,"1,043 women aged 45–49",Mother–daughter,Pearson r,"Total 0.03 (SE 0.03)
-Survival 0.03 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),15.6,-90.3,Demographic and Health Surveys,low,0.03,1,0.03,0.03,0.03,0.03,No
+Survival 0.03 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),15.693,-90.371,Demographic and Health Surveys,low,0.03,1,0.03,0.03,0.03,0.03,No,Country centre
 80,"DHS, pooled where available",Guinea,"1,375 women aged 45–49",Mother–daughter,Pearson r,"Total 0.11 (SE 0.03)
-Survival 0.14 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),10.5,-10.7,Demographic and Health Surveys,moderate,0.11,1,0.11,0.03,0.14,0.03,No
+Survival 0.14 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),10.436,-10.937,Demographic and Health Surveys,moderate,0.11,1,0.11,0.03,0.14,0.03,No,Country centre
 81,"DHS, pooled where available",Haiti,"1,930 women aged 45–49",Mother–daughter,Pearson r,"Total 0.07 (SE 0.02)
-Survival 0.01 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),19,-72.5,Demographic and Health Surveys,low,0.07,1,0.07,0.02,0.01,0.02,No
+Survival 0.01 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),18.979,-72.674,Demographic and Health Surveys,low,0.07,1,0.07,0.02,0.01,0.02,No,Country centre
 82,"DHS, pooled where available",Indonesia,"11,115 ever-married women aged 45–49",Mother–daughter,Pearson r,"Total 0.01 (SE 0.01)
-Survival 0.01 (SE 0.01)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-2,114,Demographic and Health Surveys,low,0.01,1,0.01,0.01,0.01,0.01,Yes
+Survival 0.01 (SE 0.01)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-2.254,116.551,Demographic and Health Surveys,low,0.01,1,0.01,0.01,0.01,0.01,Yes,Country centre
 83,"DHS, pooled where available",Jordan,557 ever-married women aged 45–49,Mother–daughter,Pearson r,"Total 0.05 (SE 0.04)
-Survival 0.02 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),31,36.5,Demographic and Health Surveys,low,0.05,1,0.05,0.04,0.02,0.04,Yes
+Survival 0.02 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),31.237,36.765,Demographic and Health Surveys,low,0.05,1,0.05,0.04,0.02,0.04,Yes,Country centre
 84,"DHS, pooled where available",Kenya,"1,704 women aged 45–49",Mother–daughter,Pearson r,"Total -0.04 (SE 0.02)
-Survival 0.00 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),0.2,37.8,Demographic and Health Surveys,low,-0.04,1,-0.04,0.02,0.0,0.02,No
+Survival 0.00 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),0.521,37.869,Demographic and Health Surveys,low,-0.04,1,-0.04,0.02,0.0,0.02,No,Country centre
 85,"DHS, pooled where available",Lesotho,"1,237 women aged 45–49",Mother–daughter,Pearson r,"Total 0.08 (SE 0.03)
-Survival 0.02 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-29.6,28.3,Demographic and Health Surveys,low,0.08,1,0.08,0.03,0.02,0.03,No
+Survival 0.02 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-29.579,28.23,Demographic and Health Surveys,low,0.08,1,0.08,0.03,0.02,0.03,No,Country centre
 86,"DHS, pooled where available",Liberia,604 women aged 45–49,Mother–daughter,Pearson r,"Total 0.07 (SE 0.04)
-Survival 0.05 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),6.4,-9.4,Demographic and Health Surveys,low,0.07,1,0.07,0.04,0.05,0.04,No
+Survival 0.05 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),6.451,-9.318,Demographic and Health Surveys,low,0.07,1,0.07,0.04,0.05,0.04,No,Country centre
 87,"DHS, pooled where available",Madagascar,"2,907 women aged 45–49",Mother–daughter,Pearson r,"Total 0.02 (SE 0.02)
-Survival 0.01 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-19,46.8,Demographic and Health Surveys,low,0.02,1,0.02,0.02,0.01,0.02,No
+Survival 0.01 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-19.32,46.743,Demographic and Health Surveys,low,0.02,1,0.02,0.02,0.01,0.02,No,Country centre
 88,"DHS, pooled where available",Malawi,"3,631 women aged 45–49",Mother–daughter,Pearson r,"Total 0.03 (SE 0.02)
-Survival 0.05 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-13.3,34,Demographic and Health Surveys,low,0.03,1,0.03,0.02,0.05,0.02,No
+Survival 0.05 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-13.515,34.241,Demographic and Health Surveys,low,0.03,1,0.03,0.02,0.05,0.02,No,Country centre
 89,"DHS, pooled where available",Mali,"2,861 women aged 45–49",Mother–daughter,Pearson r,"Total 0.08 (SE 0.02)
-Survival 0.10 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),17,-4,Demographic and Health Surveys,low,0.08,1,0.08,0.02,0.1,0.02,No
+Survival 0.10 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),17.316,-3.587,Demographic and Health Surveys,low,0.08,1,0.08,0.02,0.1,0.02,No,Country centre
 90,"DHS, pooled where available",Morocco,"2,359 women aged 45–49",Mother–daughter,Pearson r,"Total -0.06 (SE 0.02)
-Survival -0.04 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),31.8,-6.3,Demographic and Health Surveys,low,-0.06,1,-0.06,0.02,-0.04,0.02,No
+Survival -0.04 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),29.775,-8.661,Demographic and Health Surveys,low,-0.06,1,-0.06,0.02,-0.04,0.02,No,Country centre
 91,"DHS, pooled where available",Mozambique,"1,572 women aged 45–49",Mother–daughter,Pearson r,"Total 0.10 (SE 0.03)
-Survival 0.14 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-17.9,35.4,Demographic and Health Surveys,moderate,0.1,1,0.1,0.03,0.14,0.03,No
+Survival 0.14 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-17.242,35.622,Demographic and Health Surveys,moderate,0.1,1,0.1,0.03,0.14,0.03,No,Country centre
 92,"DHS, pooled where available",Namibia,796 women aged 45–49,Mother–daughter,Pearson r,"Total 0.08 (SE 0.04)
-Survival 0.06 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-22.2,17.5,Demographic and Health Surveys,low,0.08,1,0.08,0.04,0.06,0.04,No
+Survival 0.06 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-22.071,17.197,Demographic and Health Surveys,low,0.08,1,0.08,0.04,0.06,0.04,No,Country centre
 93,"DHS, pooled where available",Nepal,"1,693 ever-married women aged 45–49",Mother–daughter,Pearson r,"Total 0.03 (SE 0.02)
-Survival 0.06 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),28.3,84,Demographic and Health Surveys,low,0.03,1,0.03,0.02,0.06,0.02,Yes
+Survival 0.06 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),28.257,83.947,Demographic and Health Surveys,low,0.03,1,0.03,0.02,0.06,0.02,Yes,Country centre
 94,"DHS, pooled where available",Niger,"1,048 women aged 45–49",Mother–daughter,Pearson r,"Total 0.11 (SE 0.03)
-Survival 0.13 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),17.6,9.2,Demographic and Health Surveys,moderate,0.11,1,0.11,0.03,0.13,0.03,No
+Survival 0.13 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),17.412,9.332,Demographic and Health Surveys,moderate,0.11,1,0.11,0.03,0.13,0.03,No,Country centre
 95,"DHS, pooled where available",Nigeria,"3,467 women aged 45–49",Mother–daughter,Pearson r,"Total 0.08 (SE 0.02)
-Survival 0.08 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),9.1,8.7,Demographic and Health Surveys,low,0.08,1,0.08,0.02,0.08,0.02,No
+Survival 0.08 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),9.592,8.086,Demographic and Health Surveys,low,0.08,1,0.08,0.02,0.08,0.02,No,Country centre
 96,"DHS, pooled where available",Peru,"10,155 women aged 45–49",Mother–daughter,Pearson r,"Total 0.00 (SE 0.01)
-Survival -0.02 (SE 0.01)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-9,-75,Demographic and Health Surveys,low,0.0,1,0.0,0.01,-0.02,0.01,No
+Survival -0.02 (SE 0.01)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-9.085,-74.434,Demographic and Health Surveys,low,0.0,1,0.0,0.01,-0.02,0.01,No,Country centre
 97,"DHS, pooled where available",Philippines,"2,359 women aged 45–49",Mother–daughter,Pearson r,"Total 0.03 (SE 0.02)
-Survival 0.01 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),12.7,122,Demographic and Health Surveys,low,0.03,1,0.03,0.02,0.01,0.02,No
+Survival 0.01 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),11.558,122.821,Demographic and Health Surveys,low,0.03,1,0.03,0.02,0.01,0.02,No,Country centre
 98,"DHS, pooled where available",Rwanda,"2,537 women aged 45–49",Mother–daughter,Pearson r,"Total -0.03 (SE 0.02)
-Survival 0.01 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-1.95,29.9,Demographic and Health Surveys,low,-0.03,1,-0.03,0.02,0.01,0.02,No
+Survival 0.01 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-1.991,29.952,Demographic and Health Surveys,low,-0.03,1,-0.03,0.02,0.01,0.02,No,Country centre
 99,"DHS, pooled where available",Sao Tome and Principe,212 women aged 45–49,Mother–daughter,Pearson r,"Total 0.16 (SE 0.07)
-Survival 0.19 (SE 0.07)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),0.3,6.6,Demographic and Health Surveys,moderate,0.16,1,0.16,0.07,0.19,0.07,No
+Survival 0.19 (SE 0.07)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),0.389,6.689,Demographic and Health Surveys,moderate,0.16,1,0.16,0.07,0.19,0.07,No,Country centre
 100,"DHS, pooled where available",Senegal,"1,382 women aged 45–49",Mother–daughter,Pearson r,"Total 0.05 (SE 0.03)
-Survival 0.07 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),14.5,-14.5,Demographic and Health Surveys,low,0.05,1,0.05,0.03,0.07,0.03,No
+Survival 0.07 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),14.367,-14.467,Demographic and Health Surveys,low,0.05,1,0.05,0.03,0.07,0.03,No,Country centre
 101,"DHS, pooled where available",South Africa,966 women aged 45–49,Mother–daughter,Pearson r,"Total 0.07 (SE 0.03)
-Survival 0.01 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-30,25,Demographic and Health Surveys,low,0.07,1,0.07,0.03,0.01,0.03,No
+Survival 0.01 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-28.977,25.193,Demographic and Health Surveys,low,0.07,1,0.07,0.03,0.01,0.03,No,Country centre
 102,"DHS, pooled where available",Sudan,540 ever-married women aged 45–49,Mother–daughter,Pearson r,"Total 0.06 (SE 0.04)
-Survival -0.04 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),15.6,30.3,Demographic and Health Surveys,low,0.06,1,0.06,0.04,-0.04,0.04,Yes
+Survival -0.04 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),15.96,29.901,Demographic and Health Surveys,low,0.06,1,0.06,0.04,-0.04,0.04,Yes,Country centre
 103,"DHS, pooled where available",Swaziland,383 women aged 45–49,Mother–daughter,Pearson r,"Total -0.06 (SE 0.05)
-Survival -0.05 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-26.5,31.5,Demographic and Health Surveys,low,-0.06,1,-0.06,0.05,-0.05,0.05,No
+Survival -0.05 (SE 0.05)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-26.561,31.48,Demographic and Health Surveys,low,-0.06,1,-0.06,0.05,-0.05,0.05,No,Country centre
 104,"DHS, pooled where available",Tanzania,"2,156 women aged 45–49",Mother–daughter,Pearson r,"Total 0.00 (SE 0.02)
-Survival 0.03 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-6.3,35.1,Demographic and Health Surveys,low,0.0,1,0.0,0.02,0.03,0.02,No
+Survival 0.03 (SE 0.02)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-6.446,34.967,Demographic and Health Surveys,low,0.0,1,0.0,0.02,0.03,0.02,No,Country centre
 105,"DHS, pooled where available",Timor-Leste,"1,136 women aged 45–49",Mother–daughter,Pearson r,"Total 0.03 (SE 0.03)
-Survival 0.01 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-8.8,125.7,Demographic and Health Surveys,low,0.03,1,0.03,0.03,0.01,0.03,No
+Survival 0.01 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-8.824,125.852,Demographic and Health Surveys,low,0.03,1,0.03,0.03,0.01,0.03,No,Country centre
 106,"DHS, pooled where available",Togo,653 women aged 45–49,Mother–daughter,Pearson r,"Total 0.06 (SE 0.04)
-Survival 0.10 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),8.5,1,Demographic and Health Surveys,low,0.06,1,0.06,0.04,0.1,0.04,No
+Survival 0.10 (SE 0.04)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),8.522,0.964,Demographic and Health Surveys,low,0.06,1,0.06,0.04,0.1,0.04,No,Country centre
 107,"DHS, pooled where available",Zambia,"1,465 women aged 45–49",Mother–daughter,Pearson r,"Total 0.03 (SE 0.03)
-Survival 0.03 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-13.2,27.8,Demographic and Health Surveys,low,0.03,1,0.03,0.03,0.03,0.03,No
+Survival 0.03 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-13.487,27.789,Demographic and Health Surveys,low,0.03,1,0.03,0.03,0.03,0.03,No,Country centre
 108,"DHS, pooled where available",Zimbabwe,"1,417 women aged 45–49",Mother–daughter,Pearson r,"Total 0.09 (SE 0.03)
-Survival 0.08 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-19,29.8,Demographic and Health Surveys,low,0.09,1,0.09,0.03,0.08,0.03,No
-109,1830–1909,USA (Utah),"5,668 mothers and 8,058 daughters",Mother–daughter,Cross-tabulation,"Low, medium and high fertility relative to the cohort median (Table 2).","Murphy (1999, pp. 127–128) calculated χ² values of 10.65 and 57.98 from these categories for the 1830–39 and 1860–69 maternal cohorts, respectively.",Anderton et al. (1987),40.76,-111.89,,other,,1,,,,,
+Survival 0.08 (SE 0.03)",Births vs. siblings. Survival compares living children with siblings surviving to 20. Map uses total births.,Murphy (2012),-19.01,29.863,Demographic and Health Surveys,low,0.09,1,0.09,0.03,0.08,0.03,No,Country centre
+109,1830–1909,USA (Utah),"5,668 mothers and 8,058 daughters",Mother–daughter,Cross-tabulation,"Low, medium and high fertility relative to the cohort median (Table 2).","Murphy (1999, pp. 127–128) calculated χ² values of 10.65 and 57.98 from these categories for the 1830–39 and 1860–69 maternal cohorts, respectively.",Anderton et al. (1987),39.277,-111.653,,other,,1,,,,,,Utah · state centre
 111,2001–2002,India (Bengaluru),291 sons and 355 daughters,Mid-parent and offspring,Correlation (ρ),"Sons 0.21 (SE 0.06)
-Daughters 0.12 (SE 0.06)",Children surviving to at least age ten. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),12.97,77.59,"Table 2, reproductive success",high,0.21,1,,,,,
+Daughters 0.12 (SE 0.06)",Children surviving to at least age ten. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),12.972,77.594,"Table 2, reproductive success",high,0.21,1,,,,,,Bengaluru · city
 112,1997,Malawi (Chewa),35 sons and 132 daughters,Mother and offspring,Correlation (ρ),"Sons −0.41 (SE 0.16)
-Daughters 0.08 (SE 0.09)",Surviving children in two lakeside villages. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),-14.2,35.0,"Table 2, reproductive success",low,0.08,1,,,,,
+Daughters 0.08 (SE 0.09)",Surviving children in two lakeside villages. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),-14.15,34.84,"Table 2, reproductive success",low,0.08,1,,,,,,Southern shore of Lake Malawi · regional marker
 113,1987–1989,Tanzania (Datoga),95 sons and 40 daughters,Father and offspring,Correlation (ρ),"Sons 0.18 (SE 0.13)
-Daughters 0.20 (SE 0.17)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-4.4,35.4,"Table 2, reproductive success",moderate,0.2,1,,,,,
+Daughters 0.20 (SE 0.17)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-3.55,35.34,"Table 2, reproductive success",moderate,0.2,1,,,,,,Eastern shore of Lake Eyasi · regional marker
 114,1950–1974,Gambia (West Kiang),87 sons and 220 daughters,Mid-parent and offspring,Correlation (ρ),"Sons 0.15 (SE 0.07)
-Daughters −0.03 (SE 0.05)","Survival to age five, adjusted for younger children. Two villages, pre-1975 data only. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),13.33,-16.01,"Table 2, reproductive success",moderate,0.15,1,,,,,
+Daughters −0.03 (SE 0.05)","Survival to age five, adjusted for younger children. Two villages, pre-1975 data only. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),13.34,-16.04,"Table 2, reproductive success",moderate,0.15,1,,,,,,West Kiang · regional marker
 115,2009–2012,Namibia (Himba),54 sons and 92 daughters,Mother and offspring,Correlation (ρ),"Sons 0.15 (SE 0.13)
-Daughters 0.19 (SE 0.11)",Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),-18.1,13.75,"Table 2, reproductive success",moderate,0.19,1,,,,,
+Daughters 0.19 (SE 0.11)",Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),-18.1,13.75,"Table 2, reproductive success",moderate,0.19,1,,,,,,"Kaokoveld, Kunene · regional marker"
 116,1981–1984 and 1991,Kenya (Kipsigis),160 sons and 108 daughters,Father and offspring,Correlation (ρ),"Sons 0.06 (SE 0.11)
-Daughters 0.03 (SE 0.13)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-0.35,35.2,"Table 2, reproductive success",low,0.06,1,,,,,
+Daughters 0.03 (SE 0.13)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-0.9,35.08,"Table 2, reproductive success",low,0.06,1,,,,,,"Abosi area, southwestern Kenya · regional marker"
 117,1997–2006,Indonesia (Lamalera),64 sons and 55 daughters,Mid-parent and offspring,Correlation (ρ),"Sons −0.14 (SE 0.13)
-Daughters 0.42 (SE 0.11)",Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),-8.57,123.4,"Table 2, reproductive success",high,0.42,1,,,,,
+Daughters 0.42 (SE 0.11)",Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),-8.576,123.417,"Table 2, reproductive success",high,0.42,1,,,,,,"Lamalera, Lembata · village"
 118,1992–1993,Mexico (Maya),99 sons and 88 daughters,Mid-parent and offspring,Correlation (ρ),"Sons 0.07 (SE 0.12)
-Daughters −0.01 (SE 0.11)",Children surviving to age 15. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),20.0,-89.0,"Table 2, reproductive success",low,0.07,1,,,,,
+Daughters −0.01 (SE 0.11)",Children surviving to age 15. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),20.189,-89.828,"Table 2, reproductive success",low,0.07,1,,,,,,"Xculoc, Campeche · village"
 119,2008,China (Mosuo),134 sons and 146 daughters,Mid-parent and offspring,Correlation (ρ),"Sons −0.13 (SE 0.11)
-Daughters 0.06 (SE 0.07)",Number of children in matrilineal and patrilineal communities in Yunnan. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),27.7,100.8,"Table 2, reproductive success",low,0.06,1,,,,,
+Daughters 0.06 (SE 0.07)",Number of children in matrilineal and patrilineal communities in Yunnan. Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),27.75,100.55,"Table 2, reproductive success",low,0.06,1,,,,,,Mosuo communities in northwestern Yunnan · regional marker
 120,1995–2016,Tanzania (Pimbwe),226 sons and 215 daughters,Mid-parent and offspring,Correlation (ρ),"Sons −0.04 (SE 0.06)
-Daughters 0.04 (SE 0.07)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-7.2,31.2,"Table 2, reproductive success",low,0.04,1,,,,,
+Daughters 0.04 (SE 0.07)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-7.1,31.06,"Table 2, reproductive success",low,0.04,1,,,,,,"Mirumba, Mpimbwe · village"
 121,2002–2008,Bolivia (Tsimane),435 sons and 406 daughters,Mid-parent and offspring,Correlation (ρ),"Sons 0.05 (SE 0.05)
-Daughters 0.09 (SE 0.05)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-14.9,-66.7,"Table 2, reproductive success",low,0.09,1,,,,,
+Daughters 0.09 (SE 0.05)","Children surviving to age five, with survival adjustment for younger children. Scores standardized by age and sex.",Borgerhoff Mulder et al. (2019),-15.0,-66.85,"Table 2, reproductive success",low,0.09,1,,,,,,"Tsimane communities, Beni · regional marker"
 122,1994–2007,Russia (Ust’-Avam),77 sons and 54 daughters,Mid-parent and offspring,Correlation (ρ),"Sons −0.15 (SE 0.15)
-Daughters −0.14 (SE 0.12)",Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),71.1,92.8,"Table 2, reproductive success",low,-0.14,1,,,,,
+Daughters −0.14 (SE 0.12)",Reproductive success as defined in the main text (offspring surviving to age five). Scores standardized by age and sex.,Borgerhoff Mulder et al. (2019),71.114,92.823,"Table 2, reproductive success",low,-0.14,1,,,,,,Ust’-Avam · village
